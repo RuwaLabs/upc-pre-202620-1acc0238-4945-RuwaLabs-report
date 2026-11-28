@@ -9514,7 +9514,7 @@ La [Tabla 83](#tabla-83) reúne los commits que respaldan estos avances, con el 
 
 Las pruebas automatizadas identificadas para el Sprint 2 se concentran en la aplicación administrativa de Flutter. Con `flutter_test` se comprueban pantallas y cambios de estado; las pruebas de repositorios y del cliente HTTP usan respuestas simuladas para verificar rutas, parámetros y manejo de errores sin depender del servidor publicado.
 
-La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de prueba. El commit de Agenda incluye tanto la implementación como sus pruebas.
+La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de prueba. Los commits de Agenda y de los flujos administrativos incluyen tanto la implementación como sus pruebas. La actualización del lector QR incorpora pruebas de validación, contratos HTTP y navegación de llegada.
 
 <a id="tabla-84"></a>
 
@@ -9527,6 +9527,8 @@ La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de pru
 | [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [05b445712c8231e600abe7e3f17d8b123228033f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
 | [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [a9d67c53661b5089dd3b38ad56660b3a4fe55c73](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/a9d67c53661b5089dd3b38ad56660b3a4fe55c73) | test(home): cover dashboard data navigation and recovery states | 31/10/2026 |
 | [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [d689c208bc2a7b65bf06bc3da044a72c75cfa6cc](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [b4789a5249e2ac5f696e986301c6144d7d90142b](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [df123a307723653c1f3da476ffdd4047dc3f1c2d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/df123a307723653c1f3da476ffdd4047dc3f1c2d) | test(qr): cover scan validation and attendance refresh flows | 27/11/2026 |
 
 *Nota. Se verificaron los archivos de prueba modificados por los commits. Los mensajes y fechas se conservan del historial de Git.*
 
@@ -9547,10 +9549,16 @@ La [Tabla 85](#tabla-85) detalla qué comportamiento verifica cada grupo de prue
 | Agenda: navegación | `schedule` | [main_schedule_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/main_schedule_test.dart) | Entrada a Agenda y navegación al calendario. |
 | Agenda: cliente HTTP | `schedule` | [saludya_api_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/saludya_api_test.dart) | Consulta de profesionales y bloques filtrados, y actualización del estado del bloque sin enviar el consultorio como campo editable. |
 | Agenda: ViewModels | `schedule` | [schedule_view_models_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/schedule_view_models_test.dart) | Filtrado de especialidades y de bloques por especialidad y fecha. |
+| Operaciones: repositorio HTTP | `qr` | [operations_repository_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/operations_repository_test.dart) | Consultas y operaciones administrativas del calendario y de la cola de atención mediante respuestas HTTP simuladas. |
+| QR: formato, estado y contratos HTTP | `qr` | [arrival_scan_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scan_test.dart) | Códigos de reserva y tokens firmados, rechazo de formatos ajenos, una sola solicitud por lectura, reintento explícito, errores HTTP, respuestas incompletas y consulta del bloque real de la cita. |
+| QR: pantalla del lector | `qr` | [arrival_scanner_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scanner_page_test.dart) | Confirmación después de la respuesta del servidor, alternativa manual, QR inválido, sesión vencida, cancelación sin registro y bloqueo de la salida mientras se valida la llegada. La cámara se sustituye por un lector simulado en estas pruebas. |
+| Asistencia: recorrido de pantallas | `qr` | [administrative_flow_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/administrative_flow_test.dart) | Flujo administrativo, actualización de la cola del bloque escaneado y aviso ante un fallo de actualización sin volver a registrar la llegada. |
 
 El 12 de noviembre de 2026 se ejecutó `flutter test` por separado en los commits `820f2f2` de `home` y `d689c20` de `schedule`. Pasaron 21 pruebas en `home` (19 de Inicio y 2 de acceso heredadas de `login`) y 5 en `schedule`: 26 en total, sin duplicar las pruebas de acceso.
 
-No se encontraron nuevas pruebas automatizadas en los cambios revisados de QR y reglas de Flutter, ni en los commits del perfil de paciente de Kotlin. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint. Queda pendiente la validación automatizada de los recorridos de Flutter de punta a punta con una cuenta de personal y el backend desplegado; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
+El 27 de noviembre de 2026 se ejecutó la suite completa de la rama `qr`, en el commit `df123a3`, con `flutter test --reporter expanded`: las 46 pruebas finalizaron correctamente. Este resultado corresponde a la aplicación integrada con el lector QR y se registra por separado del resultado histórico de las ramas `home` y `schedule`; las cantidades no se suman. También se ejecutó `flutter analyze`, sin observaciones, y se generó el APK de depuración con `flutter build apk --debug`.
+
+Las pruebas del lector utilizan repositorios, respuestas HTTP y lecturas de cámara simuladas. Queda pendiente comprobar el escaneo con una cámara real, una cuenta de personal y una cita válida contra el backend desplegado. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
