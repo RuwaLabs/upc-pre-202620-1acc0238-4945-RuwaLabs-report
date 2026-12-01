@@ -907,22 +907,19 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 
 
 - **Hypothesis Statement 1**
-**Creemos que** lograremos una reducción en las colas presenciales y un mejor aprovechamiento de los cupos disponibles.
-**Sabremos que** si los pacientes
-**Obtienen** visibilidad en tiempo real sobre la disponibilidad de citas y la posibilidad de unirse a una lista de espera dinámica
-**Cuando veamos** una solución digital que permita reservar, gestionar y recibir notificaciones sobre sus citas médicas.
+**Creemos que** ofrecer información en tiempo real sobre la disponibilidad de citas y una lista de espera dinámica permitirá reducir las colas presenciales y aprovechar mejor los cupos disponibles.
+**Sabremos que** esta hipótesis es correcta si los pacientes pueden consultar horarios disponibles, reservar citas y unirse a una lista de espera de manera sencilla.
+**Cuando veamos** que la solución digital permite gestionar las citas y enviar notificaciones oportunas sobre cambios en la disponibilidad.
 
 - **Hypothesis Statement 2**
-**Creemos que** lograremos un aumento en la satisfacción de los pacientes y una reducción en los tiempos de espera percibidos.
-**Sabremos que** los pacientes
-**Cuando veamos** mejor acceso a recordatorios, orientación inicial sobre síntomas y check-in mediante código QR
-**Con** una funcionalidad que agilice su llegada y atención en el establecimiento.
+**Creemos que** facilitar el acceso a recordatorios, orientación inicial sobre síntomas y check-in mediante código QR mejorará la experiencia de los pacientes y reducirá los tiempos de espera percibidos.
+**Sabremos que** esta hipótesis es correcta si los pacientes pueden recibir recordatorios, acceder a orientación inicial y registrar su llegada mediante un código QR.
+**Cuando veamos** que estas funcionalidades agilizan el proceso de llegada y facilitan el acceso a la atención médica.
 
 - **Hypothesis Statement 3**
-**Creemos que** lograremos una mejora en el control del flujo de atención y una reducción en la carga operativa del personal.
-**Sabremos que** si el personal asistencial y administrativo
-**Obtiene** la capacidad de gestionar cambios, cancelaciones y el estado de las atenciones en tiempo real
-**Cuando veamos** con una aplicación que centralice la información de pacientes y citas programadas.
+**Creemos que** centralizar la gestión de citas y atenciones permitirá mejorar el control del flujo de atención y reducir la carga operativa del personal asistencial y administrativo.
+**Sabremos que** esta hipótesis es correcta si el personal puede gestionar cambios, cancelaciones y consultar el estado de las atenciones en tiempo real.
+**Cuando veamos** que la aplicación facilita la coordinación del personal y mantiene actualizada la información de pacientes y citas programadas.
 
 #### 1.2.2.4. Lean UX Canvas ####
 
