@@ -11437,17 +11437,17 @@ A partir del análisis realizado y de la validación de las hipótesis planteada
 
 ### Conclusiones
 
-- La problemática planteada sobre la ineficiencia en el acceso a citas en establecimientos públicos de salud se confirmó a través del análisis de contexto y entrevistas, demostrando que la dependencia exclusiva de canales presenciales o telefónicos genera colas prolongadas y desinformación.
+- El análisis del contexto y las entrevistas permitieron identificar dificultades relacionadas con el acceso a citas médicas, como la dependencia de canales presenciales o telefónicos, las demoras en la atención y la falta de información oportuna. Estos hallazgos permiten caracterizar la problemática, aunque no constituyen una medición de los tiempos de espera ni de su impacto en los establecimientos de salud.
 
-- El supuesto de negocio respecto a la demanda no atendida por soluciones digitales fue validado con éxito, dado que todos los pacientes entrevistados consideraron de alta utilidad consultar la disponibilidad de cupos en tiempo real desde sus dispositivos.
+- Las entrevistas evidenciaron una percepción favorable hacia la consulta digital de disponibilidad de citas. Los pacientes entrevistados manifestaron interés en conocer los cupos disponibles desde sus dispositivos, lo que sugiere que esta funcionalidad responde a una necesidad identificada. Sin embargo, estas opiniones no demuestran por sí solas la adopción efectiva de la plataforma.
 
-- Al contrastar las suposiciones con el comportamiento real del segmento de pacientes, se evidenció que la mayoría no ha utilizado aplicaciones médicas previamente. Sin embargo, se sienten cómodos realizando trámites desde sus celulares, lo que confirma la viabilidad de adopción de la plataforma.
+- Al contrastar las suposiciones con las entrevistas realizadas, se identificó que algunos pacientes no habían utilizado aplicaciones médicas previamente, pero manifestaron comodidad al realizar trámites desde sus celulares. Esta percepción representa una señal favorable para el diseño de SaludYa, aunque la aceptación y adopción efectiva deberán comprobarse mediante pruebas de uso y seguimiento con usuarios.
 
-- Las hipótesis operativas orientadas a mejorar el control del flujo de atención fueron validadas por el personal administrativo, quienes confirmaron que la gestión manual actual mediante cuadernos y hojas de cálculo provoca pérdida de información y desorganización operativa.
+- El análisis del contexto permitió identificar dificultades asociadas a la gestión manual de citas y del flujo de atención por parte del personal administrativo. Estos hallazgos orientan el diseño de las funcionalidades de gestión y seguimiento; sin embargo, todavía se requiere validar su funcionamiento con personal de admisión o administración utilizando la aplicación Flutter.
 
-- Se concluye que el protocolo de reasignación de SaludYa contempla el aprovechamiento de cupos liberados por ausencias, mediante propuestas dirigidas a los pacientes de la cola de reserva según su orden de reserva. Sin embargo, este mecanismo no se activa por cancelaciones y su funcionamiento integral depende de completar la integración con el módulo Appointments & Booking y la implementación del envío de notificaciones. Por ello, no se considera garantizado el reaprovechamiento automático de todos los cupos liberados.
+- El protocolo de reasignación de SaludYa contempla el aprovechamiento de cupos liberados por ausencias, mediante propuestas dirigidas a los pacientes de la cola de reserva según su orden de reserva. Sin embargo, este mecanismo no se activa por cancelaciones y su funcionamiento integral depende de completar la integración con el módulo Appointments & Booking y la implementación del envío de notificaciones. Por ello, no se considera garantizado el reaprovechamiento automático de todos los cupos liberados.
 
-- La hipótesis sobre la reducción del tiempo de espera percibido es respaldada por la estructuración técnica del sistema, el cual incluye un mecanismo de registro de llegada (*check-in*) por código QR diseñado para descongestionar las ventanillas físicas.
+- El sistema incorpora un mecanismo de registro de llegada (*check-in*) mediante código QR, concebido para facilitar la confirmación de presencia y contribuir a descongestionar las ventanillas físicas. La reducción del tiempo de espera es un beneficio esperado de esta funcionalidad, pero todavía no se cuenta con mediciones comparativas que permitan demostrar dicho efecto. Para comprobarlo, será necesario evaluar los tiempos de espera antes y después de su implementación en un entorno real.
 
 ### Recomendaciones
 
