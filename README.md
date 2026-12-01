@@ -2223,7 +2223,27 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 
 **US-44: Registro de Llegada por Código Manual**
 
-<table> <thead style="display:table-row-group"> <tr> <th>Story ID</th> <th>User</th> <th>Priority</th> <th>Epic</th> </tr> </thead> <tbody> <tr> <td>US-44</td> <td>Personal de Admisión</td> <td>Medium</td> <td>EP4: Arrival & QR Check-in System</td> </tr> <tr> <th>Title</th> <td colspan="3">Registro de Llegada por Código Manual</td> </tr> <tr> <th colspan="4">Description</th> </tr> <tr> <td colspan="4"> <b>Como</b> Personal de Admisión,<br> <b>Quiero</b> registrar la llegada de un paciente ingresando el código de su reserva,<br> <b>Para</b> confirmar su presencia cuando no es posible escanear el QR.</td> </tr> <tr> <th colspan="4">Acceptance Criteria</th> </tr> <tr> <td colspan="4"> <b>Scenario 1: Llegada confirmada por código</b><br> • <b>Given</b> que el código corresponde a una reserva vigente dentro del horario permitido,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema registra la llegada, genera el ticket del paciente y lo ingresa en la cola.<br><br> <b>Scenario 2: Código inválido</b><br> • <b>Given</b> que el código no existe o no corresponde al horario permitido,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e indica revisar el código.<br><br>
+<table> <thead style="display:table-row-group"> <tr> <th>Story ID</th> <th>User</th> <th>Priority</th> <th>Epic</th> </tr> </thead> <tbody> <tr> <td>US-44</td> <td>Personal de Admisión</td> <td>Medium</td> <td>EP4: Arrival & QR Check-in System</td> </tr> <tr> <th>Title</th> <td colspan="3">Registro de Llegada por Código Manual</td> </tr> <tr> <th colspan="4">Description</th> </tr> <tr> <td colspan="4"> <b>Como</b> Personal de Admisión,<br> <b>Quiero</b> registrar la llegada de un paciente ingresando el código de su reserva,<br> <b>Para</b> confirmar su presencia cuando no es posible escanear el QR.</td> </tr> <tr> <th colspan="4">Acceptance Criteria</th> </tr> <tr> <td colspan="4">
+<b>Scenario 1: Código válido</b><br>
+• <b>Given</b> que el código ingresado corresponde a una reserva vigente y el paciente se encuentra dentro del horario permitido,<br>
+&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
+&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema registra la llegada, genera el ticket del paciente y lo incorpora a la cola de atención.<br><br>
+
+<b>Scenario 2: Código inexistente</b><br>
+• <b>Given</b> que el código ingresado no está asociado a ninguna reserva registrada,<br>
+&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
+&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que el código no existe, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
+
+<b>Scenario 3: Reserva no vigente</b><br>
+• <b>Given</b> que el código corresponde a una reserva que no se encuentra vigente,<br>
+&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
+&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la reserva no está vigente, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
+
+<b>Scenario 4: Llegada fuera del horario permitido</b><br>
+• <b>Given</b> que el código corresponde a una reserva vigente, pero el paciente se presenta fuera del horario permitido o de la tolerancia configurada,<br>
+&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
+&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la llegada está fuera del horario permitido, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
+</td> </tr> </tbody> </table>
 
 </tbody> </table>
 
