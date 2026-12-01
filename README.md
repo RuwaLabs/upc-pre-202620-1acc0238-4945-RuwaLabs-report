@@ -490,7 +490,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 | N.º | Objetivo SMART | Plazo |
 |:---:|:---|:---|
-| 1 | Obtener la certificación *Google Associate Android Developer* para especializarme en el desarrollo de aplicaciones móviles nativas, completando un plan de estudio de 8 horas semanales y aprobando el examen oficial con una puntuación superior a 80/100. | Diciembre 2027 |
+| 1 | Fortalecer mis competencias en el desarrollo de aplicaciones Android nativas mediante un plan de estudio de 8 horas semanales, completando una formación especializada en Kotlin y desarrollando al menos 2 aplicaciones funcionales que publique en GitHub con sus respectivos repositorios y documentación técnica. | Diciembre 2027 |
 | 2 | Incorporarme como desarrollador móvil en una empresa de tecnología peruana, postulando a un mínimo de 10 ofertas por mes y participando en al menos 3 procesos de selección por trimestre hasta concretar mi primera contratación. | 12 meses tras la graduación |
 
 
@@ -512,7 +512,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 | N.º | Objetivo SMART | Plazo |
 |:---:|:---|:---|
-| 1 | Obtener la certificación oficial de *Flutter Developer* para dominar el desarrollo multiplataforma, desarrollando al menos 3 proyectos publicados en GitHub y aprobando la evaluación con un puntaje mínimo de 75/100. | Diciembre 2027 |
+| 1 | Completar la ruta de aprendizaje oficial *Build apps with Flutter*, ofrecida por Google for Developers mediante el Google Developer Program, aprobar su cuestionario y obtener la insignia digital correspondiente. Asimismo, desarrollar y publicar al menos 3 proyectos en GitHub para fortalecer mis competencias en desarrollo multiplataforma. | Diciembre 2027 |
 | 2 | Iniciar un posgrado o especialización en desarrollo de software móvil, aprobando los primeros 4 ciclos con un promedio ponderado no menor a 16/20 y manteniendo una dedicación de 10 horas semanales de estudio. | 2028 |
 
 
@@ -532,7 +532,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 | N.º | Objetivo SMART | Plazo |
 |:---:|:---|:---|
-| 1 | Obtener la certificación *Google Cloud Professional Data Engineer* para especializarme en la gestión de datos, mediante un plan de estudio de 6 horas semanales y la aprobación del examen oficial con un puntaje mínimo de 70/100. | Diciembre 2027 |
+| 1 | Obtener la certificación *Google Cloud Professional Data Engineer*, otorgada por Google Cloud, para especializarme en la gestión de datos, mediante un plan de estudio de 6 horas semanales y la aprobación del examen oficial correspondiente. | Diciembre 2027 |
 | 2 | Iniciar una maestría en Arquitectura de Software, culminando los dos primeros semestres con un promedio no menor a 16/20 y publicando un proyecto de arquitectura de datos al finalizar cada semestre. | 2027 |
 
 
@@ -552,7 +552,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 | N.º | Objetivo SMART | Plazo |
 |:---:|:---|:---|
-| 1 | Obtener la certificación *Cisco Certified Network Associate (CCNA)* para fortalecer mis competencias en redes, completando 120 horas de laboratorio y aprobando el examen oficial 200-301 en el primer intento. | Junio 2027 |
+| 1 | Obtener la certificación *Cisco Certified Network Associate (CCNA)*, otorgada por Cisco, para fortalecer mis competencias en redes, completando 120 horas de laboratorio y aprobando el examen oficial 200-301 CCNA v2.0. | Junio 2027 |
 | 2 | Desempeñarme como desarrollador backend en una empresa tecnológica, consolidando al menos una certificación cloud (AWS o Azure) y participando en un mínimo de 8 procesos de selección anuales. | 18 meses tras la graduación |
 
 
