@@ -898,7 +898,7 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 ##### 1.2.2.2.5 Features #####
 
 - Si implementamos una funcionalidad que permita a los pacientes consultar disponibilidad y reservar citas médicas en tiempo real, entonces se reducirán los desplazamientos innecesarios y las colas presenciales.
-- Si los pacientes cuentan con una lista de espera dinámica y reciben notificaciones ante cupos liberados por cancelaciones, entonces se aprovechará mejor la disponibilidad existente y se reducirán los tiempos de espera.
+- Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva. La consulta integrada de candidatos y el envío de notificaciones requieren completar las integraciones pendientes.
 - Si el personal asistencial y administrativo dispone de una aplicación que les permita visualizar el flujo de pacientes y gestionar cambios o cancelaciones, entonces podrán optimizar la atención y reducir la carga operativa asociada a la gestión manual de citas.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements ####
@@ -1648,7 +1648,7 @@ El escenario propuesto relaciona las acciones del paciente con sus pensamientos 
 |:------------------------------------| :--- | :--- |:---------------------------|
 | **1. Registro y Autenticación**      | Inicia sesión o se registra ingresando su DNI para validación automática de identidad y vincula a los menores a su cargo. | "Qué rápido es validar mi identidad con el DNI sin hacer trámites presenciales ni llenar formularios largos." | Tranquilidad y confianza |
 | **2. Búsqueda y Reserva de Citas**  | Selecciona la especialidad médica, explora el calendario de disponibilidad por bloques e ingresa la reserva propia o de su menor. | "Puedo ver todos los turnos disponibles en tiempo real y elegir la franja horaria que mejor me convenga." | Comodidad y control        |
-| **3. Reasignación de Citas**      | Recibe una notificación de propuesta para adelantar su cita por un cupo liberado; acepta o rechaza la reasignación en su teléfono. | "Excelente que el sistema me avise para atenderme más temprano si alguien canceló su turno." | Sorpresa y satisfacción    |
+| **3. Reasignación de Citas**      | En el flujo previsto, recibe una propuesta para adelantar su cita cuando se detecta una ausencia y existe un cupo liberado; puede aceptar o rechazar la propuesta. | "Si alguien no se presenta a su cita, podría recibir una propuesta para adelantar la mía." | Sorpresa y satisfacción    |
 | **4. Check-in Presencial por QR**   | Llega al hospital dentro del margen de tolerancia, escanea el código QR y obtiene su ticket digital con el consultorio asignado. | "Evité la cola de admisión; solo escaneo el QR, confirmo mi presencia y voy directo a la sala." | Agilidad y alivio          |
 | **5. Atención y Control Operativo** | Espera el llamado al consultorio según su ticket digital mientras el sistema audita tiempos de tolerancia y confirma la atención. | "El proceso es transparente, sé exactamente a dónde ir y se respetan los horarios de atención." | Seguridad y complacencia   |
 
@@ -9776,7 +9776,7 @@ A continuación se detalla, para cada endpoint, la acción implementada, el verb
 | 10 | Editar un slot (doctor, horario y estado) | PUT | /api/v1/time-slots/{id} | path: id · body: doctorId, startHour, endHour, status | {"doctorId":7,"startHour":"10:00","endHour":"10:30","status":"AVAILABLE"} | 200 {"id":31,"doctorId":7,"startHour":"10:00","endHour":"10:30","status":"AVAILABLE",...} | Edita los datos del slot y devuelve el recurso actualizado | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlot) |
 | 11 | Actualizar la capacidad de un slot | PUT | /api/v1/time-slots/{id}/capacity | path: id · body: maxCapacity | {"maxCapacity":8} | 200 {"id":31,"maxCapacity":8,"currentBookings":2,"status":"AVAILABLE",...} | Actualiza la capacidad máxima del slot | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlotCapacity) |
 | 12 | Listar citas con filtros | GET | /api/v1/appointments | query: patientId, timeSlotId, doctorId, specialtyId, date, status | /api/v1/appointments?timeSlotId=31&date=2026-11-12&status=RESERVED | 200 [{"id":142,"timeSlotId":31,"patientId":1,"bookingOrder":3,"bookingCode":"RSV-000142","status":"RESERVED"}] | Devuelve las citas filtradas del bloque o de la jornada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
-| 13 | Listar citas canceladas del día | GET | /api/v1/appointments | query: date, status=CANCELLED | /api/v1/appointments?date=2026-11-12&status=CANCELLED | 200 [{"id":139,"timeSlotId":28,"patientId":4,"status":"CANCELLED"}] | Lista las citas canceladas de la jornada para identificar cupos liberados | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+| 13 | Listar citas canceladas del día | GET | /api/v1/appointments | query: date, status=CANCELLED | /api/v1/appointments?date=2026-11-12&status=CANCELLED | 200 [{"id":139,"timeSlotId":28,"patientId":4,"status":"CANCELLED"}] | Permite consultar las citas canceladas de la jornada e identificar los cupos liberados. Esta consulta no activa automáticamente el protocolo de reasignación, que actualmente se dispara por ausencias. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
 
 ###### Arrival & QR Check-in
 
@@ -11441,7 +11441,7 @@ A partir del análisis realizado y de la validación de las hipótesis planteada
 
 - Las hipótesis operativas orientadas a mejorar el control del flujo de atención fueron validadas por el personal administrativo, quienes confirmaron que la gestión manual actual mediante cuadernos y hojas de cálculo provoca pérdida de información y desorganización operativa.
 
-- Se concluye que la lista de espera dinámica y las notificaciones automatizadas responden directamente a los criterios de éxito del proyecto, asegurando el reaprovechamiento de cupos cancelados y mitigando los viajes innecesarios de los usuarios.
+- Se concluye que el protocolo de reasignación de SaludYa contempla el aprovechamiento de cupos liberados por ausencias, mediante propuestas dirigidas a los pacientes de la cola de reserva según su orden de reserva. Sin embargo, este mecanismo no se activa por cancelaciones y su funcionamiento integral depende de completar la integración con el módulo Appointments & Booking y la implementación del envío de notificaciones. Por ello, no se considera garantizado el reaprovechamiento automático de todos los cupos liberados.
 
 - La hipótesis sobre la reducción del tiempo de espera percibido es respaldada por la estructuración técnica del sistema, el cual incluye un mecanismo de registro de llegada (*check-in*) por código QR diseñado para descongestionar las ventanillas físicas.
 
