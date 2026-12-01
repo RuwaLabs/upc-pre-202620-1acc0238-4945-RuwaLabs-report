@@ -9361,8 +9361,10 @@ A continuación se presentan los aspectos principales de la reunión de planific
 | Sprint 1 Retrospective Summary  | La organización por módulos y responsables del primer sprint se retoma para el segundo. Se prioriza la integración de la navegación y los flujos administrativos para mantener una experiencia coherente entre las funcionalidades.                                |
 | **Sprint Goal & User Stories**  |                                                                                                                                                                                                                                                                    |
 | Sprint 2 Goal                   | Facilitar al personal de admisión y al Super Admin la operación diaria del establecimiento —acceso, agenda, llegada y cola, reglas e indicadores— desde la aplicación móvil administrativa; validar los flujos comprometidos al cierre del 18/11/2026.             |
-| Sprint 2 Velocity               | 84 story points                                                                                                                                                                                                                                                    |
-| Sum of Story Points             | 84                                                                                                                                                                                                                                                                 |
+| Planned Story Points | 84 story points |
+| Completed Story Points (13/11/2026) | 68 story points |
+| In Progress Story Points (13/11/2026) | 16 story points |
+| Sprint Goal Status (13/11/2026) | In progress |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -9374,7 +9376,7 @@ El **Sprint Goal** se formula desde el resultado para los usuarios, su impacto y
 >
 > *Esto se confirmará (**confirmed**) cuando el personal pueda iniciar sesión, consultar y editar bloques del calendario, registrar llegadas por QR o código, gestionar el llamado y la atención en cola, consultar indicadores y exportar un reporte; y el Super Admin pueda acceder y configurar reglas operativas, con los flujos demostrados en la aplicación y contrastados con los criterios de aceptación de las 24 historias comprometidas.*
 
-La **velocity** del Sprint 2 se estableció en **84 story points**, equivalente a la suma de las 24 historias incluidas en este sprint. El alcance se distribuye por responsable como se detalla en la [Tabla 80](#tabla-80).
+El Sprint 2 contempló un alcance planificado de **84 story points**, correspondiente a las 24 historias comprometidas. Al corte del informe, el **13 de noviembre de 2026**, se registraban **68 story points completados** y **16 story points en progreso**, según los estados de los work-items del Sprint Backlog. Por tanto, el Sprint Goal todavía se encontraba en progreso, ya que su fecha prevista de cierre era el **18 de noviembre de 2026**. El alcance se distribuye por responsable como se detalla en la [Tabla 80](#tabla-80).
 
 <a id="tabla-80"></a>
 
@@ -9466,6 +9468,8 @@ A partir de las user stories comprometidas, el equipo descompuso el trabajo en l
 | Sprint 2 | SCRUM-64 · US-53 | Exportación de Reporte Operativo                   | S2-T24              | Exportar reporte          | Seleccionar filtros y exportar el reporte operativo.                |                 10 | Didier      | In progress |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.
+
+Al **13 de noviembre de 2026**, el Sprint Backlog registraba 20 historias con sus work-items en estado `Done` y cuatro historias en estado `In progress`: US-31, US-51, US-52 y US-53. Estas últimas representaban 16 story points de trabajo pendiente. En consecuencia, el objetivo del Sprint 2 se encontraba parcialmente alcanzado y continuaba en progreso, con fecha prevista de cierre el **18 de noviembre de 2026**. Este estado corresponde al corte del informe y no representa el resultado definitivo del sprint.
 
 #### 4.2.2.4. Development Evidence for Sprint Review
 
