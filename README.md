@@ -10686,6 +10686,34 @@ El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por S
 
 Para acreditar un release TB2 hacen falta publicación trazable del APK nuevo, instalación en dispositivo, captura de versión, prueba de QR real con un paciente sintético y comprobación de la cola resultante. La prueba documental HTTP y el APK anterior no sustituyen la validación del flujo completo.
 
+### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el **Sprint 3** (periodo del 13 de noviembre al 30 de noviembre de 2026), el trabajo de desarrollo y consolidación del sistema se concentró en los repositorios `frontend-flutter-saludya`, `frontend-kotlin-saludya` y el repositorio de documentación del informe (`upc-pre-202620-1acc0238-4945-RuwaLabs-report`).
+
+En la aplicación administrativa (`frontend-flutter-saludya`), el analítico del periodo registra la actividad de los integrantes (autores como `DidierSebas` y `norahccccc`), destacando la alineación de interfaces con *mockups*, la preparación del APK interno de la solución y los desarrollos en las ramas `qr` y `settings`. Este flujo culminó con el *merge* exitoso del **Pull Request #1** (`integration/qr-settings-nov30`) hacia `develop`, incorporando la validación de lectura de cámara, la opción de registro manual de llegada (`feat(qr)`), el refresco de configuración desde teclado y sus respectivas pruebas automatizadas (`test(qr)`, `test(settings)`), como se observa en la **Figura 226**.
+
+**Figura 226**
+
+*Actividad del repositorio Flutter durante el Sprint 3*
+
+<p align="center">
+  <img src="assets/sprint3.png" alt="Actividad del repositorio Flutter durante el Sprint 3" width="100%"/>
+</p>
+
+*Nota.* Captura del panel *Insights* de GitHub del repositorio `frontend-flutter-saludya` para el periodo del 13 al 30 de noviembre de 2026.
+
+Por su parte, la aplicación nativa para pacientes (`frontend-kotlin-saludya`) alcanza un total histórico acumulado de **157 commits**. Durante el periodo del Sprint 3, la actividad (con contribuciones de `Rodri2712`, `DidierSebas` y `SeviNyO`) abarcó la adición de la librería ZXing para generación de códigos QR de citas, el manejo de conflictos de reserva y fechas pasadas, y una refactorización integral para la externalización de recursos de texto. Este trabajo se consolidó mediante el *merge* del **Pull Request #3** (`integration/qr-reservations-nov30`), integrando la verificación del *endpoint* de QR firmado y las pruebas de integración (`test(checkin)`, `test(reservations)`), como se evidencia en la **Figura 227**.
+
+**Figura 227**
+
+*Actividad del repositorio kotlin durante el Sprint 3*
+
+<p align="center">
+  <img src="assets/sprint3k.png" alt="Actividad del repositorio kotlin durante el Sprint 3" width="100%"/>
+</p>
+
+*Nota.* Captura del panel *Insights* de GitHub del repositorio `frontend-kotlin-saludya` para el periodo del 13 al 30 de noviembre de 2026.
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de Entrevistas
