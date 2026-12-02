@@ -12600,10 +12600,10 @@ El prototipo interactivo presenta los flujos principales del Landing Page y de l
 - [Mobile Applications Prototyping — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 
 <p align="center">
-  <img src="chapter-03/assets/mobile-application-prototyping.png" alt="Captura de la navegación del prototipo de SaludYa" width="85%"/>
+  <img src="assets/prototyping-navigation.png" alt="Captura del video de navegación del prototipo de SaludYa" width="85%"/>
 </p>
 
-*Nota. Captura del prototipo interactivo de las aplicaciones de SaludYa.*
+*Nota. Captura del video de navegación del prototipo interactivo de las aplicaciones de SaludYa.*
 
 ## Anexo E: Evidencias de despliegue y distribución
 
