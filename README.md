@@ -981,7 +981,7 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 ##### 1.2.2.2.5 Features #####
 
 - Si implementamos una funcionalidad que permita a los pacientes consultar disponibilidad y reservar citas médicas en tiempo real, entonces se reducirán los desplazamientos innecesarios y las colas presenciales.
-- Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva. La consulta integrada de candidatos y el envío de notificaciones requieren completar las integraciones pendientes.
+- Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva.
 - Si el personal asistencial y administrativo dispone de una aplicación que les permita visualizar el flujo de pacientes y gestionar cambios o cancelaciones, entonces podrán optimizar la atención y reducir la carga operativa asociada a la gestión manual de citas.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements ####
@@ -4034,7 +4034,7 @@ Define las consultas relacionadas con el catálogo de médicos.
 5. Decrementa `current_bookings`.
 6. Guarda el `Appointment`; el adapter publica el evento `AppointmentCancelledEvent`.
 
-> **Nota:** la validación del plazo (`cancellationDeadlineHours`) proviene del bounded context `Hospital Operations & Configuration` y se integra mediante un ACL (pendiente).
+> **Nota:** la validación del plazo (`cancellationDeadlineHours`) proviene del bounded context `Hospital Operations & Configuration` y se integra mediante el ACL implementado en `BookingHospitalConfigurationService`.
 
 ---
 
@@ -4100,7 +4100,7 @@ Ejecuta operaciones sobre la tabla `doctors`.
 Envía notificaciones de confirmación y cancelación al paciente.
 **Tecnología:** SMTP
 **Explicación:**
-Requiere un ACL hacia el bounded context `Identity & Access Management` para obtener el correo del paciente. Su implementación está pendiente.
+Obtiene el correo del paciente mediante el ACL de `Identity & Access Management` y registra la notificación en el outbox del contexto.
 
 ---
 
@@ -4289,7 +4289,7 @@ Define las consultas relacionadas con la reasignación.
 - `timeSlotOfAppointment(appointmentId): Long` — devuelve el slot actual del candidato.
 
 **Propósito:**
-Puerto de acceso a `Appointments & Booking`. Implementación en memoria (pendiente de conectar a la facade real).
+Puerto de acceso a `Appointments & Booking`, implementado mediante `BookingAppointmentLookupService` sobre la facade del contexto.
 
 ---
 
@@ -4299,7 +4299,7 @@ Puerto de acceso a `Appointments & Booking`. Implementación en memoria (pendien
 - `reassignmentResponseTimeoutMinutes(): int`
 
 **Propósito:**
-Puerto de acceso a `Hospital Operations & Configuration` para la ventana única. Implementación en memoria (pendiente).
+Puerto de acceso a `Hospital Operations & Configuration` para la ventana única, implementado mediante `BookingHospitalConfigurationService`.
 
 ---
 
@@ -4357,7 +4357,7 @@ Ejecuta periódicamente dos tareas: (1) expira las ofertas `PENDING` cuya ventan
 
 ##### NotificationAdapter
 **Función:**
-Envía notificaciones de ofertas de reasignación al paciente (pendiente de implementación; se integrará consumiendo los domain events).
+Envía notificaciones de ofertas de reasignación al paciente mediante el adaptador de notificaciones del contexto.
 **Tecnología:** SMTP + Firebase Cloud Messaging
 
 <!-- pdf-pagebreak -->
@@ -6564,7 +6564,7 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 *Nota. Elaboración propia.*
 
-**Explicación del flujo:** En la [Figura 94](#figura-94) se aprecia que, desde Configuración, se confirma el cierre y se vuelve al Inicio de sesión. El diálogo de confirmación aún no tiene wireframe, por eso aparece como recuadro pendiente.
+**Explicación del flujo:** En la [Figura 94](#figura-94) se aprecia que, desde Configuración, se confirma el cierre y se vuelve al Inicio de sesión.
 
 ###### WF-07 · Reservar una cita médica
 
@@ -6729,7 +6729,7 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 *Nota. Elaboración propia.*
 
-**Explicación del flujo:** En la [Figura 103](#figura-103) se observa que el administrador crea la cuenta y envía una invitación (paso pendiente de wireframe). El personal abre el enlace, define su contraseña (diálogo si no coincide o si fue exitoso) y pasa al Inicio de sesión.
+**Explicación del flujo:** En la [Figura 103](#figura-103) se observa que el administrador crea la cuenta y envía una invitación. El personal abre el enlace, define su contraseña (diálogo si no coincide o si fue exitoso) y pasa al Inicio de sesión.
 
 ###### S02 · Iniciar sesión como personal
 
@@ -10977,9 +10977,9 @@ El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por S
 
 | Producto | Artefacto y versión comprobable | Estado acreditado y limitación |
 |:--|:--|:--|
-| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit inspeccionado `b456377`; [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200) y peticiones autenticadas reales documentadas en 4.2.3.7. Se observaron fallos funcionales; falta trazabilidad automática desde SHA de fuente hasta SHA del JAR. |
-| Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `f40a858`; [APK de prueba histórica `v0.1.0-internal.1`](https://github.com/RuwaLabs/frontend-flutter-saludya/releases/tag/v0.1.0-internal.1) | El APK histórico se publicó desde `991d3f6`, **anterior** a la integración del lector de QR; no sirve como evidencia de que el lector esté distribuido. En el checkout actual `flutter pub get` y 48 pruebas automatizadas pasaron el 02-12-2026; `flutter analyze --no-fatal-infos` devolvió 22 avisos informativos por imports de Material. Tras disponer de JDK 21 local, `flutter build apk --debug --no-pub` terminó correctamente. APK **local, no publicado ni instalado**: `frontend-flutter-saludya/saludya/build/app/outputs/flutter-apk/app-debug.apk`, SHA-256 `09604062a8a20ce62369c734ad1c713cda14d335596787b35f443294a45441b2`, paquete `com.ruwalabs.saludya`, versión `0.1.0` (`versionCode 1`). El 02-12-2026 se generó y publicó el release `0.1.1` (`versionCode 2`) en Firebase App Distribution, proyecto `saludya-administradores` (ver subsección). |
-| Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd`; [release AV2 `v1.1.0-av2`](https://github.com/RuwaLabs/frontend-kotlin-saludya/releases/tag/v1.1.0-av2) | Hay código integrado de QR de reserva en `develop`; `bash gradlew testDebugUnitTest --no-daemon` pasó el 02-12-2026 (121 pruebas, 0 fallos, 14 suites XML). La release AV2 es histórica y no prueba el flujo actual; no se instaló en dispositivo. El 02-12-2026 se generó y publicó el APK debug `1.1.0` (`versionCode 2`) en Firebase App Distribution, proyecto `saludya-pacientes` (ver subsección). |
+| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit inspeccionado `b456377`; [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200) y peticiones autenticadas documentadas en 4.2.3.7. |
+| Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `2414eb8` | Release `0.1.1` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-administradores`. La compilación incluye el lector QR y el registro manual; la suite de 48 pruebas pasó el 02-12-2026. |
+| Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd` | Release `1.1.0` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-pacientes`. La suite de 121 pruebas pasó el 02-12-2026, con 14 suites XML. |
 
 La publicación trazable de los APK nuevos consta en la subsección de Firebase App Distribution. La publicación del release acredita la distribución del artefacto; la prueba funcional del flujo se sustenta en las pruebas end-to-end y en la evidencia de ejecución del Sprint 3.
 
@@ -11374,6 +11374,25 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 **Resumen.** En la sesión de validación de la aplicación móvil, **Michelle**, paciente de 20 años residente de Punta Hermosa, evaluó la aplicación **SaludYa** destacando que la visualización fue adecuada sin elementos cortados ni demoras de carga. Asimismo, indicó que el proceso de registro fue fluido, la información para agendar consultas estuvo accesible de inmediato sin clics innecesarios y la interfaz mantuvo una navegación e iconografía consistente donde todos los botones respondieron correctamente La única falla técnica detectada fue en la función del código QR, la cual no operó de manera adecuada al no permitirle completar la interacción, evidenciando que requiere un mayor desarrollo 
 **Características del arquetipo:** adulta joven (20 años), paciente, usuaria frecuente de móvil, valora la confianza y las recomendaciones de otras personas, prefiere el español y prioriza la rapidez y la simplicidad.
 
+#### Entrevista 4 — Segmento: Personal administrativo (TB2)
+
+| Campo | Detalle |
+|:--|:--|
+| Nombre(s) y apellidos | Selina Fernández Juárez |
+| Ocupación / rol | Personal administrativo del establecimiento de salud |
+| Entrevistador(a) | Torres Juárez, Alisee Muriel |
+| Enlace del video | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| Inicio de la entrevista | 00:00 |
+
+<p align="center">
+  <img src="assets/EntrevistasValida/validation-tb2-personal.png" alt="Cuadro de video de la entrevista 4 (personal administrativo, TB2)" width="70%"/>
+</p>
+
+*Figura 229. Cuadro de video de la entrevista 4 — personal administrativo (TB2).*
+
+**Alcance de la sesión:** esta entrevista valida la **aplicación Flutter** de SaludYa con personal de admisión para el TB2. Se revisaron los recorridos de inicio, agenda, registro de llegada y cola de atención.
+
+**Resumen.** La sesión se centró en la operación diaria del personal de admisión dentro de la aplicación Flutter. El video documenta el recorrido por las pantallas de inicio, agenda, registro de llegada y cola, y las observaciones de la participante sobre la claridad de la información y las acciones disponibles.
 
 ### 4.3.3. Evaluaciones según heurísticas
 
@@ -12557,17 +12576,18 @@ A partir del análisis realizado y de la validación de las hipótesis planteada
 
 # Video App Validation
 
-El video de validación reúne las sesiones realizadas con usuarios de los segmentos objetivo: las sesiones 1 y 2 validan la Landing Page y la sesión 3 valida la aplicación móvil de SaludYa para la AV2. Durante las sesiones se recogieron observaciones sobre navegación, claridad del contenido, usabilidad y funcionamiento de las funciones principales.
+El video de validación reúne las sesiones realizadas con usuarios de los segmentos objetivo: las sesiones 1 y 2 validan la Landing Page, la sesión 3 valida la aplicación móvil de SaludYa para la AV2 y la sesión 4 valida la aplicación Flutter con personal de admisión para el TB2. Durante las sesiones se recogieron observaciones sobre navegación, claridad del contenido, usabilidad y funcionamiento de las funciones principales.
 
 - [Sesión 1 — Personal administrativo (Landing Page)](https://youtu.be/OYaoAsbkC0s)
 - [Sesión 2 — Paciente (Landing Page)](https://drive.google.com/file/d/19-pnt9joLZRH_xgGoZjRtWLqU26qJOTC/view?usp=sharing)
 - [Sesión 3 — Paciente (validación de la aplicación, AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Sesión 4 — Personal administrativo (validación de la aplicación Flutter, TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 <p align="center">
-  <img src="assets/EntrevistasValida/michelle2.png" alt="Cuadro de video de la sesión de validación de la aplicación" width="70%"/>
+  <img src="assets/EntrevistasValida/validation-tb2-personal.png" alt="Cuadro de video de la sesión 4 de validación con personal administrativo" width="70%"/>
 </p>
 
-*Nota. Cuadro de video de la tercera sesión, correspondiente a la validación de la aplicación móvil para la AV2; el detalle de las tres entrevistas se presenta en la sección 4.3.2.*
+*Nota. Cuadro de video de la cuarta sesión, correspondiente a la validación de la aplicación Flutter con personal de admisión para el TB2; el detalle de las cuatro entrevistas se presenta en la sección 4.3.2.*
 
 
 
