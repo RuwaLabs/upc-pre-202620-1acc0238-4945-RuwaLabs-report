@@ -925,24 +925,17 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 
 El Lean UX Canvas es una herramienta metodológica que permite sintetizar y visualizar de manera estructurada los elementos clave del proyecto SaludYa. Este canvas facilita la comprensión integral del problema de negocio, las soluciones propuestas, los usuarios objetivo y los resultados esperados, proporcionando una base sólida para el desarrollo ágil del producto.
 
-<p align="center">
-
-
 <a id="figura-8"></a>
 
 **Figura 8**
 
 *Lean UX Canvas de SaludYa*
 
-<div align="left">
-<img src="https://i.imgur.com/ESmSAsu.jpeg" alt="Lean UX Canvas de SaludYa" width="100%"/>
+<div align="center">
+  <img src="https://i.imgur.com/ESmSAsu.jpeg" alt="Lean UX Canvas de SaludYa" width="100%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
-
-
-  <p align="center" style="text-align:center">Lean Ux Canvas</p>
-</p>
 
 La imagen presenta una matriz dividida en ocho secciones que abordan desde la identificación del problema de acceso a citas médicas hasta los beneficios específicos para pacientes y personal de salud. Aquí se define el problema de negocio relacionado con la dificultad de acceso oportuno a citas médicas en establecimientos públicos de salud, seguido de las ideas de solución que incluyen la reserva digital de citas, la lista de espera dinámica y el check-in mediante código QR. Los resultados empresariales se enfocan en mejorar la percepción de RuwaLabs y ayudar a los establecimientos públicos de salud a reducir colas y optimizar el aprovechamiento de sus cupos disponibles, como se observa en la [Figura 8](#figura-8).
 
@@ -9404,13 +9397,14 @@ En el Sprint 2 el equipo organizó el trabajo en función de los módulos funcio
 
 *Leadership-and-Collaboration Matrix (LACX) — Sprint 2*
 
-| Team Member (Last Name, First Name) | GitHub Username | Acceso y cuentas (IAM) | Inicio e indicadores | Agenda operativa | Cita y atención presencial | Configuración operativa | Integración de la aplicación |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Aguilar Untiveros, Rodrigo Fabrizio | Rodri2712 | C | C | C | C | L | C |
-| Meza Solórzano, Didier Sebastian | DidierSebas | C | L | C | C | C | C |
-| Montoya Nina, Paula Fernanda | SeviNyO | C | C | L | C | C | C |
-| Ramos Mera, Neo Daniel | norahccccc | L | C | C | C | C | L |
-| Torres Juárez, Alisee Muriel | lLisee1 | C | C | C | L | C | C |
+| Aspecto / Módulo | Líder (L) | Colaboradores (C) |
+| :--- | :--- | :--- |
+| Acceso y cuentas (IAM) | Ramos Mera, Neo Daniel | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel |
+| Inicio e indicadores | Meza Solórzano, Didier Sebastian | Aguilar Untiveros, Rodrigo Fabrizio; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel |
+| Agenda operativa | Montoya Nina, Paula Fernanda | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel |
+| Cita y atención presencial | Torres Juárez, Alisee Muriel | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel |
+| Configuración operativa | Aguilar Untiveros, Rodrigo Fabrizio | Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel |
+| Integración de la aplicación | Ramos Mera, Neo Daniel | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. L = Leader, C = Collaborator.*
 
@@ -9440,34 +9434,66 @@ A partir de las user stories comprometidas, el equipo descompuso el trabajo en l
 
 *Sprint Backlog 2*
 
-| Sprint # | User Story Id    | User Story Title                                   | Work-Item / Task Id | Work-Item / Task Title    | Description                                                         | Estimation (Hours) | Assigned To | Status |
-| :------- | :--------------- | :------------------------------------------------- | :------------------ | :------------------------ | :------------------------------------------------------------------ | -----------------: | :---------- | :----- |
-| Sprint 2 | SCRUM-41 · US-30 | Inicio de Sesión del Super Admin                   | S2-T01              | Acceso Super Admin        | Construir formulario y control de sesión por rol.                   |                  6 | Neo         | Done   |
-| Sprint 2 | SCRUM-42 · US-31 | Creación de Cuenta de Personal de Admisión         | S2-T02              | Alta de personal          | Construir formulario de creación y validaciones de cuenta.          |                  6 | Neo         | In progress |
-| Sprint 2 | SCRUM-43 · US-32 | Inicio de Sesión del Personal de Admisión          | S2-T03              | Acceso de admisión        | Implementar inicio de sesión y navegación al módulo administrativo. |                  6 | Neo         | Done   |
-| Sprint 2 | SCRUM-44 · US-33 | Configuración de la Duración de los Intervalos     | S2-T04              | Duración de intervalos    | Crear controles y validación de intervalos de atención.             |                  6 | Rodrigo     | Done   |
-| Sprint 2 | SCRUM-45 · US-34 | Edición de una Regla Operativa del Establecimiento | S2-T05              | Editar regla operativa    | Crear formulario de edición y confirmación de cambios.              |                 10 | Rodrigo     | Done   |
-| Sprint 2 | SCRUM-46 · US-35 | Consulta de Reglas Operativas Vigentes             | S2-T06              | Consultar reglas vigentes | Mostrar reglas y estados de la configuración.                       |                  4 | Rodrigo     | Done   |
-| Sprint 2 | SCRUM-47 · US-36 | Selección de Especialidad en la Agenda Operativa   | S2-T07              | Selector de especialidad  | Permitir elegir especialidad y filtrar la agenda .                  |                  4 | Paula       | Done   |
-| Sprint 2 | SCRUM-48 · US-37 | Consulta del Calendario Operativo                  | S2-T08              | Calendario mensual        | Mostrar fecas con bloques y estado sin bloques.                     |                  6 | Paula       | Done   |
-| Sprint 2 | SCRUM-49 · US-38 | Consulta de Bloques del Día                        | S2-T09              | Bloques por día           | Mostrar bloques correspondientes a la fecha seleccionada.           |                  6 | Paula       | Done   |
-| Sprint 2 | SCRUM-50 · US-39 | Consulta del Detalle de un Bloque                  | S2-T10              | Detalle de bloque         | Mostrar horario, profesional y disponibilidad del bloque.           |                  4 | Paula       | Done   |
-| Sprint 2 | SCRUM-51 · US-40 | Consulta de Horario por Profesional                | S2-T11              | Horario profesional       | Filtrar y consultar horarios por profesional.                       |                  6 | Paula       | Done   |
-| Sprint 2 | SCRUM-52 · US-41 | Consulta de Pacientes con Reserva en un Bloque     | S2-T12              | Reservas de bloque        | Mostrar pacientes con reserva en un bloque.                         |                  4 | Didier      | Done   |
-| Sprint 2 | SCRUM-53 · US-42 | Edición de un Bloque Horario                       | S2-T13              | Editar bloque             | Editar horario y validar cambios de un bloque.                      |                 10 | Paula       | Done   |
-| Sprint 2 | SCRUM-54 · US-43 | Registro de Llegada por Escaneo de QR              | S2-T14              | Escanear llegada          | Integrar cámara y lectura de QR para registrar la llegada.          |                 16 | Alisee      | Done   |
-| Sprint 2 | SCRUM-55 · US-44 | Registro de Llegada por Código Manual              | S2-T15              | Código manual             | Capturar y validar el código de reserva alternativo.                |                  6 | Alisee      | Done   |
-| Sprint 2 | SCRUM-56 · US-45 | Consulta de la Cola de Atención Presencial         | S2-T16              | Cola presencial           | Mostrar pacientes y estados de la cola.                             |                  6 | Alisee      | Done   |
-| Sprint 2 | SCRUM-57 · US-46 | Llamado del Siguiente Paciente                     | S2-T17              | Llamar siguiente          | Agregar acción de llamado y actualizar el estado en cola.           |                 10 | Alisee      | Done   |
-| Sprint 2 | SCRUM-58 · US-47 | Inicio de Atención de un Paciente Llamado          | S2-T18              | Iniciar atención          | Registrar inicio de atención de paciente llamado.                   |                  6 | Alisee      | Done   |
-| Sprint 2 | SCRUM-59 · US-48 | Finalización de la Atención de un Paciente         | S2-T19              | Finalizar atención        | Registrar cierre de la atención y actualizar la cola.               |                  6 | Alisee      | Done   |
-| Sprint 2 | SCRUM-60 · US-49 | Registro de Ausencia de un Paciente                | S2-T20              | Registrar ausencia        | Marcar ausencia y reflejarla en la cola.                            |                 10 | Alisee      | Done   |
-| Sprint 2 | SCRUM-61 · US-50 | Consulta de Citas Canceladas del Día               | S2-T21              | Cancelaciones del día     | Mostrar lista de citas canceladas para la jornada.                  |                  4 | Didier      | Done   |
-| Sprint 2 | SCRUM-62 · US-51 | Visualización de Indicadores del Día               | S2-T22              | Indicadores diarios       | Mostrar métricas operativas del día.                                |                 10 | Didier      | In progress |
-| Sprint 2 | SCRUM-63 · US-52 | Visualización de Demanda por Especialidad          | S2-T23              | Demanda por especialidad  | Mostrar demanda desagregada por especialidad.                       |                  6 | Didier      | In progress |
-| Sprint 2 | SCRUM-64 · US-53 | Exportación de Reporte Operativo                   | S2-T24              | Exportar reporte          | Seleccionar filtros y exportar el reporte operativo.                |                 10 | Didier      | In progress |
+*Detalle de historias y tareas del Sprint 2*
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.
+| User Story Id | User Story Title | Task Id | Task Title | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| SCRUM-41 · US-30 | Inicio de Sesión del Super Admin | S2-T01 | Acceso Super Admin | Construir formulario y control de sesión por rol. |
+| SCRUM-42 · US-31 | Creación de Cuenta de Personal de Admisión | S2-T02 | Alta de personal | Construir formulario de creación y validaciones de cuenta. |
+| SCRUM-43 · US-32 | Inicio de Sesión del Personal de Admisión | S2-T03 | Acceso de admisión | Implementar inicio de sesión y navegación al módulo administrativo. |
+| SCRUM-44 · US-33 | Configuración de la Duración de los Intervalos | S2-T04 | Duración de intervalos | Crear controles y validación de intervalos de atención. |
+| SCRUM-45 · US-34 | Edición de una Regla Operativa del Establecimiento | S2-T05 | Editar regla operativa | Crear formulario de edición y confirmación de cambios. |
+| SCRUM-46 · US-35 | Consulta de Reglas Operativas Vigentes | S2-T06 | Consultar reglas vigentes | Mostrar reglas y estados de la configuración. |
+| SCRUM-47 · US-36 | Selección de Especialidad en la Agenda Operativa | S2-T07 | Selector de especialidad | Permitir elegir especialidad y filtrar la agenda. |
+| SCRUM-48 · US-37 | Consulta del Calendario Operativo | S2-T08 | Calendario mensual | Mostrar fechas con bloques y estado sin bloques. |
+| SCRUM-49 · US-38 | Consulta de Bloques del Día | S2-T09 | Bloques por día | Mostrar bloques correspondientes a la fecha seleccionada. |
+| SCRUM-50 · US-39 | Consulta del Detalle de un Bloque | S2-T10 | Detalle de bloque | Mostrar horario, profesional y disponibilidad del bloque. |
+| SCRUM-51 · US-40 | Consulta de Horario por Profesional | S2-T11 | Horario profesional | Filtrar y consultar horarios por profesional. |
+| SCRUM-52 · US-41 | Consulta de Pacientes con Reserva en un Bloque | S2-T12 | Reservas de bloque | Mostrar pacientes con reserva en un bloque. |
+| SCRUM-53 · US-42 | Edición de un Bloque Horario | S2-T13 | Editar bloque | Editar horario y validar cambios de un bloque. |
+| SCRUM-54 · US-43 | Registro de Llegada por Escaneo de QR | S2-T14 | Escanear llegada | Integrar cámara y lectura de QR para registrar la llegada. |
+| SCRUM-55 · US-44 | Registro de Llegada por Código Manual | S2-T15 | Código manual | Capturar y validar el código de reserva alternativo. |
+| SCRUM-56 · US-45 | Consulta de la Cola de Atención Presencial | S2-T16 | Cola presencial | Mostrar pacientes y estados de la cola. |
+| SCRUM-57 · US-46 | Llamado del Siguiente Paciente | S2-T17 | Llamar siguiente | Agregar acción de llamado y actualizar el estado en cola. |
+| SCRUM-58 · US-47 | Inicio de Atención de un Paciente Llamado | S2-T18 | Iniciar atención | Registrar inicio de atención de paciente llamado. |
+| SCRUM-59 · US-48 | Finalización de la Atención de un Paciente | S2-T19 | Finalizar atención | Registrar cierre de la atención y actualizar la cola. |
+| SCRUM-60 · US-49 | Registro de Ausencia de un Paciente | S2-T20 | Registrar ausencia | Marcar ausencia y reflejarla en la cola. |
+| SCRUM-61 · US-50 | Consulta de Citas Canceladas del Día | S2-T21 | Cancelaciones del día | Mostrar lista de citas canceladas para la jornada. |
+| SCRUM-62 · US-51 | Visualización de Indicadores del Día | S2-T22 | Indicadores diarios | Mostrar métricas operativas del día. |
+| SCRUM-63 · US-52 | Visualización de Demanda por Especialidad | S2-T23 | Demanda por especialidad | Mostrar demanda desagregada por especialidad. |
+| SCRUM-64 · US-53 | Exportación de Reporte Operativo | S2-T24 | Exportar reporte | Seleccionar filtros y exportar el reporte operativo. |
+
+
+*Estimación, responsables y estado de las tareas del Sprint 2*
+
+| Task Id | Estimation (Hours) | Assigned To | Status |
+| :--- | ---: | :--- | :--- |
+| S2-T01 | 6 | Neo | Done |
+| S2-T02 | 6 | Neo | In progress |
+| S2-T03 | 6 | Neo | Done |
+| S2-T04 | 6 | Rodrigo | Done |
+| S2-T05 | 10 | Rodrigo | Done |
+| S2-T06 | 4 | Rodrigo | Done |
+| S2-T07 | 4 | Paula | Done |
+| S2-T08 | 6 | Paula | Done |
+| S2-T09 | 6 | Paula | Done |
+| S2-T10 | 4 | Paula | Done |
+| S2-T11 | 6 | Paula | Done |
+| S2-T12 | 4 | Didier | Done |
+| S2-T13 | 10 | Paula | Done |
+| S2-T14 | 16 | Alisee | Done |
+| S2-T15 | 6 | Alisee | Done |
+| S2-T16 | 6 | Alisee | Done |
+| S2-T17 | 10 | Alisee | Done |
+| S2-T18 | 6 | Alisee | Done |
+| S2-T19 | 6 | Alisee | Done |
+| S2-T20 | 10 | Alisee | Done |
+| S2-T21 | 4 | Didier | Done |
+| S2-T22 | 10 | Didier | In progress |
+| S2-T23 | 6 | Didier | In progress |
+| S2-T24 | 10 | Didier | In progress |
+
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 Al **13 de noviembre de 2026**, el Sprint Backlog registraba 20 historias con sus work-items en estado `Done` y cuatro historias en estado `In progress`: US-31, US-51, US-52 y US-53. Estas últimas representaban 16 story points de trabajo pendiente. En consecuencia, el objetivo del Sprint 2 se encontraba parcialmente alcanzado y continuaba en progreso, con fecha prevista de cierre el **18 de noviembre de 2026**. Este estado corresponde al corte del informe y no representa el resultado definitivo del sprint.
 
@@ -9497,37 +9523,37 @@ La [Tabla 83](#tabla-83) reúne los commits que respaldan estos avances, con el 
 
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 | :--- | :--- | :--- | :--- | :--- |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [5a7044a52569acb5298b85571e3e33819210f1b1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/5a7044a52569acb5298b85571e3e33819210f1b1) | feat: Inicicializando proyecto con Flutter | 30/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [05b445712c8231e600abe7e3f17d8b123228033f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [13e53e875a6ec09612b86a5cc48441b54ce9504a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/13e53e875a6ec09612b86a5cc48441b54ce9504a) | fix(auth): point Flutter API to deployed backend | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [f54100022b0e10daa85c8e313a964334ae0c1ac3](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f54100022b0e10daa85c8e313a964334ae0c1ac3) | feat(home): load staff dashboard and reservation data from backend | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [fbcac20dc85553635abe22daeee121b1ee5b5734](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/fbcac20dc85553635abe22daeee121b1ee5b5734) | feat(home): add staff overview and reservation detail screens | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [10adb156d630baec97a1f8d34724bec3b963843b](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/10adb156d630baec97a1f8d34724bec3b963843b) | feat(home): open staff dashboard after authentication | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [783650498032adb4f5029d4d72eb4c8bf93bdd1c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/783650498032adb4f5029d4d72eb4c8bf93bdd1c) | feat(home): connect arrival and queue shortcuts to existing QR module | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [893db0f707d0f8cca3b0b47f8dc06fe0265c7b8f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/893db0f707d0f8cca3b0b47f8dc06fe0265c7b8f) | fix(home): resolve staff identity and handle queue lifecycle states | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [820f2f2d50af9d8423578b9d1329a0e87be76932](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/820f2f2d50af9d8423578b9d1329a0e87be76932) | chore(home): lock scanner dependency and align analyzer style | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [cc152859ef4388321027f6d9d7822022436e2115](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc152859ef4388321027f6d9d7822022436e2115) | Domain, Application terminados | 30/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [d689c208bc2a7b65bf06bc3da044a72c75cfa6cc](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [72862e156c8589518277be06b11a183b8a6ad409](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/72862e156c8589518277be06b11a183b8a6ad409) | feat(qr): implement arrival check-in and attendance qr | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [cc0e20c1199b59d4e721ccb8a8354cc48a931765](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc0e20c1199b59d4e721ccb8a8354cc48a931765) | feat(settings): implement configuration API integration | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [b5966b61d604d1606282b050eadfb9f4b1d78039](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b5966b61d604d1606282b050eadfb9f4b1d78039) | feat(settings): implement general settings screen | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0cad45c182e13a2eef8e1dada66024ff8f6a6761](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0cad45c182e13a2eef8e1dada66024ff8f6a6761) | feat(settings): implement additional rules screen | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [83ca3e19eee6ba8262790f8137f9e8c37b912279](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/83ca3e19eee6ba8262790f8137f9e8c37b912279) | feat(settings): implement capacity editing screen | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [27ac50911e64ca26178edb96ca321a5de6235cb9](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/27ac50911e64ca26178edb96ca321a5de6235cb9) | feat(settings): implement attention intervals screen | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0ce4c7d61eb05b4266638800eb859f61f1443c1d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0ce4c7d61eb05b4266638800eb859f61f1443c1d) | fix(settings): improve capacity validation feedback | 31/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3d3448871ed1d9ae9e7c201234584b2896b4e2fb](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3d3448871ed1d9ae9e7c201234584b2896b4e2fb) | chore: configure backend API connection | 11/11/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3cb21d274752fd1924b4aae68f14c02e29626b67](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3cb21d274752fd1924b4aae68f14c02e29626b67) | feat: define patient profile API endpoints | 11/11/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [749a7261c054377af82df9cedc7fa58cc94b2925](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/749a7261c054377af82df9cedc7fa58cc94b2925) | feat: provide PatientApi through Hilt | 11/11/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [4079dc2f376ec5b613fbd0d4e800acb2e9a33afc](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/4079dc2f376ec5b613fbd0d4e800acb2e9a33afc) | feat: implement authenticated patient profile repository | 11/11/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [77961665061a9accb0b1884a46a6ab09951535a9](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/77961665061a9accb0b1884a46a6ab09951535a9) | feat: display authenticated patient profile in configuration | 11/11/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [b93f2b93af9f51406cdcebbb935cd9b7fa4bc7ac](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b93f2b93af9f51406cdcebbb935cd9b7fa4bc7ac) | fix: handle coroutine cancellation in patient profile viewmodels | 11/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [55f188213a7080573f8632e5b332666cc5d970b8](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/55f188213a7080573f8632e5b332666cc5d970b8) | fix: integrate Flutter app flows and align API usage | 12/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [b4789a5249e2ac5f696e986301c6144d7d90142b](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [492b51e295ebb75cb843238e56631e074c362755](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/492b51e295ebb75cb843238e56631e074c362755) | style: align staff screens with SaludYa mockups | 13/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [991d3f6a8d08dfc8f8e707af163311a1523d3e32](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/991d3f6a8d08dfc8f8e707af163311a1523d3e32) | chore(android): prepare SaludYa internal APK release | 13/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [aed625cb1624f8462f5121120e4b9ea997e90669](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/aed625cb1624f8462f5121120e4b9ea997e90669) | chore(qr): align reader branch with integrated staff app | 27/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [48fe27a620c2092cfb837b777554b3eb8a8e3e96](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a620c2092cfb837b777554b3eb8a8e3e96) | feat(qr): validate appointment scans and register arrivals | 27/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [545fd651f05972f3464cee3097f6cf73281f2e08](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd651f05972f3464cee3097f6cf73281f2e08) | feat(qr): add camera scanning and manual attendance fallback | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [5a7044a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/5a7044a52569acb5298b85571e3e33819210f1b1) | feat: Inicicializando proyecto con Flutter | 30/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [05b4457](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [13e53e8](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/13e53e875a6ec09612b86a5cc48441b54ce9504a) | fix(auth): point Flutter API to deployed backend | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [f541000](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f54100022b0e10daa85c8e313a964334ae0c1ac3) | feat(home): load staff dashboard and reservation data from backend | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [fbcac20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/fbcac20dc85553635abe22daeee121b1ee5b5734) | feat(home): add staff overview and reservation detail screens | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [10adb15](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/10adb156d630baec97a1f8d34724bec3b963843b) | feat(home): open staff dashboard after authentication | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [7836504](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/783650498032adb4f5029d4d72eb4c8bf93bdd1c) | feat(home): connect arrival and queue shortcuts to existing QR module | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [893db0f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/893db0f707d0f8cca3b0b47f8dc06fe0265c7b8f) | fix(home): resolve staff identity and handle queue lifecycle states | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [820f2f2](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/820f2f2d50af9d8423578b9d1329a0e87be76932) | chore(home): lock scanner dependency and align analyzer style | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [cc15285](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc152859ef4388321027f6d9d7822022436e2115) | Domain, Application terminados | 30/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [d689c20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [72862e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/72862e156c8589518277be06b11a183b8a6ad409) | feat(qr): implement arrival check-in and attendance qr | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [cc0e20c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc0e20c1199b59d4e721ccb8a8354cc48a931765) | feat(settings): implement configuration API integration | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [b5966b6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b5966b61d604d1606282b050eadfb9f4b1d78039) | feat(settings): implement general settings screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0cad45c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0cad45c182e13a2eef8e1dada66024ff8f6a6761) | feat(settings): implement additional rules screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [83ca3e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/83ca3e19eee6ba8262790f8137f9e8c37b912279) | feat(settings): implement capacity editing screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [27ac509](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/27ac50911e64ca26178edb96ca321a5de6235cb9) | feat(settings): implement attention intervals screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0ce4c7d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0ce4c7d61eb05b4266638800eb859f61f1443c1d) | fix(settings): improve capacity validation feedback | 31/10/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3d34488](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3d3448871ed1d9ae9e7c201234584b2896b4e2fb) | chore: configure backend API connection | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3cb21d2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3cb21d274752fd1924b4aae68f14c02e29626b67) | feat: define patient profile API endpoints | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [749a726](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/749a7261c054377af82df9cedc7fa58cc94b2925) | feat: provide PatientApi through Hilt | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [4079dc2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/4079dc2f376ec5b613fbd0d4e800acb2e9a33afc) | feat: implement authenticated patient profile repository | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [7796166](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/77961665061a9accb0b1884a46a6ab09951535a9) | feat: display authenticated patient profile in configuration | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [b93f2b9](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b93f2b93af9f51406cdcebbb935cd9b7fa4bc7ac) | fix: handle coroutine cancellation in patient profile viewmodels | 11/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [55f1882](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/55f188213a7080573f8632e5b332666cc5d970b8) | fix: integrate Flutter app flows and align API usage | 12/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [b4789a5](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [492b51e](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/492b51e295ebb75cb843238e56631e074c362755) | style: align staff screens with SaludYa mockups | 13/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [991d3f6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/991d3f6a8d08dfc8f8e707af163311a1523d3e32) | chore(android): prepare SaludYa internal APK release | 13/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [aed625c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/aed625cb1624f8462f5121120e4b9ea997e90669) | chore(qr): align reader branch with integrated staff app | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [48fe27a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a620c2092cfb837b777554b3eb8a8e3e96) | feat(qr): validate appointment scans and register arrivals | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [545fd65](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd651f05972f3464cee3097f6cf73281f2e08) | feat(qr): add camera scanning and manual attendance fallback | 27/11/2026 |
 
 *Nota. Elaboración del equipo RuwaLabs a partir del historial de Git, consultado el 28 de noviembre de 2026. La rama indicada contiene el commit y no implica que el cambio ya se haya integrado a develop.*
 
@@ -9761,49 +9787,621 @@ A continuación se detalla, para cada endpoint, la acción implementada, el verb
 
 ###### IAM — Identity & Access Management
 
-|  #  | Acción implementada                           | Método | Sintaxis de llamada (endpoint)       | Parámetros                                                                                   | Petición (ejemplo)                                                                                                                    | Respuesta (ejemplo)                                                                                                                                                                                         | Explicación del response                                                                           | Documentación                                                                                        |
-| :-: | :-------------------------------------------- | :----: | :----------------------------------- | :------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- |
-|  1  | Iniciar sesión del personal y del Super Admin |  POST  | /api/v1/user-accounts/login        | body: email, password                                                                      | {"email":"franco@saludya.local","password":"SaludYa#2026"}                                                                          | 200 {"challengeId":"8f2c1d40-...","maskedEmail":"f***@saludya.local","expiresAt":"2026-11-12T10:35:00Z"}                                                                                                | Valida las credenciales y envía un código de verificación al correo; no revela si el correo existe | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/login)           |
-|  2  | Completar inicio de sesión con el código      |  POST  | /api/v1/user-accounts/login/verify | body: challengeId, code                                                                    | {"challengeId":"8f2c1d40-...","code":"721305"}                                                                                      | 200 {"accessToken":"eyJhbGciOiJIUzI1NiJ9...","tokenType":"Bearer","expiresAt":"2026-11-12T11:30:00Z","userId":15,"role":"ADMISSION_STAFF","patientId":null}                                             | Devuelve el token de acceso (JWT) y el rol del usuario (ADMISSION_STAFF o SUPER_ADMIN)         | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/verifyLogin)     |
-|  3  | Reenviar el código del desafío de login       |  POST  | /api/v1/user-accounts/login/resend | body: challengeId                                                                          | {"challengeId":"8f2c1d40-..."}                                                                                                      | 200 · *sin cuerpo*                                                                                                                                                                                        | Genera y reenvía un nuevo código para el mismo desafío                                             | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/resendLoginCode) |
-|  4  | Cerrar sesión (revoca el token actual)        |  POST  | /api/v1/user-accounts/logout       | header: Authorization: Bearer &lt;token&gt;                                                      | *(sin cuerpo)*                                                                                                                        | 200 · *sin cuerpo*                                                                                                                                                                                        | Revoca la sesión Bearer vigente; responde sin contenido                                            | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/logout)          |
-|  5  | Crear cuenta de personal de admisión          |  POST  | /api/v1/user-accounts/staff        | header: Authorization (SUPER_ADMIN) · body: dni, name, lastname, birthDate, phone, email | {"dni":"70000002","name":"Franco","lastname":"Alanoca","birthDate":"1999-03-02","phone":"999888777","email":"franco@saludya.local"} | 200 {"id":15,"role":"ADMISSION_STAFF","email":"franco@saludya.local","active":true,"patientId":null,"dni":"70000002","name":"Franco","lastname":"Alanoca","birthDate":"1999-03-02","phone":"999888777"} | Crea la cuenta del personal y envía una invitación para definir contraseña                         | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/staff)           |
+| # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
+| :-: | :-- | :--: | :-- | :-- | :-- | :-- |
+| 1 | Iniciar sesión del personal y del Super Admin | POST | `/api/v1/user-accounts/login` | body: email, password | Valida las credenciales y envía un código de verificación al correo; no revela si el correo existe. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/login) |
+| 2 | Completar inicio de sesión con el código | POST | `/api/v1/user-accounts/login/verify` | body: challengeId, code | Devuelve el token de acceso (JWT) y el rol del usuario. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/verifyLogin) |
+| 3 | Reenviar el código del desafío de login | POST | `/api/v1/user-accounts/login/resend` | body: challengeId | Genera y reenvía un nuevo código para el mismo desafío. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/resendLoginCode) |
+| 4 | Cerrar sesión | POST | `/api/v1/user-accounts/logout` | header: Authorization: Bearer token | Revoca la sesión vigente. Responde sin contenido. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/logout) |
+| 5 | Crear cuenta de personal de admisión | POST | `/api/v1/user-accounts/staff` | header: Authorization (SUPER_ADMIN); body: dni, name, lastname, birthDate, phone, email | Crea la cuenta del personal y envía una invitación para definir contraseña. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/staff) |
+
+
+#### Ejemplos de peticiones y respuestas — IAM
+
+**Endpoint 1. Iniciar sesión del personal y del Super Admin**
+
+Request:
+```json
+{
+  "email": "franco@saludya.local",
+  "password": "SaludYa#2026"
+}
+```
+
+Response (200 OK):
+```json
+{
+  "challengeId": "8f2c1d40-...",
+  "maskedEmail": "f***@saludya.local",
+  "expiresAt": "2026-11-12T10:35:00Z"
+}
+```
+
+**Endpoint 2. Completar inicio de sesión con el código**
+
+Request:
+```json
+{
+  "challengeId": "8f2c1d40-...",
+  "code": "721305"
+}
+```
+
+Response (200 OK):
+```json
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiJ9...",
+  "tokenType": "Bearer",
+  "expiresAt": "2026-11-12T11:30:00Z",
+  "userId": 15,
+  "role": "ADMISSION_STAFF",
+  "patientId": null
+}
+```
+
+**Endpoint 3. Reenviar el código del desafío de login**
+
+Request:
+```json
+{
+  "challengeId": "8f2c1d40-..."
+}
+```
+
+Response:
+```text
+200 OK — Sin cuerpo de respuesta.
+```
+
+**Endpoint 4. Cerrar sesión**
+
+Request:
+```text
+Sin cuerpo de petición.
+Header: Authorization: Bearer <token>
+```
+
+Response:
+```text
+200 OK — Sin cuerpo de respuesta.
+```
+
+**Endpoint 5. Crear cuenta de personal de admisión**
+
+Request:
+```json
+{
+  "dni": "70000002",
+  "name": "Franco",
+  "lastname": "Alanoca",
+  "birthDate": "1999-03-02",
+  "phone": "999888777",
+  "email": "franco@saludya.local"
+}
+```
+
+Response (200 OK):
+```json
+{
+  "id": 15,
+  "role": "ADMISSION_STAFF",
+  "email": "franco@saludya.local",
+  "active": true,
+  "patientId": null,
+  "dni": "70000002",
+  "name": "Franco",
+  "lastname": "Alanoca",
+  "birthDate": "1999-03-02",
+  "phone": "999888777"
+}
+```
 
 ###### Appointments & Booking
 
-| # | Acción implementada | Método | Sintaxis de llamada (endpoint) | Parámetros | Petición (ejemplo) | Respuesta (ejemplo) | Explicación del response | Documentación |
-|:--:|:--|:--:|:--|:--|:--|:--|:--|:--|
-| 6 | Listar especialidades | GET | /api/v1/specialties | — | /api/v1/specialties | 200 [{"id":1,"name":"Medicina general","description":"Atención médica primaria"}] | Devuelve el catálogo de especialidades | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Specialties/getAllSpecialties) |
-| 7 | Listar doctores por especialidad | GET | /api/v1/doctors | query: specialtyId (obligatorio) | /api/v1/doctors?specialtyId=1 | 200 [{"id":7,"specialtyId":1,"name":"Ana","lastname":"Rojas"}] | Devuelve los doctores de la especialidad indicada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Doctors/getDoctorsBySpecialty) |
-| 8 | Slots de un doctor en una fecha | GET | /api/v1/time-slots | query: doctorId, date (obligatorios) | /api/v1/time-slots?doctorId=7&date=2026-11-12 | 200 [{"id":31,"doctorId":7,"date":"2026-11-12","startHour":"09:00","endHour":"09:30","room":"Consultorio 3","maxCapacity":5,"currentBookings":2,"status":"AVAILABLE"}] | Devuelve los slots del doctor en la fecha indicada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotsByDoctorAndDate) |
-| 9 | Obtener un slot por id | GET | /api/v1/time-slots/{id} | path: id | /api/v1/time-slots/31 | 200 {"id":31,"doctorId":7,"date":"2026-11-12","startHour":"09:00","endHour":"09:30","room":"Consultorio 3","maxCapacity":5,"currentBookings":2,"status":"AVAILABLE"} | Devuelve el slot solicitado con su disponibilidad | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotById) |
-| 10 | Editar un slot (doctor, horario y estado) | PUT | /api/v1/time-slots/{id} | path: id · body: doctorId, startHour, endHour, status | {"doctorId":7,"startHour":"10:00","endHour":"10:30","status":"AVAILABLE"} | 200 {"id":31,"doctorId":7,"startHour":"10:00","endHour":"10:30","status":"AVAILABLE",...} | Edita los datos del slot y devuelve el recurso actualizado | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlot) |
-| 11 | Actualizar la capacidad de un slot | PUT | /api/v1/time-slots/{id}/capacity | path: id · body: maxCapacity | {"maxCapacity":8} | 200 {"id":31,"maxCapacity":8,"currentBookings":2,"status":"AVAILABLE",...} | Actualiza la capacidad máxima del slot | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlotCapacity) |
-| 12 | Listar citas con filtros | GET | /api/v1/appointments | query: patientId, timeSlotId, doctorId, specialtyId, date, status | /api/v1/appointments?timeSlotId=31&date=2026-11-12&status=RESERVED | 200 [{"id":142,"timeSlotId":31,"patientId":1,"bookingOrder":3,"bookingCode":"RSV-000142","status":"RESERVED"}] | Devuelve las citas filtradas del bloque o de la jornada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
-| 13 | Listar citas canceladas del día | GET | /api/v1/appointments | query: date, status=CANCELLED | /api/v1/appointments?date=2026-11-12&status=CANCELLED | 200 [{"id":139,"timeSlotId":28,"patientId":4,"status":"CANCELLED"}] | Permite consultar las citas canceladas de la jornada e identificar los cupos liberados. Esta consulta no activa automáticamente el protocolo de reasignación, que actualmente se dispara por ausencias. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+| # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
+| :-: | :-- | :--: | :-- | :-- | :-- | :-- |
+| 6 | Listar especialidades | GET | `/api/v1/specialties` | — | Devuelve el catálogo de especialidades. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Specialties/getAllSpecialties) |
+| 7 | Listar doctores por especialidad | GET | `/api/v1/doctors` | query: specialtyId (obligatorio) | Devuelve los doctores de la especialidad indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Doctors/getDoctorsBySpecialty) |
+| 8 | Slots de un doctor en una fecha | GET | `/api/v1/time-slots` | query: doctorId, date (obligatorios) | Devuelve los slots del doctor en la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotsByDoctorAndDate) |
+| 9 | Obtener un slot por id | GET | `/api/v1/time-slots/{id}` | path: id | Devuelve el slot solicitado con su disponibilidad. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotById) |
+| 10 | Editar un slot (doctor, horario y estado) | PUT | `/api/v1/time-slots/{id}` | path: id; body: doctorId, startHour, endHour, status | Edita los datos del slot y devuelve el recurso actualizado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlot) |
+| 11 | Actualizar la capacidad de un slot | PUT | `/api/v1/time-slots/{id}/capacity` | path: id; body: maxCapacity | Actualiza la capacidad máxima del slot. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlotCapacity) |
+| 12 | Listar citas con filtros | GET | `/api/v1/appointments` | query: patientId, timeSlotId, doctorId, specialtyId, date, status | Devuelve las citas que coinciden con los filtros indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+| 13 | Listar citas canceladas del día | GET | `/api/v1/appointments` | query: date, status=CANCELLED | Permite consultar las citas canceladas e identificar los cupos liberados. Esta consulta no activa automáticamente la reasignación. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+
+
+#### Ejemplos de peticiones y respuestas — Appointments & Booking
+
+**Endpoint 6. Listar especialidades**
+
+Request:
+```http
+GET /api/v1/specialties
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 1,
+    "name": "Medicina general",
+    "description": "Atención médica primaria"
+  }
+]
+```
+
+**Endpoint 7. Listar doctores por especialidad**
+
+Request:
+```http
+GET /api/v1/doctors?specialtyId=1
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 7,
+    "specialtyId": 1,
+    "name": "Ana",
+    "lastname": "Rojas"
+  }
+]
+```
+
+**Endpoint 8. Slots de un doctor en una fecha**
+
+Request:
+```http
+GET /api/v1/time-slots?doctorId=7&date=2026-11-12
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 31,
+    "doctorId": 7,
+    "date": "2026-11-12",
+    "startHour": "09:00",
+    "endHour": "09:30",
+    "room": "Consultorio 3",
+    "maxCapacity": 5,
+    "currentBookings": 2,
+    "status": "AVAILABLE"
+  }
+]
+```
+
+**Endpoint 9. Obtener un slot por id**
+
+Request:
+```http
+GET /api/v1/time-slots/31
+```
+
+Response (200 OK):
+```json
+{
+  "id": 31,
+  "doctorId": 7,
+  "date": "2026-11-12",
+  "startHour": "09:00",
+  "endHour": "09:30",
+  "room": "Consultorio 3",
+  "maxCapacity": 5,
+  "currentBookings": 2,
+  "status": "AVAILABLE"
+}
+```
+
+**Endpoint 10. Editar un slot**
+
+Request:
+```http
+PUT /api/v1/time-slots/31
+```
+
+Body:
+```json
+{
+  "doctorId": 7,
+  "startHour": "10:00",
+  "endHour": "10:30",
+  "status": "AVAILABLE"
+}
+```
+
+Response (200 OK):
+```json
+{
+  "id": 31,
+  "doctorId": 7,
+  "startHour": "10:00",
+  "endHour": "10:30",
+  "status": "AVAILABLE",
+  "...": "..."
+}
+```
+
+**Endpoint 11. Actualizar la capacidad de un slot**
+
+Request:
+```http
+PUT /api/v1/time-slots/31/capacity
+```
+
+Body:
+```json
+{
+  "maxCapacity": 8
+}
+```
+
+Response (200 OK):
+```json
+{
+  "id": 31,
+  "maxCapacity": 8,
+  "currentBookings": 2,
+  "status": "AVAILABLE",
+  "...": "..."
+}
+```
+
+**Endpoint 12. Listar citas con filtros**
+
+Request:
+```http
+GET /api/v1/appointments?timeSlotId=31&date=2026-11-12&status=RESERVED
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 142,
+    "timeSlotId": 31,
+    "patientId": 1,
+    "bookingOrder": 3,
+    "bookingCode": "RSV-000142",
+    "status": "RESERVED"
+  }
+]
+```
+
+**Endpoint 13. Listar citas canceladas del día**
+
+Request:
+```http
+GET /api/v1/appointments?date=2026-11-12&status=CANCELLED
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 139,
+    "timeSlotId": 28,
+    "patientId": 4,
+    "status": "CANCELLED"
+  }
+]
+```
 
 ###### Arrival & QR Check-in
 
-| # | Acción implementada | Método | Sintaxis de llamada (endpoint) | Parámetros | Petición (ejemplo) | Respuesta (ejemplo) | Explicación del response | Documentación |
-|:--:|:--|:--:|:--|:--|:--|:--|:--|:--|
-| 14 | Registrar check-in por token QR | POST | /api/v1/check-ins/qr | body: qrToken | {"qrToken":"eyJhbGciOiJIUzI1NiJ9.qr.14f..."} | 200 {"checkInId":15,"appointmentId":142,"queueEntryId":9,"position":3,"totalInQueue":8,"status":"WAITING"} | Registra la llegada, crea el ticket y la entrada en la cola; devuelve la posición | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckIn) |
-| 15 | Registrar check-in por código de reserva | POST | /api/v1/check-ins/code | body: bookingCode | {"bookingCode":"RSV-000142"} | 200 {"checkInId":16,"appointmentId":143,"queueEntryId":10,"position":4,"totalInQueue":8,"status":"WAITING"} | Alternativa manual: registra la llegada con el código de reserva | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckInByCode) |
-| 16 | Resolver la cola de un slot en una fecha | GET | /api/v1/attendance-queues | query: timeSlotId, date (obligatorios) | /api/v1/attendance-queues?timeSlotId=31&date=2026-11-12 | 200 {"id":4,"timeSlotId":31,"date":"2026-11-12","status":"OPEN"} | Devuelve la cola de atención del slot y fecha; error si no existe | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getQueue) |
-| 17 | Listar las entradas de una cola | GET | /api/v1/attendance-queues/{id}/entries | path: id | /api/v1/attendance-queues/4/entries | 200 [{"id":9,"attendanceQueueId":4,"checkInId":15,"position":3,"status":"WAITING","calledAt":null,"attendedAt":null}] | Lista las entradas (pacientes) de la cola | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getEntries) |
-| 18 | Posición actual en la cola | GET | /api/v1/attendance-queues/{id}/position | path: id | /api/v1/attendance-queues/4/position | 200 {"position":3,"totalInQueue":8} | Devuelve la posición y el total de la cola | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getPosition_1) |
-| 19 | Llamar al siguiente paciente | POST | /api/v1/attendance-queues/{id}/call-next | path: id | /api/v1/attendance-queues/4/call-next | 200 {"id":9,"attendanceQueueId":4,"checkInId":15,"position":1,"status":"CALLED","calledAt":"2026-11-12T09:40:00Z"} | Llama al siguiente paciente en espera y devuelve su entrada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/callNext) |
-| 20 | Iniciar la atención de una entrada llamada | POST | /api/v1/queue-entries/{id}/start | path: id | /api/v1/queue-entries/9/start | 200 {"id":9,"attendanceQueueId":4,"checkInId":15,"position":1,"status":"IN_ATTENTION","calledAt":"2026-11-12T09:40:00Z","attendedAt":null} | Cambia la entrada a IN_ATTENTION | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/startAttention) |
-| 21 | Finalizar la atención de una entrada | POST | /api/v1/queue-entries/{id}/finish | path: id | /api/v1/queue-entries/9/finish | 200 {"id":9,"attendanceQueueId":4,"status":"ATTENDED","attendedAt":"2026-11-12T09:55:00Z"} | Marca la entrada como atendida | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/finishAttention) |
-| 22 | Marcar una entrada como ausente | POST | /api/v1/queue-entries/{id}/absent | path: id | /api/v1/queue-entries/10/absent | 200 {"id":10,"attendanceQueueId":4,"status":"ABSENT"} | Marca al paciente como ausente y cierra su entrada | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/markAbsent) |
+| # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
+| :-: | :-- | :--: | :-- | :-- | :-- | :-- |
+| 14 | Registrar check-in por token QR | POST | `/api/v1/check-ins/qr` | body: qrToken | Registra la llegada, crea el ticket y la entrada en la cola; devuelve la posición. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckIn) |
+| 15 | Registrar check-in por código de reserva | POST | `/api/v1/check-ins/code` | body: bookingCode | Registra la llegada utilizando el código de reserva. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckInByCode) |
+| 16 | Resolver la cola de un slot en una fecha | GET | `/api/v1/attendance-queues` | query: timeSlotId, date (obligatorios) | Devuelve la cola de atención del slot y la fecha indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getQueue) |
+| 17 | Listar las entradas de una cola | GET | `/api/v1/attendance-queues/{id}/entries` | path: id | Lista las entradas de pacientes registradas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getEntries) |
+| 18 | Consultar la posición actual en la cola | GET | `/api/v1/attendance-queues/{id}/position` | path: id | Devuelve la posición del paciente y el total de personas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getPosition_1) |
+| 19 | Llamar al siguiente paciente | POST | `/api/v1/attendance-queues/{id}/call-next` | path: id | Llama al siguiente paciente en espera y devuelve su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/callNext) |
+| 20 | Iniciar la atención de una entrada llamada | POST | `/api/v1/queue-entries/{id}/start` | path: id | Cambia el estado de la entrada a IN_ATTENTION. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/startAttention) |
+| 21 | Finalizar la atención de una entrada | POST | `/api/v1/queue-entries/{id}/finish` | path: id | Marca la entrada como atendida y registra la hora de finalización. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/finishAttention) |
+| 22 | Marcar una entrada como ausente | POST | `/api/v1/queue-entries/{id}/absent` | path: id | Marca al paciente como ausente y actualiza el estado de su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/markAbsent) |
+
+
+#### Ejemplos de peticiones y respuestas — Arrival & QR Check-in
+
+**Endpoint 14. Registrar check-in por token QR**
+
+Request:
+```http
+POST /api/v1/check-ins/qr
+```
+
+Body:
+```json
+{
+  "qrToken": "eyJhbGciOiJIUzI1NiJ9.qr.14f..."
+}
+```
+
+Response (200 OK):
+```json
+{
+  "checkInId": 15,
+  "appointmentId": 142,
+  "queueEntryId": 9,
+  "position": 3,
+  "totalInQueue": 8,
+  "status": "WAITING"
+}
+```
+
+**Endpoint 15. Registrar check-in por código de reserva**
+
+Request:
+```http
+POST /api/v1/check-ins/code
+```
+
+Body:
+```json
+{
+  "bookingCode": "RSV-000142"
+}
+```
+
+Response (200 OK):
+```json
+{
+  "checkInId": 16,
+  "appointmentId": 143,
+  "queueEntryId": 10,
+  "position": 4,
+  "totalInQueue": 8,
+  "status": "WAITING"
+}
+```
+
+**Endpoint 16. Resolver la cola de un slot en una fecha**
+
+Request:
+```http
+GET /api/v1/attendance-queues?timeSlotId=31&date=2026-11-12
+```
+
+Response (200 OK):
+```json
+{
+  "id": 4,
+  "timeSlotId": 31,
+  "date": "2026-11-12",
+  "status": "OPEN"
+}
+```
+
+**Endpoint 17. Listar las entradas de una cola**
+
+Request:
+```http
+GET /api/v1/attendance-queues/4/entries
+```
+
+Response (200 OK):
+```json
+[
+  {
+    "id": 9,
+    "attendanceQueueId": 4,
+    "checkInId": 15,
+    "position": 3,
+    "status": "WAITING",
+    "calledAt": null,
+    "attendedAt": null
+  }
+]
+```
+
+**Endpoint 18. Consultar la posición actual en la cola**
+
+Request:
+```http
+GET /api/v1/attendance-queues/4/position
+```
+
+Response (200 OK):
+```json
+{
+  "position": 3,
+  "totalInQueue": 8
+}
+```
+
+**Endpoint 19. Llamar al siguiente paciente**
+
+Request:
+```http
+POST /api/v1/attendance-queues/4/call-next
+```
+
+Response (200 OK):
+```json
+{
+  "id": 9,
+  "attendanceQueueId": 4,
+  "checkInId": 15,
+  "position": 1,
+  "status": "CALLED",
+  "calledAt": "2026-11-12T09:40:00Z"
+}
+```
+
+**Endpoint 20. Iniciar la atención de una entrada llamada**
+
+Request:
+```http
+POST /api/v1/queue-entries/9/start
+```
+
+Response (200 OK):
+```json
+{
+  "id": 9,
+  "attendanceQueueId": 4,
+  "checkInId": 15,
+  "position": 1,
+  "status": "IN_ATTENTION",
+  "calledAt": "2026-11-12T09:40:00Z",
+  "attendedAt": null
+}
+```
+
+**Endpoint 21. Finalizar la atención de una entrada**
+
+Request:
+```http
+POST /api/v1/queue-entries/9/finish
+```
+
+Response (200 OK):
+```json
+{
+  "id": 9,
+  "attendanceQueueId": 4,
+  "status": "ATTENDED",
+  "attendedAt": "2026-11-12T09:55:00Z"
+}
+```
+
+**Endpoint 22. Marcar una entrada como ausente**
+
+Request:
+```http
+POST /api/v1/queue-entries/10/absent
+```
+
+Response (200 OK):
+```json
+{
+  "id": 10,
+  "attendanceQueueId": 4,
+  "status": "ABSENT"
+}
+```
 
 ###### Hospital Operations & Configuration
 
-| # | Acción implementada | Método | Sintaxis de llamada (endpoint) | Parámetros | Petición (ejemplo) | Respuesta (ejemplo) | Explicación del response | Documentación |
-|:--:|:--|:--:|:--|:--|:--|:--|:--|:--|
-| 23 | Leer la configuración del establecimiento | GET | /api/v1/config | — | /api/v1/config | 200 {"id":1,"maxCapacityPerSlot":5,"bookingOrderScope":"PER_SPECIALTY","checkInToleranceMinutes":15,"postCallToleranceMinutes":10,"reassignmentResponseTimeoutMin":5,"bookingCutoffTime":"18:00","cancellationDeadlineHours":24,"attendanceQueueVisible":true,"updatedAt":"2026-11-11T18:00:00Z"} | Devuelve la configuración vigente del establecimiento | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getConfiguration) |
-| 24 | Actualizar la configuración del establecimiento | PUT | /api/v1/config | body: maxCapacityPerSlot, bookingOrderScope, checkInToleranceMinutes, postCallToleranceMinutes, reassignmentResponseTimeoutMin, bookingCutoffTime, cancellationDeadlineHours, attendanceQueueVisible | {"maxCapacityPerSlot":6,"checkInToleranceMinutes":20,"postCallToleranceMinutes":10,"reassignmentResponseTimeoutMin":10,"bookingCutoffTime":"18:00","cancellationDeadlineHours":48,"attendanceQueueVisible":true} | 200 {"id":1,"maxCapacityPerSlot":6,...,"updatedAt":"2026-11-12T09:15:00Z"} | Actualiza la configuración y devuelve el recurso actualizado | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/updateConfiguration) |
-| 25 | Obtener el panel de métricas del día | GET | /api/v1/config/dashboard | query: date (opcional) | /api/v1/config/dashboard?date=2026-11-12 | 200 {"configurationId":1,"metrics":[{"name":"scheduledToday","value":42},{"name":"pendingToday","value":12},{"name":"cancelledToday","value":7},{"name":"attendedToday","value":28},{"name":"absentToday","value":2}],"externalDataAvailable":false,...} | Devuelve las métricas operativas del día | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getDashboard) |
-| 26 | Generar un reporte por rango de fechas | GET | /api/v1/config/reports | query: from, to, format (obligatorios; format por defecto JSON) | /api/v1/config/reports?from=2026-11-01&to=2026-11-12&format=CSV | 200 {"format":"CSV","generatedAt":"2026-11-12T09:20:00Z","content":"especialidad;reservas;canceladas;atendidas\nMedicina general;18;2;14\nPediatría;11;1;9"} | Genera el reporte del rango indicado en el formato solicitado | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/generateReport) |
+| # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
+| :-: | :-- | :--: | :-- | :-- | :-- | :-- |
+| 23 | Leer la configuración del establecimiento | GET | `/api/v1/config` | — | Devuelve la configuración vigente del establecimiento. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getConfiguration) |
+| 24 | Actualizar la configuración del establecimiento | PUT | `/api/v1/config` | body: maxCapacityPerSlot, bookingOrderScope, checkInToleranceMinutes, postCallToleranceMinutes, reassignmentResponseTimeoutMin, bookingCutoffTime, cancellationDeadlineHours, attendanceQueueVisible | Actualiza la configuración y devuelve los valores actualizados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/updateConfiguration) |
+| 25 | Obtener el panel de métricas del día | GET | `/api/v1/config/dashboard` | query: date (opcional) | Devuelve las métricas operativas correspondientes a la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getDashboard) |
+| 26 | Generar un reporte por rango de fechas | GET | `/api/v1/config/reports` | query: from, to, format (obligatorios; format por defecto JSON) | Genera un reporte del periodo solicitado en el formato indicado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/generateReport) |
+
+
+#### Ejemplos de peticiones y respuestas — Hospital Operations & Configuration
+
+**Endpoint 23. Leer la configuración del establecimiento**
+
+Request:
+```http
+GET /api/v1/config
+```
+
+Response (200 OK):
+```json
+{
+  "id": 1,
+  "maxCapacityPerSlot": 5,
+  "bookingOrderScope": "PER_SPECIALTY",
+  "checkInToleranceMinutes": 15,
+  "postCallToleranceMinutes": 10,
+  "reassignmentResponseTimeoutMin": 5,
+  "bookingCutoffTime": "18:00",
+  "cancellationDeadlineHours": 24,
+  "attendanceQueueVisible": true,
+  "updatedAt": "2026-11-11T18:00:00Z"
+}
+```
+
+**Endpoint 24. Actualizar la configuración del establecimiento**
+
+Request:
+```http
+PUT /api/v1/config
+```
+
+Body:
+```json
+{
+  "maxCapacityPerSlot": 6,
+  "checkInToleranceMinutes": 20,
+  "postCallToleranceMinutes": 10,
+  "reassignmentResponseTimeoutMin": 10,
+  "bookingCutoffTime": "18:00",
+  "cancellationDeadlineHours": 48,
+  "attendanceQueueVisible": true
+}
+```
+
+Response (200 OK):
+```json
+{
+  "id": 1,
+  "maxCapacityPerSlot": 6,
+  "...": "...",
+  "updatedAt": "2026-11-12T09:15:00Z"
+}
+```
+
+**Endpoint 25. Obtener el panel de métricas del día**
+
+Request:
+```http
+GET /api/v1/config/dashboard?date=2026-11-12
+```
+
+Response (200 OK):
+```json
+{
+  "configurationId": 1,
+  "metrics": [
+    {
+      "name": "scheduledToday",
+      "value": 42
+    },
+    {
+      "name": "pendingToday",
+      "value": 12
+    },
+    {
+      "name": "cancelledToday",
+      "value": 7
+    },
+    {
+      "name": "attendedToday",
+      "value": 28
+    },
+    {
+      "name": "absentToday",
+      "value": 2
+    }
+  ],
+  "externalDataAvailable": false,
+  "...": "..."
+}
+```
+
+**Endpoint 26. Generar un reporte por rango de fechas**
+
+Request:
+```http
+GET /api/v1/config/reports?from=2026-11-01&to=2026-11-12&format=CSV
+```
+
+Response (200 OK):
+```json
+{
+  "format": "CSV",
+  "generatedAt": "2026-11-12T09:20:00Z",
+  "content": "especialidad;reservas;canceladas;atendidas\nMedicina general;18;2;14\nPediatría;11;1;9"
+}
+```
 
 ##### Evidencias de la documentación desplegada
 
