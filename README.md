@@ -11240,7 +11240,7 @@ El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por S
 
 | Producto | Artefacto y versión comprobable | Estado acreditado y limitación |
 |:--|:--|:--|
-| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit `6acb031`; JAR desplegado `faeddaaa…` (reconstruido desde `develop` el 02-12-2026, 08:19 UTC); [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200), servicio `active` con `NRestarts=0` tras el redespliegue y peticiones autenticadas documentadas en 4.2.3.7. |
+| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit `5e6d08b`; JAR desplegado `cb9f4395…` (02-12-2026, 15:33 UTC; sesión de paciente de 24 h); [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200), servicio `active` con `NRestarts=0` tras el redespliegue y peticiones autenticadas documentadas en 4.2.3.7. El JAR previo `faeddaaa…` (`6acb031`) se conserva como respaldo. |
 | Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `2414eb8` | Release `0.1.1` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-administradores`. La compilación incluye el lector QR y el registro manual; la suite de 48 pruebas pasó el 02-12-2026. |
 | Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd` | Release `1.1.0` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-pacientes`. La suite de 121 pruebas pasó el 02-12-2026, con 14 suites XML. |
 
@@ -11277,7 +11277,9 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 El release quedó publicado y visible en la consola de Firebase, con su versión, commit y enlace de distribución.
 
-Los archivos locales verificados son `saludya/build/app/outputs/flutter-apk/app-release.apk` (Flutter, **69 259 002 bytes**) y `app/build/outputs/apk/debug/app-debug.apk` (Kotlin, **23 967 438 bytes**), con los SHA-256 de la tabla. Las capturas de consola muestran la lista de versiones, pero **no muestran instalaciones ni testers asignados**; los enlaces de descarga temporales no se publican por expirar. Los releases son anteriores al redespliegue del backend del 02-12-2026 (08:19 UTC) descrito en 4.2.3.7.
+**Hotfix de sesión y check-in — 02-12-2026, 15:33 UTC.** Se desplegó el backend `5e6d08b` (JAR `cb9f4395…`) con sesiones de paciente de 24 horas y se publicó la aplicación Kotlin `1.1.1` (`versionCode 3`, commit `9e85522`) en Firebase App Distribution: [release `56o7kg7kpsiro`](https://console.firebase.google.com/project/saludya-pacientes/appdistribution/app/android:pe.edu.upc.saludya/releases/56o7kg7kpsiro), SHA-256 `a4f185fdd02f0d0ab2f18c52a9e544b95ef5402c1e943e8d6778b5e9a29f26ff`. El APK redirige al inicio de sesión cuando el backend responde 401, conserva las citas atendidas del día para consultar el ticket y la cola, y retira el texto que indicaba que el QR era solo ilustrativo. Las capturas de la versión `1.1.0` se conservan como evidencia de la distribución anterior.
+
+Los archivos locales verificados son `saludya/build/app/outputs/flutter-apk/app-release.apk` (Flutter, **69 259 002 bytes**) y `app/build/outputs/apk/debug/app-debug.apk` (Kotlin, **23 983 758 bytes** para la versión `1.1.1`), con los SHA-256 de la tabla y del hotfix. Las capturas de consola muestran la lista de versiones, pero **no muestran instalaciones ni testers asignados**; los enlaces de descarga temporales no se publican por expirar. Los releases `0.1.1` y `1.1.0` son anteriores al redespliegue de las 08:19 UTC; el hotfix Kotlin `1.1.1` se publicó después del despliegue backend de las 15:33 UTC.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
