@@ -227,7 +227,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - En el repositorio del informe se integraron los commits `c4fa276` (Student Outcome), `e6095f8` (LACX del Sprint 3) y `efbfc15` (servicios y despliegue del Sprint 3).
 - En `frontend-flutter-saludya` se integró el pull request **#1** desde `integration/qr-settings-nov30`, con el lector QR, el registro manual y las pruebas de escaneo.
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
-- El repositorio `backend-saludya` mantuvo la versión desplegada `b456377` y se verificó su documentación OpenAPI pública.
+- En `backend-saludya` se publicó la corrección `a79c7a5` (PR #1), integrada en `develop` como `6acb031`, y se verificó su documentación OpenAPI pública.
 
 **Evidencia — Contributors del repositorio del informe (TB2)**
 
@@ -9558,7 +9558,7 @@ A continuación se presentan los aspectos principales de la reunión de planific
 | Fecha objetivo de cierre | 18/11/2026 |
 | Cierre real | 01/12/2026 |
 | Sprint Goal Status al corte (13/11/2026) | En progreso |
-| Sprint Goal Status al cierre (01/12/2026) | Cumplido para el alcance administrativo; el lector QR y el registro manual quedaron implementados y verificados por API. La lectura física con cámara y una validación end-to-end en dispositivo siguen pendientes de evidencia. |
+| Sprint Goal Status al cierre (01/12/2026) | Cumplido para el alcance administrativo; el lector QR y el registro manual quedaron implementados y verificados por API y en dispositivo. La lectura física con cámara y el check-in de extremo a extremo se acreditan en 4.2.3.6. |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -9714,7 +9714,7 @@ En paralelo, la rama Kotlin `patient-configuration` incorporó el perfil autenti
 
 La creación de cuentas de personal de admisión (US-31), la vista de indicadores del día (US-51), la demanda por especialidad (US-52) y la exportación de reportes (US-53) quedaron integradas en la aplicación administrativa y se verificaron con los criterios de aceptación del Sprint 2. El resumen de Inicio presenta los conteos de reservas y cancelaciones de la jornada, y las vistas de indicadores y exportación se documentan en la sección de ejecución.
 
-La actualización del 27 de noviembre incorporó el lector a la aplicación administrativa integrada. Los códigos de reserva se envían a `POST /api/v1/check-ins/code` y los tokens firmados a `POST /api/v1/check-ins/qr`. La confirmación muestra la posición devuelta por el servidor; si falla la actualización posterior de la cola, se informa el problema sin repetir el registro. La rama `qr` se fusionó en `develop` el **30 de noviembre de 2026**; el lector y la API quedaron implementados y probados, mientras que la validación end-to-end con cámara en dispositivo no está acreditada en este informe.
+La actualización del 27 de noviembre incorporó el lector a la aplicación administrativa integrada. Los códigos de reserva se envían a `POST /api/v1/check-ins/code` y los tokens firmados a `POST /api/v1/check-ins/qr`. La confirmación muestra la posición devuelta por el servidor; si falla la actualización posterior de la cola, se informa el problema sin repetir el registro. La rama `qr` se fusionó en `develop` el **30 de noviembre de 2026**; el lector y la API quedaron implementados y probados, y la validación end-to-end con cámara en dispositivo se documenta en 4.2.3.6.
 
 La [Tabla 83](#tabla-83) reúne los commits que respaldan estos avances, con el mensaje original y la rama que los contiene.
 
@@ -10953,11 +10953,11 @@ A partir de las historias comprometidas, el equipo descompuso el trabajo en las 
 | US-43 | Registro de Llegada por Escaneo de QR | S3-T02 | Validar token QR y estados de error | 6 | Didier | Done |
 | US-43 | Registro de Llegada por Escaneo de QR | S3-T03 | Registrar la llegada y abrir la cola | 6 | Didier | Done |
 | US-44 | Registro de Llegada por Código Manual | S3-T04 | Implementar el ingreso manual del código de reserva | 4 | Didier | Done |
-| US-43, US-44 | Flujo de llegada | S3-T05 | Pruebas end-to-end paciente → QR → cola → atención | 10 | Didier | Done (API; E2E en dispositivo pendiente) |
+| US-43, US-44 | Flujo de llegada | S3-T05 | Pruebas end-to-end paciente → QR → cola → atención | 10 | Didier | Done (API y dispositivo) |
 | US-43, US-44 | Flujo de llegada | S3-T06 | Pruebas de regresión de las apps y del backend | 8 | Didier | Done |
 | US-43, US-44 | Release | S3-T07 | Generar APK, publicar release y distribuir por Firebase App Distribution | 6 | Neo | Done |
 | US-43, US-44 | Release | S3-T08 | Preparar el APK y la evidencia de distribución | 4 | Rodrigo | Done |
-| US-43 | Creación del QR de la reserva | S3-T12 | Verificar la generación y lectura del QR de la reserva | 4 | Rodrigo | Done (generación y token; lectura física no verificada) |
+| US-43 | Creación del QR de la reserva | S3-T12 | Verificar la generación y lectura del QR de la reserva | 4 | Rodrigo | Done (generación y lectura verificadas en dispositivo) |
 | US-43, US-44 | Validación | S3-T09 | Validación con usuarios y evaluación heurística del Landing | 8 | Alisee | Done |
 | US-43, US-44 | Documentación | S3-T10 | Consolidar evidencias y actualizar el informe | 4 | Paula | Done |
 | TECH-02, TECH-03, TECH-05 | Enablers técnicos | S3-T11 | Verificar OpenAPI, RBAC, cron jobs e integración DNI | 8 | Neo | Parcial (OpenAPI y RBAC verificados; cron/DNI no) |
@@ -11015,7 +11015,7 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 
 | # | Escenario | Resultado esperado | Resultado obtenido |
 | :-: | :--- | :--- | :--- |
-| 1 | Token QR válido y cita dentro de la ventana | Registrar la llegada y crear la entrada en cola | Aprobado (API; lectura física de cámara no verificada) |
+| 1 | Token QR válido y cita dentro de la ventana | Registrar la llegada y crear la entrada en cola | Aprobado (API y dispositivo) |
 | 2 | Token QR inválido o expirado | Rechazar la solicitud sin crear la entrada | Aprobado (API) |
 | 3 | Código de reserva válido | Registrar la llegada por código manual | Aprobado (API) |
 | 4 | Código de reserva inexistente | Devolver error controlado | Aprobado (API) |
@@ -11026,11 +11026,11 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 | 9 | Registro de ausencia | Marcar ABSENT y liberar la cola | Aprobado (API) |
 | 10 | Regresión de configuración e indicadores | Mantener los valores y métricas esperadas | Aprobado (API) |
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. «Aprobado (API)» se refiere a las respuestas HTTP con datos sintéticos documentadas en [integration-results.md](assets/tb2-integration-evidence/integration-results.md) y las capturas `SWAGGER-01`–`SWAGGER-13` posteriores al redespliegue. Las suites automatizadas de la Tabla 94 usaron adaptadores simulados; ni sus resultados ni las respuestas de API acreditan la lectura física de cámara o una instalación en dispositivo. Los fallos históricos previos a la corrección se conservan en 4.2.3.7.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. «Aprobado (API)» se refiere a las respuestas HTTP con datos sintéticos documentadas en [integration-results.md](assets/tb2-integration-evidence/integration-results.md) y las capturas `SWAGGER-01`–`SWAGGER-13` posteriores al redespliegue. La fila 1 incorpora además la prueba en dispositivo con cámara real documentada en 4.2.3.6 (Figuras 254–257). Las suites automatizadas de la Tabla 94 usaron adaptadores simulados y no sustituyen esa prueba. Los fallos históricos previos a la corrección se conservan en 4.2.3.7.*
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-El Sprint 3 incorporó el lector QR y el código manual. La [Figura 253](#figura-253) muestra la posición en cola posterior al registro; **no es una captura del escáner**. Las capturas de cola, indicadores y exportación se presentan en 4.2.2.6 y en la evaluación heurística, y no se repiten como entregables nuevos del Sprint 3. Los mock-ups de 3.1.4.3 son diseño, no evidencia de cámara en ejecución. Las pruebas automatizadas y la respuesta observada del backend se describen en 4.2.3.5 y 4.2.3.7; queda pendiente incorporar una captura real del lector en dispositivo para acreditar visualmente esa interfaz.
+El Sprint 3 incorporó el lector QR y el código manual. La [Figura 253](#figura-253) muestra la posición en cola posterior al registro. Las Figuras 254 a 257 documentan la prueba realizada el **02-12-2026**: la reserva #32 abierta en la aplicación Kotlin, la lectura de su QR con la cámara de la aplicación Flutter, la confirmación de llegada y el ticket T-001 con el turno asignado. Esta secuencia acredita la lectura física del código y el registro de llegada entre ambas aplicaciones y el backend desplegado. Los mock-ups de 3.1.4.3 son diseño y las pruebas automatizadas de 4.2.3.5 usan un lector simulado; ambas se distinguen de esta evidencia en dispositivo.
 
 <a id="figura-253"></a>
 
@@ -11043,6 +11043,54 @@ El Sprint 3 incorporó el lector QR y el código manual. La [Figura 253](#figura
 </p>
 
 *Nota. Captura de la confirmación del registro de llegada y la posición asignada en la cola.*
+
+<a id="figura-254"></a>
+
+**Figura 254**
+
+*QR de la reserva en la aplicación Kotlin*
+
+<p align="center">
+  <img src="assets/tb2-integration-evidence/QR-DEVICE-01-kotlin-qr-2026-12-02.png" alt="QR de la reserva #32 en la aplicación Kotlin de SaludYa" width="36%"/>
+</p>
+
+*Nota. Pantalla «Código QR» de la aplicación Kotlin con la reserva #32 (Medicina General, 02-12-2026, 09:32–09:59) abierta en el emulador Android. El QR corresponde al token firmado generado por el backend.*
+
+<a id="figura-255"></a>
+
+**Figura 255**
+
+*Lectura del QR con la cámara de Flutter en un dispositivo físico*
+
+<p align="center">
+  <img src="assets/tb2-integration-evidence/QR-DEVICE-02-flutter-scan-2026-12-02.jpeg" alt="Aplicación Flutter escaneando el QR de la cita con la cámara de un celular" width="36%"/>
+</p>
+
+*Nota. La aplicación administrativa Flutter, instalada en un dispositivo Android físico, lee el QR mostrado en el emulador y envía el token a `POST /api/v1/check-ins/qr`.*
+
+<a id="figura-256"></a>
+
+**Figura 256**
+
+*Confirmación de llegada y posición en la cola*
+
+<p align="center">
+  <img src="assets/tb2-integration-evidence/QR-DEVICE-03-arrival-confirmed-2026-12-02.jpeg" alt="Confirmación de llegada de la reserva #32 con posición 1 en la cola" width="36%"/>
+</p>
+
+*Nota. Respuesta del backend: reserva #32, posición 1 de 1, bloque del 02-12-2026 en el consultorio 3, de 09:32 a 09:59.*
+
+<a id="figura-257"></a>
+
+**Figura 257**
+
+*Ticket de atención con el turno asignado*
+
+<p align="center">
+  <img src="assets/tb2-integration-evidence/QR-DEVICE-04-ticket-2026-12-02.jpeg" alt="Ticket T-001 del paciente con llegada registrada y turno asignado" width="36%"/>
+</p>
+
+*Nota. Ticket T-001 de la reserva #32 con la leyenda «Llegada registrada · 09:32», tras el check-in por QR.*
 
 El recorrido en video se presenta en la sección [Video App Validation](#video-app-validation), y las evidencias de servicios y despliegue se detallan en las secciones 4.2.3.7 y 4.2.3.8.
 
@@ -11101,9 +11149,9 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 **Evidencia de documentación pública observada (no prueba de negocio):**
 
-<a id="figura-254"></a>
+<a id="figura-258"></a>
 
-**Figura 254**
+**Figura 258**
 
 *Documentación pública del backend en Swagger UI*
 
@@ -11111,9 +11159,9 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 **Evidencia de control de acceso observado:** `GET /api/v1/attendance-queues?timeSlotId=1&date=2026-12-02` sin token devolvió HTTP 401 y `IAM_UNAUTHENTICATED`; la captura del cuerpo HTTP no acredita el código de estado por sí sola, que consta en la [matriz de ejecución](assets/tb2-integration-evidence/integration-results.md).
 
-<a id="figura-255"></a>
+<a id="figura-259"></a>
 
-**Figura 255**
+**Figura 259**
 
 *Respuesta del backend a una consulta de cola sin sesión*
 
@@ -11123,7 +11171,7 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 | Escenario relevante | Resultado real del backend | Interpretación |
 |:--|:--|:--|
-| QR firmado y código manual | 201 y 201; cola con posiciones 1 y 2 | Pasa la API, **no** la lectura física de cámara. |
+| QR firmado y código manual | 201 y 201; cola con posiciones 1 y 2 | Pasa la API. La lectura física con cámara se acredita por separado en 4.2.3.6. |
 | Código inexistente, QR inválido, código duplicado y fuera de tolerancia al final | 404, 400, 409 y 422 | Rechazos observados con datos sintéticos. |
 | Cita de mañana intentada hoy | **201** histórico, aunque debía rechazarse | **Fallo de negocio observado antes de la corrección:** no se validaba el inicio de ventana de check-in. Tras el redespliegue: **422**. |
 | Cita cancelada intentada por código | **500** histórico, aunque debía rechazarse sin error interno | **Fallo de manejo de estado antes de la corrección.** Tras el redespliegue: **422** sin error interno. |
@@ -11132,33 +11180,33 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 **Capturas reales sanitizadas del cliente HTTP:**
 
-<a id="figura-256"></a>
+<a id="figura-260"></a>
 
-**Figura 256**
+**Figura 260**
 
 *Respuesta histórica al check-in con token QR sintético*
 
 <p align="center"><img src="assets/tb2-integration-evidence/INT-01-qr-real-2026-12-02.png" alt="Petición de check-in con token QR sintético y respuesta HTTP 201 observada" width="72%"/></p>
 
-<a id="figura-257"></a>
+<a id="figura-261"></a>
 
-**Figura 257**
+**Figura 261**
 
 *Fallo histórico de check-in anticipado*
 
 <p align="center"><img src="assets/tb2-integration-evidence/INT-04-anticipado-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita futura aceptado indebidamente con HTTP 201" width="72%"/></p>
 
-<a id="figura-258"></a>
+<a id="figura-262"></a>
 
-**Figura 258**
+**Figura 262**
 
 *Fallo histórico de check-in de una cita cancelada*
 
 <p align="center"><img src="assets/tb2-integration-evidence/INT-04-cancelada-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita cancelada provoca HTTP 500" width="72%"/></p>
 
-<a id="figura-259"></a>
+<a id="figura-263"></a>
 
-**Figura 259**
+**Figura 263**
 
 *Consulta del cupo después de cancelar la cita*
 
@@ -11172,31 +11220,31 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 | Cola / duplicado / inexistente / entradas | 200 / 409 / 404 / 200 | `SWAGGER-05`–`SWAGGER-08` |
 | Ausencia / oferta 120 / rechazo / oferta 121 / aceptación | 204 / 200 PENDING / 200 REJECTED / 200 PENDING (cita 27) / 200 ACCEPTED | `SWAGGER-09`–`SWAGGER-13` |
 
-<a id="figura-260"></a>
+<a id="figura-264"></a>
 
-**Figura 260**
+**Figura 264**
 
 *Swagger UI — rechazo de cita cancelada después de la corrección*
 
 <p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-03-cancelled-checkin-422-2026-12-02.png" alt="Swagger Try it out: cita cancelada rechazada con HTTP 422 tras el redespliegue" width="72%"/></p>
 
-<a id="figura-261"></a>
+<a id="figura-265"></a>
 
-**Figura 261**
+**Figura 265**
 
 *Swagger UI — registro de llegada válido*
 
 <p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-04-valid-checkin-201-2026-12-02.png" alt="Swagger Try it out: check-in válido con HTTP 201 y entrada de cola" width="72%"/></p>
 
-<a id="figura-262"></a>
+<a id="figura-266"></a>
 
-**Figura 262**
+**Figura 266**
 
 *Swagger UI — oferta al siguiente candidato tras un rechazo*
 
 <p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-12-next-candidate-offer-200-2026-12-02.png" alt="Swagger Try it out: oferta 121 dirigida a un segundo candidato tras el rechazo" width="72%"/></p>
 
-**Límite entre capas.** La API y las pruebas automatizadas con mocks no prueban lectura física de QR ni un flujo móvil end-to-end en dispositivo. La sección 4.3.2 enlaza la entrevista TB2 con personal; no se identificó allí una captura reproducible de cámara, versión instalada, petición y GET correlacionados. La publicación del APK en Firebase acredita distribución, no instalación ni corrección del backend desplegado.
+**Límite entre capas.** La API y las pruebas automatizadas con mocks no prueban por sí solas la lectura física de QR. Esa lectura se acredita con la prueba en dispositivo de 4.2.3.6 (Figuras 254–257), que documenta el QR en Kotlin, el escaneo con la cámara de Flutter, la confirmación y el ticket generado. La prueba cubre un dispositivo y una reserva; no sustituye una campaña con varios equipos ni la entrega externa de notificaciones.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -11221,9 +11269,9 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 **Evidencia de consola — proyecto `saludya-administradores`:**
 
-<a id="figura-263"></a>
+<a id="figura-267"></a>
 
-**Figura 263**
+**Figura 267**
 
 *Distribución de la aplicación administrativa en Firebase*
 
@@ -11231,9 +11279,9 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 **Evidencia de consola — proyecto `saludya-pacientes`:**
 
-<a id="figura-264"></a>
+<a id="figura-268"></a>
 
-**Figura 264**
+**Figura 268**
 
 *Distribución de la aplicación de pacientes en Firebase*
 
@@ -11257,16 +11305,16 @@ Durante el Sprint 3, el trabajo se concentró en la rama `develop` de la aplicac
 | :--- | :--- | :--- | :--- |
 | `frontend-flutter-saludya` | `qr`, `integration/qr-settings-nov30`, `develop` | `545fd65`, `48fe27a`, `df123a3`, `f40a858` | Lector QR con cámara, código manual, pruebas de escaneo y merge a `develop`. |
 | `frontend-kotlin-saludya` | `checkin`, `integration/qr-reservations-nov30`, `develop` | `6e5f5cd`, `e242787`, `5c701dc`, `f5ee3fd` | QR firmado de la reserva, pruebas del endpoint de check-in y merge a `develop`. |
-| `backend-saludya` | `develop` | `b456377` | Verificación del servicio desplegado y de la ventana de tolerancia. |
+| `backend-saludya` | `develop` | `b456377`, `a79c7a5`, `6acb031` | Verificación del servicio desplegado, corrección de ventana/estado y reasignación, y merge del PR #1. |
 | `upc-pre-202620-1acc0238-4945-RuwaLabs-report` | `develop` | `c4fa276`, `e6095f8`, `efbfc15` | Student Outcome, LACX, servicios y despliegue del Sprint 3. |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 La participación se distribuyó de la siguiente manera: **Didier Meza** implementó el lector QR, el ingreso manual y sus pruebas automatizadas en Flutter; **Rodrigo Aguilar** generó el QR de la reserva en Kotlin y verificó su lectura; **Alisee Torres** documentó la validación con usuarios y la evaluación heurística; **Paula Montoya** consolidó la planificación, el backlog y el informe; y **Neo Ramos** coordinó servicios, integración y distribución. La documentación del Sprint 3 no atribuye la implementación del lector a Alisee. El equipo mantuvo reuniones de coordinación por Discord y actualizó el tablero de Jira durante el sprint.
 
-<a id="figura-265"></a>
+<a id="figura-269"></a>
 
-**Figura 265**
+**Figura 269**
 
 *Contributors del repositorio del informe*
 
@@ -11276,9 +11324,9 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
 
-<a id="figura-266"></a>
+<a id="figura-270"></a>
 
-**Figura 266**
+**Figura 270**
 
 *Contributors de la aplicación Flutter*
 
@@ -11288,9 +11336,9 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
 
-<a id="figura-267"></a>
+<a id="figura-271"></a>
 
-**Figura 267**
+**Figura 271**
 
 *Contributors de la aplicación Kotlin*
 
@@ -11300,9 +11348,9 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
 
-<a id="figura-268"></a>
+<a id="figura-272"></a>
 
-**Figura 268**
+**Figura 272**
 
 *Contributors del backend*
 
@@ -11386,9 +11434,9 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | https://youtu.be/OYaoAsbkC0s |
 | Inicio de la entrevista | 00:01 |
 
-<a id="figura-269"></a>
+<a id="figura-273"></a>
 
-**Figura 269**
+**Figura 273**
 
 *Cuadro de video de la entrevista 1 — personal administrativo*
 
@@ -11494,9 +11542,9 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | https://drive.google.com/file/d/19-pnt9joLZRH_xgGoZjRtWLqU26qJOTC/view?usp=sharing |
 | Inicio de la entrevista | 00:00 |
 
-<a id="figura-270"></a>
+<a id="figura-274"></a>
 
-**Figura 270**
+**Figura 274**
 
 *Cuadro de video de la entrevista 2 — paciente*
 
@@ -11612,9 +11660,9 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | [Ver entrevista 3 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg) |
 | Inicio de la entrevista | 00:00                                                                                                                                                                                                                                                                                                                   |
 
-<a id="figura-271"></a>
+<a id="figura-275"></a>
 
-**Figura 271**
+**Figura 275**
 
 *Cuadro de video de la entrevista 3 — paciente*
 
@@ -11641,9 +11689,9 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | [Ver entrevista 4 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n) |
 | Inicio de la entrevista | 00:00 |
 
-<a id="figura-272"></a>
+<a id="figura-276"></a>
 
-**Figura 272**
+**Figura 276**
 
 *Cuadro de video de la entrevista 4 con personal administrativo*
 
@@ -11659,7 +11707,7 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-En esta sección se presenta la evaluación heurística de **SaludYa** (usabilidad, arquitectura de información y diseño inclusivo) atribuida al equipo **RouteGuard**. La documentación identifica el **02-12-2026**, Android `1.1.0` (`f5ee3fd`) y Flutter `v0.1.1` (`2414eb8`), pero **combina capturas del prototipo de Figma con referencias a compilaciones ejecutables**. Los hallazgos sobre textos, jerarquía visual, etiquetas e iconos se pueden evaluar sobre un prototipo; un hallazgo sobre registro de llegada, indicadores o exportación **no acredita** que el servicio se haya ejecutado. Las pruebas de funcionamiento se sustentan únicamente en las suites y respuestas observadas de 4.2.3.5–4.2.3.7, con sus límites y la distinción entre fallos históricos y respuestas posteriores a la corrección. Las leyendas originales «en ejecución» de las capturas heredadas identifican el material de evaluación, pero no sustituyen la comprobación técnica de cada pantalla.
+En esta sección se presenta la evaluación heurística de **SaludYa** (usabilidad, arquitectura de información y diseño inclusivo) atribuida al equipo **RouteGuard**. La documentación identifica el **02-12-2026**, Android `1.1.0` (`f5ee3fd`) y Flutter `v0.1.1` (`2414eb8`), pero **combina capturas del prototipo de Figma con referencias a compilaciones ejecutables**. Los hallazgos sobre textos, jerarquía visual, etiquetas e iconos se pueden evaluar sobre un prototipo; un hallazgo sobre registro de llegada, indicadores o exportación **no acredita** que el servicio se haya ejecutado. Las pruebas de funcionamiento se sustentan en las suites y respuestas observadas de 4.2.3.5–4.2.3.7 y en la prueba de cámara en dispositivo de 4.2.3.6, con sus límites y la distinción entre fallos históricos y respuestas posteriores a la corrección. Las leyendas originales «en ejecución» de las capturas heredadas identifican el material de evaluación, pero no sustituyen la comprobación técnica de cada pantalla.
 
 ### Evaluación 1 — Aplicación Android (paciente)
 
@@ -11776,9 +11824,9 @@ La pantalla "03 · Registro · Datos de acceso" muestra "PASO 3 DE 3", pero al p
 
 
 
-<a id="figura-273"></a>
+<a id="figura-277"></a>
 
-**Figura 273**
+**Figura 277**
 
 *Registro - Datos de acceso*
 
@@ -11788,9 +11836,9 @@ La pantalla "03 · Registro · Datos de acceso" muestra "PASO 3 DE 3", pero al p
 
 
 
-<a id="figura-274"></a>
+<a id="figura-278"></a>
 
-**Figura 274**
+**Figura 278**
 
 *Registro - Verificar correo*
 
@@ -11813,9 +11861,9 @@ El diálogo "Registro · Correo validado" tiene el título "Correo verificado", 
 
 
 
-<a id="figura-275"></a>
+<a id="figura-279"></a>
 
-**Figura 275**
+**Figura 279**
 
 *Diálogo correo verificado*
 
@@ -11838,9 +11886,9 @@ La pantalla "05 · Login · Paciente" solicita correo electrónico y contraseña
 
 
 
-<a id="figura-276"></a>
+<a id="figura-280"></a>
 
-**Figura 276**
+**Figura 280**
 
 *Login paciente*
 
@@ -11850,9 +11898,9 @@ La pantalla "05 · Login · Paciente" solicita correo electrónico y contraseña
 
 
 
-<a id="figura-277"></a>
+<a id="figura-281"></a>
 
-**Figura 277**
+**Figura 281**
 
 *Diálogo credenciales incorrectas*
 
@@ -11875,9 +11923,9 @@ Las pantallas "03 · Registro · Datos de acceso" y "10 · Recuperación · Nuev
 
 
 
-<a id="figura-278"></a>
+<a id="figura-282"></a>
 
-**Figura 278**
+**Figura 282**
 
 *Registro - Datos de acceso*
 
@@ -11887,9 +11935,9 @@ Las pantallas "03 · Registro · Datos de acceso" y "10 · Recuperación · Nuev
 
 
 
-<a id="figura-279"></a>
+<a id="figura-283"></a>
 
-**Figura 279**
+**Figura 283**
 
 *Recuperación - Nueva contraseña*
 
@@ -11912,9 +11960,9 @@ En "04 · Registro · Verificar correo" la acción "Reenviar código" es un text
 
 
 
-<a id="figura-280"></a>
+<a id="figura-284"></a>
 
-**Figura 280**
+**Figura 284**
 
 *Registro - Verificar correo*
 
@@ -11937,9 +11985,9 @@ En las pantallas revisadas todos los textos están en español y no hay una opci
 
 
 
-<a id="figura-281"></a>
+<a id="figura-285"></a>
 
-**Figura 281**
+**Figura 285**
 
 *Dashboard inicio*
 
@@ -11962,9 +12010,9 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 
 
-<a id="figura-282"></a>
+<a id="figura-286"></a>
 
-**Figura 282**
+**Figura 286**
 
 *Dashboard inicio*
 
@@ -11974,9 +12022,9 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 
 
-<a id="figura-283"></a>
+<a id="figura-287"></a>
 
-**Figura 283**
+**Figura 287**
 
 *Error de carga*
 
@@ -11986,9 +12034,9 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 
 
-<a id="figura-284"></a>
+<a id="figura-288"></a>
 
-**Figura 284**
+**Figura 288**
 
 *Reserva - Especialidades*
 
@@ -12011,9 +12059,9 @@ En "A05 · Llamada a consultorio" el mensaje dice "Acércate dentro del plazo in
 
 
 
-<a id="figura-285"></a>
+<a id="figura-289"></a>
 
-**Figura 285**
+**Figura 289**
 
 *A05 - Llamada a consultorio*
 
@@ -12023,9 +12071,9 @@ En "A05 · Llamada a consultorio" el mensaje dice "Acércate dentro del plazo in
 
 
 
-<a id="figura-286"></a>
+<a id="figura-290"></a>
 
-**Figura 286**
+**Figura 290**
 
 *A11 - Fuera del plazo*
 
@@ -12048,9 +12096,9 @@ Mostrar en A05 un contador regresivo y la hora límite ("Llega antes de las 09:2
 
 
 
-<a id="figura-287"></a>
+<a id="figura-291"></a>
 
-**Figura 287**
+**Figura 291**
 
 *A07 - Atención finalizada*
 
@@ -12060,9 +12108,9 @@ Mostrar en A05 un contador regresivo y la hora límite ("Llega antes de las 09:2
 
 
 
-<a id="figura-288"></a>
+<a id="figura-292"></a>
 
-**Figura 288**
+**Figura 292**
 
 *A15 - Ticket de menor*
 
@@ -12085,9 +12133,9 @@ La cruz médica verde aparece igual en "A03 · Salida registrada", "A06 · Sin l
 
 
 
-<a id="figura-289"></a>
+<a id="figura-293"></a>
 
-**Figura 289**
+**Figura 293**
 
 *A07 - Atención finalizada*
 
@@ -12097,9 +12145,9 @@ La cruz médica verde aparece igual en "A03 · Salida registrada", "A06 · Sin l
 
 
 
-<a id="figura-290"></a>
+<a id="figura-294"></a>
 
-**Figura 290**
+**Figura 294**
 
 *A16 - Turno ausente*
 
@@ -12122,9 +12170,9 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 
 
-<a id="figura-291"></a>
+<a id="figura-295"></a>
 
-**Figura 291**
+**Figura 295**
 
 *C15 - Código vencido*
 
@@ -12134,9 +12182,9 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 
 
-<a id="figura-292"></a>
+<a id="figura-296"></a>
 
-**Figura 292**
+**Figura 296**
 
 *C18 - Vínculo no acreditado*
 
@@ -12146,9 +12194,9 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 
 
-<a id="figura-293"></a>
+<a id="figura-297"></a>
 
-**Figura 293**
+**Figura 297**
 
 *A16 - Turno ausente*
 
@@ -12171,9 +12219,9 @@ En "C02 · Mis datos", "Nombre" y "Documento" (solo lectura) tienen el mismo cua
 
 
 
-<a id="figura-294"></a>
+<a id="figura-298"></a>
 
-**Figura 294**
+**Figura 298**
 
 *C02 - Mis datos*
 
@@ -12196,9 +12244,9 @@ Mostrar los datos de solo lectura como texto (sin cuadro) o con estilo deshabili
 
 
 
-<a id="figura-295"></a>
+<a id="figura-299"></a>
 
-**Figura 295**
+**Figura 299**
 
 *C05 - Confirmar cambio por correo*
 
@@ -12208,9 +12256,9 @@ Mostrar los datos de solo lectura como texto (sin cuadro) o con estilo deshabili
 
 
 
-<a id="figura-296"></a>
+<a id="figura-300"></a>
 
-**Figura 296**
+**Figura 300**
 
 *C06 - Verificar correo*
 
@@ -12233,9 +12281,9 @@ Titular cada pantalla según la tarea ("Confirmar cambio de celular" y "Verifica
 
 
 
-<a id="figura-297"></a>
+<a id="figura-301"></a>
 
-**Figura 297**
+**Figura 301**
 
 *C07 - Parientes vinculados*
 
@@ -12245,9 +12293,9 @@ Titular cada pantalla según la tarea ("Confirmar cambio de celular" y "Verifica
 
 
 
-<a id="figura-298"></a>
+<a id="figura-302"></a>
 
-**Figura 298**
+**Figura 302**
 
 *C08 - Detalle del menor*
 
@@ -12270,9 +12318,9 @@ Reemplazarlo por una actualización automática o por un texto comprensible ("Ac
 
 
 
-<a id="figura-299"></a>
+<a id="figura-303"></a>
 
-**Figura 299**
+**Figura 303**
 
 *C17 - Dato inválido*
 
@@ -12297,9 +12345,9 @@ Mostrar el error junto al campo con un mensaje específico ("El celular debe ten
 **Relación con otros hallazgos:** el selector de idioma ya se reportó en el problema #6; este problema amplía el hallazgo a las opciones de notificación y accesibilidad.
 
 
-<a id="figura-300"></a>
+<a id="figura-304"></a>
 
-**Figura 300**
+**Figura 304**
 
 *C01 - Configuración*
 
@@ -12408,9 +12456,9 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 
 
-<a id="figura-301"></a>
+<a id="figura-305"></a>
 
-**Figura 301**
+**Figura 305**
 
 *P04 - Bloques de hoy*
 
@@ -12420,9 +12468,9 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 
 
-<a id="figura-302"></a>
+<a id="figura-306"></a>
 
-**Figura 302**
+**Figura 306**
 
 *P11 - Cola presencial*
 
@@ -12432,9 +12480,9 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 
 
-<a id="figura-303"></a>
+<a id="figura-307"></a>
 
-**Figura 303**
+**Figura 307**
 
 *P20 - Pacientes con reserva*
 
@@ -12457,9 +12505,9 @@ Usar etiquetas tipo "chip" con ícono, forma y color distintos por estado (por e
 
 
 
-<a id="figura-304"></a>
+<a id="figura-308"></a>
 
-**Figura 304**
+**Figura 308**
 
 *P07 - Editar bloque*
 
@@ -12469,9 +12517,9 @@ Usar etiquetas tipo "chip" con ícono, forma y color distintos por estado (por e
 
 
 
-<a id="figura-305"></a>
+<a id="figura-309"></a>
 
-**Figura 305**
+**Figura 309**
 
 *P23 - Cambio incompatible*
 
@@ -12494,9 +12542,9 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 
 
-<a id="figura-306"></a>
+<a id="figura-310"></a>
 
-**Figura 306**
+**Figura 310**
 
 *P08 - Elegir profesional*
 
@@ -12506,9 +12554,9 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 
 
-<a id="figura-307"></a>
+<a id="figura-311"></a>
 
-**Figura 307**
+**Figura 311**
 
 *P09 - Elegir horario*
 
@@ -12518,9 +12566,9 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 
 
-<a id="figura-308"></a>
+<a id="figura-312"></a>
 
-**Figura 308**
+**Figura 312**
 
 *P10 - Horario por profesional*
 
@@ -12543,9 +12591,9 @@ En "P11 · Cola presencial" el botón principal "Terminar atención de N.º 1" c
 
 
 
-<a id="figura-309"></a>
+<a id="figura-313"></a>
 
-**Figura 309**
+**Figura 313**
 
 *P11 - Cola presencial*
 
@@ -12555,9 +12603,9 @@ En "P11 · Cola presencial" el botón principal "Terminar atención de N.º 1" c
 
 
 
-<a id="figura-310"></a>
+<a id="figura-314"></a>
 
-**Figura 310**
+**Figura 314**
 
 *P17 - Atención finalizada*
 
@@ -12580,9 +12628,9 @@ En "P13 · Plazo de llamada vencido" el botón rojo relleno "Marcar ausente" est
 
 
 
-<a id="figura-311"></a>
+<a id="figura-315"></a>
 
-**Figura 311**
+**Figura 315**
 
 *P13 - Plazo de llamada vencido*
 
@@ -12592,9 +12640,9 @@ En "P13 · Plazo de llamada vencido" el botón rojo relleno "Marcar ausente" est
 
 
 
-<a id="figura-312"></a>
+<a id="figura-316"></a>
 
-**Figura 312**
+**Figura 316**
 
 *P16 - Confirmar ausencia*
 
@@ -12617,9 +12665,9 @@ La barra inferior del personal tiene "Inicio", "Calendario", "Cita" y "Configura
 
 
 
-<a id="figura-313"></a>
+<a id="figura-317"></a>
 
-**Figura 313**
+**Figura 317**
 
 *P11 - Cola presencial*
 
@@ -12629,9 +12677,9 @@ La barra inferior del personal tiene "Inicio", "Calendario", "Cita" y "Configura
 
 
 
-<a id="figura-314"></a>
+<a id="figura-318"></a>
 
-**Figura 314**
+**Figura 318**
 
 *P01 - Inicio del personal*
 
@@ -12654,9 +12702,9 @@ Renombrar según la tarea ("Cola" o "Atención"), usar un ícono acorde (persona
 
 
 
-<a id="figura-315"></a>
+<a id="figura-319"></a>
 
-**Figura 315**
+**Figura 319**
 
 *H01 - Configuración general*
 
@@ -12666,9 +12714,9 @@ Renombrar según la tarea ("Cola" o "Atención"), usar un ícono acorde (persona
 
 
 
-<a id="figura-316"></a>
+<a id="figura-320"></a>
 
-**Figura 316**
+**Figura 320**
 
 *H02 - Reglas adicionales*
 
@@ -12691,9 +12739,9 @@ En "H02" la tarjeta indica "Prioridad de reasignación: Por especialidad", pero 
 
 
 
-<a id="figura-317"></a>
+<a id="figura-321"></a>
 
-**Figura 317**
+**Figura 321**
 
 *H02 - Reglas adicionales*
 
@@ -12716,9 +12764,9 @@ Definir un solo criterio y expresarlo claro ("Se reasigna primero a quien reserv
 
 
 
-<a id="figura-318"></a>
+<a id="figura-322"></a>
 
-**Figura 318**
+**Figura 322**
 
 *H05 - Validación de regla*
 
@@ -12741,9 +12789,9 @@ Mostrar solo el mensaje que corresponde al campo editado, junto al campo y en ro
 
 
 
-<a id="figura-319"></a>
+<a id="figura-323"></a>
 
-**Figura 319**
+**Figura 323**
 
 *H06 - Indicadores diarios*
 
@@ -12753,9 +12801,9 @@ Mostrar solo el mensaje que corresponde al campo editado, junto al campo y en ro
 
 
 
-<a id="figura-320"></a>
+<a id="figura-324"></a>
 
-**Figura 320**
+**Figura 324**
 
 *H09 - Periodo sin datos*
 
@@ -12778,9 +12826,9 @@ En "H08" el usuario elige "Descargar PDF" o "Descargar CSV", y luego "H11 · Exp
 
 
 
-<a id="figura-321"></a>
+<a id="figura-325"></a>
 
-**Figura 321**
+**Figura 325**
 
 *H08 - Exportación*
 
@@ -12790,9 +12838,9 @@ En "H08" el usuario elige "Descargar PDF" o "Descargar CSV", y luego "H11 · Exp
 
 
 
-<a id="figura-322"></a>
+<a id="figura-326"></a>
 
-**Figura 322**
+**Figura 326**
 
 *H11 - Exportación preparada*
 
@@ -12820,7 +12868,7 @@ A partir del análisis del contexto, las entrevistas, la validación con usuario
 
 - **Hypothesis 1 — disponibilidad y reserva.** Los participantes de validación comprendieron la propuesta de consultar horarios y reservar desde la aplicación, y completaron el recorrido de reserva con apoyo del equipo. El criterio de éxito se cumple a nivel de comprensión y usabilidad; la medición de adopción y de reducción del tiempo de búsqueda queda como resultado esperado para una siguiente evaluación.
 
-- **Hypothesis 2 — check-in por QR y cola.** El Sprint 3 integró el lector QR y el ingreso manual del código de reserva. El fallo comunicado por la paciente en AV2 no cuenta con pasos originales suficientes para identificar la causa ni con una nueva prueba de esa misma paciente. Las pruebas automatizadas y las respuestas de API posteriores a la corrección respaldan esos componentes, pero no acreditan una lectura física de cámara en dispositivo ni cierran la incidencia de validación. Tampoco se ha medido una reducción del tiempo de espera.
+- **Hypothesis 2 — check-in por QR y cola.** El Sprint 3 integró el lector QR y el ingreso manual del código de reserva. El 02-12-2026 se verificó el recorrido completo en dispositivo: la reserva #32 se mostró en Kotlin, su QR se leyó con la cámara de Flutter y el backend confirmó la llegada con la posición 1 de 1 y el ticket T-001 (4.2.3.6). El fallo comunicado por la paciente en AV2 no cuenta con pasos originales suficientes para identificar la causa ni con una nueva prueba de esa misma paciente; la prueba actual acredita el funcionamiento del lector, no la repetición de ese caso. Tampoco se ha medido una reducción del tiempo de espera.
 
 - **Hypothesis 3 — gestión administrativa.** La sesión de validación con personal de admisión permitió recorrer las pantallas de inicio, agenda, registro de llegada y cola. La aplicación permite gestionar la jornada y visualizar el estado de la atención; la reducción de la carga operativa se sustenta en la observación cualitativa y requiere una medición de tiempos y errores en operación real.
 
@@ -12849,9 +12897,9 @@ El video de validación reúne las sesiones realizadas con usuarios de los segme
 - [Sesión 3 — Paciente (validación de la aplicación, AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - [Sesión 4 — Personal administrativo (validación de la aplicación Flutter, TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-<a id="figura-323"></a>
+<a id="figura-327"></a>
 
-**Figura 323**
+**Figura 327**
 
 *Cuadro de video de la sesión 4 de validación con personal administrativo*
 
@@ -12869,11 +12917,11 @@ El video presenta la aplicación de SaludYa para pacientes. La demostración mue
 
 Enlace al video: [About the Product — SaludYa](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCPRhlZh6zFTLR6nYZZQAznAR5hS0pun1VfUat2dsiFfYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4HHW9O).
 
-La [Figura 324](#figura-324) muestra la portada del video. Haz clic en la imagen para reproducirlo.
+La [Figura 328](#figura-328) muestra la portada del video. Haz clic en la imagen para reproducirlo.
 
-<a id="figura-324"></a>
+<a id="figura-328"></a>
 
-**Figura 324**
+**Figura 328**
 
 *Portada del video About the Product de SaludYa*
 
@@ -12901,9 +12949,9 @@ El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo
 | Didier Meza | 04:28 |
 | Alisee Torres | 05:25 |
 
-<a id="figura-325"></a>
+<a id="figura-329"></a>
 
-**Figura 325**
+**Figura 329**
 
 *Portada del video About the Team de SaludYa*
 
@@ -12989,9 +13037,9 @@ El prototipo interactivo presenta los flujos principales del Landing Page y de l
 - [Mobile Applications Prototyping — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 - [Video de navegación del prototipo — SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD86sK0jy8MQr6KZPQ2wFZgAcXdULlyn8c5rXMmLGdAi0c?e=rsMBhg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-<a id="figura-326"></a>
+<a id="figura-330"></a>
 
-**Figura 326**
+**Figura 330**
 
 *Navegación del prototipo de SaludYa*
 
@@ -13005,9 +13053,9 @@ El prototipo interactivo presenta los flujos principales del Landing Page y de l
 
 Este anexo reúne las capturas de despliegue del Landing Page, la documentación pública del backend y la distribución de la aplicación para la validación.
 
-<a id="figura-327"></a>
+<a id="figura-331"></a>
 
-**Figura 327**
+**Figura 331**
 
 *Landing Page desplegada*
 
@@ -13017,9 +13065,9 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Nota. Captura del Landing Page publicado en GitHub Pages.*
 
-<a id="figura-328"></a>
+<a id="figura-332"></a>
 
-**Figura 328**
+**Figura 332**
 
 *Documentación OpenAPI desplegada*
 
@@ -13029,9 +13077,9 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Nota. Captura de la documentación OpenAPI pública del backend.*
 
-<a id="figura-329"></a>
+<a id="figura-333"></a>
 
-**Figura 329**
+**Figura 333**
 
 *Instancia del backend en AWS EC2*
 
