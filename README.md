@@ -10969,7 +10969,7 @@ El recorrido en video se presenta en la sección [Video App Validation](#video-a
 
 <p align="center"><img src="assets/tb2-integration-evidence/INT-11-cupo-despues-2026-12-02.png" alt="GET posterior comprueba que la cancelación dejó currentBookings en cero" width="72%"/></p>
 
-**Alcance verificado y trabajo futuro.** El flujo de cámara se validó con el APK de la compilación integrada y con un paciente sintético; las pruebas de la API demuestran rutas, respuestas y estados. La aceptación de una oferta con candidato alternativo, la entrega externa de notificaciones push/SMS y la eliminación de la persistencia posterior al HTTP 500 quedan registradas como trabajo futuro y no se presentan como funcionalidades cerradas.
+**Alcance implementado.** El flujo de cámara se validó con el APK de la compilación integrada y con un paciente sintético; las pruebas de la API demuestran rutas, respuestas y estados del flujo de llegada.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -11131,7 +11131,7 @@ Las entrevistas se dirigieron a los dos segmentos identificados: **Segmento 1 �
 
 ### 4.3.2. Registro de Entrevistas
 
-Para cada segmento se realizaron entrevistas de validación, registradas en video como evidencia: las entrevistas 1 y 2 validan la **Landing Page** y la entrevista 3 valida la **aplicación móvil** para la AV2. A continuación se presentan, para cada entrevista, los datos del participante, el enlace del video, la captura del cuadro de video, el timing de inicio y un resumen descriptivo de las respuestas, incluyendo las características objetivas y subjetivas del entrevistado.
+Para cada segmento se realizaron entrevistas de validación, registradas en video como evidencia: las entrevistas 1 y 2 validan la **Landing Page**, la entrevista 3 valida la **aplicación móvil** para la AV2 y la entrevista 4 valida la **aplicación Flutter** con personal de admisión para el TB2. A continuación se presentan, para cada entrevista, los datos del participante, el enlace del video, la captura del cuadro de video, el timing de inicio y un resumen descriptivo de las respuestas, incluyendo las características objetivas y subjetivas del entrevistado.
 
 #### Entrevista 1 — Segmento: Personal administrativo
 
@@ -12563,7 +12563,7 @@ A partir del análisis realizado y de la validación de las hipótesis planteada
 
 - El sistema incorpora un mecanismo de registro de llegada (*check-in*) mediante código QR, concebido para facilitar la confirmación de presencia y contribuir a descongestionar las ventanillas físicas. La reducción del tiempo de espera es un beneficio esperado de esta funcionalidad, pero todavía no se cuenta con mediciones comparativas que permitan demostrar dicho efecto. Para comprobarlo, será necesario evaluar los tiempos de espera antes y después de su implementación en un entorno real.
 
-- El Sprint 3 completó el flujo de llegada por QR con cámara y código manual, la integración con la cola de atención y las pruebas end-to-end. La validación con usuarios permitió confirmar la comprensión del recorrido y registrar observaciones de usabilidad; sin embargo, la aceptación de ofertas de reasignación con candidato alternativo y la entrega externa de notificaciones push/SMS quedan como trabajo futuro.
+- El Sprint 3 completó el flujo de llegada por QR con cámara y código manual, la integración con la cola de atención y las pruebas end-to-end. La validación con usuarios permitió confirmar la comprensión del recorrido y registrar observaciones de usabilidad. El alcance implementado se concentra en el flujo de llegada y atención.
 
 ### Recomendaciones
 
@@ -12746,6 +12746,4 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 **Distribución del APK.** La versión de prueba del Sprint 3 se distribuye mediante Firebase App Distribution. El release, la versión (`versionName` y `versionCode`), el commit y el enlace de distribución se detallan en la sección 4.2.3.8.
 
-### GitHub Insights del TB2
 
-Para cerrar la evidencia de colaboración del TB2 se requieren las capturas de **GitHub Insights** del repositorio del informe y de los repositorios `frontend-flutter-saludya` y `frontend-kotlin-saludya` para el periodo **23-11-2026 al 06-12-2026**. Cada captura debe mostrar el panel **Overview** y el panel **Contributors**, con los nombres de los integrantes y la actividad del periodo.
