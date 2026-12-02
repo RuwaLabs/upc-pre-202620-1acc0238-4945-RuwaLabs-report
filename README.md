@@ -30,17 +30,18 @@
 
 <p align="center" style="text-align:center"><strong>Integrantes</strong></p>
 
-<table align="center" border="0" cellspacing="0" cellpadding="0" style="border:none; border-collapse:collapse; margin-left:auto; margin-right:auto;">
-  <tr>
-    <th style="border:none; padding:4px 14px; text-align:left;">Código</th>
-    <th style="border:none; padding:4px 14px; text-align:left;">Apellidos y nombres</th>
-  </tr>
-  <tr><td style="border:none; padding:4px 14px;">u202318309</td><td style="border:none; padding:4px 14px;">Aguilar Untiveros, Rodrigo Fabrizio</td></tr>
-  <tr><td style="border:none; padding:4px 14px;">u202319950</td><td style="border:none; padding:4px 14px;">Meza Solórzano, Didier Sebastian</td></tr>
-  <tr><td style="border:none; padding:4px 14px;">u20241d934</td><td style="border:none; padding:4px 14px;">Montoya Nina, Paula Fernanda</td></tr>
-  <tr><td style="border:none; padding:4px 14px;">u20241e418</td><td style="border:none; padding:4px 14px;">Ramos Mera, Neo Daniel</td></tr>
-  <tr><td style="border:none; padding:4px 14px;">u202624323</td><td style="border:none; padding:4px 14px;">Torres Juárez, Alisee Muriel</td></tr>
-</table>
+<p align="center" style="text-align:center; line-height:1.6;">
+  <span style="display:inline-block; width:110px; text-align:left;">u202318309</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Aguilar Untiveros, Rodrigo Fabrizio</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u202319950</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Meza Solórzano, Didier Sebastian</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u20241d934</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Montoya Nina, Paula Fernanda</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u20241e418</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Ramos Mera, Neo Daniel</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u202624323</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Torres Juárez, Alisee Muriel</span>
+</p>
 
 <p align="center" style="text-align:center"><strong>Período 202620</strong></p>
 <p align="center" style="text-align:center"><strong>Diciembre 2026</strong></p>
