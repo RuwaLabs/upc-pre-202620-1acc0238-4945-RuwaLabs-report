@@ -26,15 +26,28 @@
 
 <p align="center" style="text-align:center"><strong>Proyecto:</strong> SaludYa</p>
 
+<br>
+
 <p align="center" style="text-align:center"><strong>Integrantes</strong></p>
 
-<p align="center"><img src="assets/integrantes-caratula.svg" alt="Integrantes: u202318309 Aguilar Untiveros, Rodrigo Fabrizio; u202319950 Meza Solórzano, Didier Sebastian; u20241d934 Montoya Nina, Paula Fernanda; u20241e418 Ramos Mera, Neo Daniel; u202624323 Torres Juárez, Alisee Muriel" width="420"></p>
+<p align="center" style="text-align:center; line-height:1.6;">
+  <span style="display:inline-block; width:110px; text-align:left;">u202318309</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Aguilar Untiveros, Rodrigo Fabrizio</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u202319950</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Meza Solórzano, Didier Sebastian</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u20241d934</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Montoya Nina, Paula Fernanda</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u20241e418</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Ramos Mera, Neo Daniel</span><br>
+  <span style="display:inline-block; width:110px; text-align:left;">u202624323</span>
+  <span style="display:inline-block; width:280px; text-align:left;">Torres Juárez, Alisee Muriel</span>
+</p>
 
 <p align="center" style="text-align:center"><strong>Período 202620</strong></p>
-
 <p align="center" style="text-align:center"><strong>Diciembre 2026</strong></p>
 
 
+---
 <!-- pdf-pagebreak -->
 # Registro de Versiones del Informe
 
@@ -198,9 +211,6 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
 - El repositorio `backend-saludya` mantuvo la versión desplegada `b456377` y se verificó su documentación OpenAPI pública.
 
- <!-- pdf-pagebreak -->
-
-
 **Evidencia — Contributors del repositorio del informe (TB2)**
 
 <p align="center">
@@ -349,6 +359,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
       - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
       - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
 - [Capítulo IV: Product Implementation & Validation](#capítulo-iv-product-implementation--validation)
+  - [4. Product Implementation & Validation](#4-product-implementation--validation)
   - [4.1. Software Configuration Management](#41-software-configuration-management)
     - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
     - [4.1.2. Source Code Management](#412-source-code-management)
@@ -586,6 +597,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+<!-- pdf-pagebreak -->
 ## Objetivos SMART – Montoya Nina, Paula Fernanda
 
 **Plan de desarrollo profesional:** Profundizar en la ingeniería y gestión de datos y en la arquitectura de software, combinando certificaciones técnicas con una maestría orientada a la especialización, como se detalla en la [Tabla 6](#tabla-6).
@@ -968,9 +980,9 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 - Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva.
 - Si el personal asistencial y administrativo dispone de una aplicación que les permita visualizar el flujo de pacientes y gestionar cambios o cancelaciones, entonces podrán optimizar la atención y reducir la carga operativa asociada a la gestión manual de citas.
 
-<!-- pdf-pagebreak -->
-
 #### 1.2.2.3. Lean UX Hypothesis Statements ####
+
+<!-- pdf-pagebreak -->
 
 
 - **Hypothesis Statement 1**
@@ -990,41 +1002,33 @@ La reasignación implementada se activa por ausencia; la cancelación solo liber
 
 El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el equipo necesitaba aprender. Las tres ampliaciones conservan el **canvas original de la etapa de diseño** para hacerlo legible; **no constituyen una actualización del alcance técnico TB2**. Las hipótesis verificables vigentes son las reformuladas en 1.2.2.3. En particular, el flujo actual consiste en que el personal escanea el QR del paciente y la reasignación implementada se activa por ausencia, no por cancelación.
 
-<!-- pdf-pagebreak -->
-
-:::keep
-
 <a id="figura-8"></a>
 
 **Figura 8**
 
-*Lean UX Canvas de SaludYa — primera ampliación*
+*Lean UX Canvas de SaludYa*
 
-<p align="center"><img src="assets/lean-ux/primera-parte.png" alt="Lean UX Canvas, primera parte" width="65%"/></p>
+<div align="center">
+  <img src="assets/lean-ux/primera-parte.png" alt="Lean UX Canvas, primera parte" width="100%"/>
+</div>
 
 *Nota. Primera de tres ampliaciones del canvas original.*
 
-:::
-
-:::keep
-
 **Figura 8 (continuación) — segunda ampliación**
 
-<p align="center"><img src="assets/lean-ux/segunda-parte.png" alt="Lean UX Canvas, segunda parte" width="65%"/></p>
+<div align="center">
+  <img src="assets/lean-ux/segunda-parte.png" alt="Lean UX Canvas, segunda parte" width="100%"/>
+</div>
 
 *Nota. Segunda parte del canvas original.*
 
-:::
-
-:::keep
-
 **Figura 8 (continuación) — tercera ampliación**
 
-<p align="center"><img src="assets/lean-ux/tercera-parte.png" alt="Lean UX Canvas, tercera parte" width="65%"/></p>
+<div align="center">
+  <img src="assets/lean-ux/tercera-parte.png" alt="Lean UX Canvas, tercera parte" width="100%"/>
+</div>
 
 *Nota. Canvas preliminar ampliado a partir de las imágenes del equipo. Las frases sobre cancelación, resultados de negocio e hipótesis reflejan la propuesta inicial y no beneficios medidos ni funcionalidades completas de TB2.*
-
-:::
 
 La imagen presenta una matriz dividida en ocho secciones que abordan desde la identificación del problema de acceso a citas médicas hasta los beneficios específicos para pacientes y personal de salud. Aquí se define el problema de negocio relacionado con la dificultad de acceso oportuno a citas médicas en establecimientos públicos de salud, seguido de las ideas de solución que incluyen la reserva digital de citas, la lista de espera dinámica y el check-in mediante código QR. Los resultados empresariales se enfocan en mejorar la percepción de RuwaLabs y ayudar a los establecimientos públicos de salud a reducir colas y optimizar el aprovechamiento de sus cupos disponibles, como se observa en la [Figura 8](#figura-8).
 
@@ -3514,9 +3518,7 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — IAM*
 
-<div align="left">
-<img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="100%"/>
-</div>
+<img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -3990,9 +3992,7 @@ Obtiene el correo del paciente mediante el ACL de `Identity & Access Management`
 
 *Diagrama de componentes — Appointment*
 
-<div align="left">
-<img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="100%"/>
-</div>
+<img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4252,9 +4252,7 @@ Envía notificaciones de ofertas de reasignación al paciente mediante el adapta
 
 *Diagrama de componentes — Reassignment*
 
-<div align="left">
-<img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="100%"/>
-</div>
+<img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4276,9 +4274,7 @@ El diagrama de componentes del bounded context Reassignment muestra la organizac
 
 *Diagrama de clases — Reassignment*
 
-<div align="left">
-<img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="100%"/>
-</div>
+<img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4737,9 +4733,7 @@ Ejecuta periódicamente `detectAbsences` para detectar ausencias automáticament
 
 *Diagrama de componentes — Arrival*
 
-<div align="center">
-<img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="100%"/>
-</div>
+<img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4947,9 +4941,7 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — Hospital Operations & Configuration*
 
-<div align="left">
-<img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp;amp; Configuration" width="100%"/>
-</div>
+<img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp; Configuration" width="85%"/>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -5094,8 +5086,6 @@ La paleta de colores de SaludYa se inspira en el sector salud, utilizando tonos 
 
 
 La paleta establece los colores de marca y los tonos utilizados en fondos, textos y estados de los componentes; estos criterios se aplican a landing page (web), como se detalla en la [Tabla 29](#tabla-29).
-
-<!-- pdf-pagebreak -->
 
 <a id="tabla-29"></a>
 
@@ -7610,6 +7600,8 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 
 # Capítulo IV: Product Implementation & Validation
 
+## 4. Product Implementation & Validation
+
 ## 4.1. Software Configuration Management
 
 ### 4.1.1. Software Development Environment Configuration
@@ -7766,7 +7758,6 @@ Se adoptan las guías **Google HTML/CSS Style Guide** y **HTML Style Guide and C
 
 La aplicación del paciente se desarrolla con **Kotlin** (Android nativo y Jetpack Compose), mientras que la aplicación del personal de admisión se desarrolla con **Flutter** y **Dart**. Ambas siguen las convenciones oficiales de su lenguaje y una organización por funcionalidades.
 
-<!-- pdf-pagebreak -->
 
 <a id="tabla-64"></a>
 
@@ -7863,7 +7854,6 @@ En esta sección se describe la configuración de despliegue de la solución **S
 
 El Landing Page se despliega como un sitio estático alojado en **GitHub Pages**, aprovechando la integración directa con el repositorio de GitHub del equipo.
 
-<!-- pdf-pagebreak -->
 
 <a id="tabla-66"></a>
 
@@ -9606,8 +9596,6 @@ La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de pru
 
 La [Tabla 85](#tabla-85) detalla qué comportamiento verifica cada grupo de pruebas.
 
-<!-- pdf-pagebreak -->
-
 <a id="tabla-85"></a>
 
 **Tabla 85**
@@ -10788,8 +10776,6 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 
 El Sprint 3 incorporó el lector QR y el código manual. La [Figura 282](#figura-282) muestra la posición en cola posterior al registro; **no es una captura del escáner**. Las capturas de cola, indicadores y exportación se presentan en 4.2.2.6 y en la evaluación heurística, y no se repiten como entregables nuevos del Sprint 3. Los mock-ups de 3.1.4.3 son diseño, no evidencia de cámara en ejecución. Las pruebas automatizadas y la respuesta observada del backend se describen en 4.2.3.5 y 4.2.3.7; queda pendiente incorporar una captura real del lector en dispositivo para acreditar visualmente esa interfaz.
 
-:::keep
-
 <a id="figura-282"></a>
 
 **Figura 282**
@@ -10801,8 +10787,6 @@ El Sprint 3 incorporó el lector QR y el código manual. La [Figura 282](#figura
 </p>
 
 *Nota. Captura de la confirmación del registro de llegada y la posición asignada en la cola.*
-
-:::
 
 El recorrido en video se presenta en la sección [Video App Validation](#video-app-validation), y las evidencias de servicios y despliegue se detallan en las secciones 4.2.3.7 y 4.2.3.8.
 
@@ -10958,8 +10942,6 @@ Durante el Sprint 3, el trabajo se concentró en la rama `develop` de la aplicac
 
 La participación se distribuyó de la siguiente manera: **Didier Meza** implementó el lector QR, el ingreso manual y sus pruebas automatizadas en Flutter; **Rodrigo Aguilar** generó el QR de la reserva en Kotlin y verificó su lectura; **Alisee Torres** documentó la validación con usuarios y la evaluación heurística; **Paula Montoya** consolidó la planificación, el backlog y el informe; y **Neo Ramos** coordinó servicios, integración y distribución. La documentación del Sprint 3 no atribuye la implementación del lector a Alisee. El equipo mantuvo reuniones de coordinación por Discord y actualizó el tablero de Jira durante el sprint.
 
-:::keep
-
 <a id="figura-289"></a>
 
 **Figura 289**
@@ -10971,10 +10953,6 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 </p>
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
-
-:::
-
-:::keep
 
 <a id="figura-290"></a>
 
@@ -10988,10 +10966,6 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
 
-:::
-
-:::keep
-
 <a id="figura-291"></a>
 
 **Figura 291**
@@ -11004,10 +10978,6 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
 
-:::
-
-:::keep
-
 <a id="figura-292"></a>
 
 **Figura 292**
@@ -11019,8 +10989,6 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `backend-saludya`, corte al 28-11-2026.*
-
-:::
 
 ## 4.3. Validation Interviews
 

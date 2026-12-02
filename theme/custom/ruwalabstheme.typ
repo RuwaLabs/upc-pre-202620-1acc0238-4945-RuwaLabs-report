@@ -75,22 +75,18 @@
   outline(title: none, target: figure.where(kind: table), depth: 1)
 }
 #let page-header(cfg) = context {
-  if counter(page).get().first() != 1 {
-    set text(size: 8pt, fill: palette.muted)
-    grid(columns: (1fr, auto), column-gutter: 10pt,
-      [#cfg.course], align(right)[#cfg.title])
-    v(4pt)
-    line(length: 100%, stroke: 0.65pt + palette.rule)
-  }
+  set text(size: 8pt, fill: palette.muted)
+  grid(columns: (1fr, auto), column-gutter: 10pt,
+    [#cfg.course], align(right)[#cfg.title])
+  v(4pt)
+  line(length: 100%, stroke: 0.65pt + palette.rule)
 }
 #let page-footer(cfg) = context {
-  if counter(page).get().first() != 1 {
-    line(length: 100%, stroke: 0.55pt + palette.rule)
-    v(4pt)
-    set text(size: 8pt, fill: palette.muted)
-    grid(columns: (1fr, auto), [#cfg.institution],
-      text(weight: "bold", fill: palette.accent-dark, counter(page).display()))
-  }
+  line(length: 100%, stroke: 0.55pt + palette.rule)
+  v(4pt)
+  set text(size: 8pt, fill: palette.muted)
+  grid(columns: (1fr, auto), [#cfg.institution],
+    text(weight: "bold", fill: palette.accent-dark, counter(page).display()))
 }
 #let rules(cfg, body) = {
   set document(title: cfg.title, author: cfg.authors)
@@ -114,17 +110,6 @@
       #v(6pt)
       #line(length: 100%, stroke: 1.25pt + palette.accent)
     ]
-    if it.body == [Contenido] {
-      outline(title: none, depth: 2, indent: auto)
-    }
-  }
-  // El Markdown mantiene el índice con enlaces para GitHub; en el PDF se
-  // sustituye por el índice paginado de Typst, sin mostrar ambas listas.
-  show list: it => context {
-    let current = here().position().page
-    let toc = locate(<sec:contenido>).position().page
-    let after-toc = locate(<sec:student-outcome>).position().page
-    if current >= toc and current < after-toc { none } else { it }
   }
   show heading.where(level: 2): it => block(above: 18pt, below: 8pt, sticky: true)[
     #set text(size: 13pt, weight: "semibold", fill: palette.accent-dark)
@@ -156,7 +141,7 @@
     show table.cell.where(y: 0): set text(size: 9.5pt, weight: "bold", fill: palette.accent-dark)
     it
   }
-  show outline.entry: set block(above: 0.08em, below: 0em)
+  show outline.entry: set block(above: 0.4em, below: 0em)
   show outline.entry.where(level: 1): set text(weight: "semibold", fill: palette.accent-dark)
   show raw.where(block: true): it => block(width: 100%, fill: palette.code-bg,
     stroke: (left: 2pt + palette.accent), radius: (right: 3pt),
