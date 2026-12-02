@@ -393,18 +393,23 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, Bounded Context Canvases, Context Mapping y el modelo C4 para documentar la arquitectura de SaludYa. Asimismo, incorporé los conceptos de las dos colas complementarias del dominio (Booking Order y Attendance Queue), refinando los bounded contexts existentes y actualizando los diagramas de EventStorming, Context Mapping y Container Level Diagram.</li>
           <li><strong>TB1:</strong> Apliqué buenas prácticas de diseño de interfaces y de documentación para elaborar las guías de estilo, la arquitectura de información y la propuesta visual del Landing Page, así como las convenciones de código y la configuración de despliegue de la solución.</li>
           <li><strong>AV2:</strong> Apliqué conocimientos de configuración operativa al organizar el desarrollo en Flutter de las pantallas de intervalos y reglas del establecimiento, junto con la documentación de la ejecución del Sprint 2.</li>
-        </ul>
+          <li><strong>TB2:</strong> Apliqué conocimientos de desarrollo móvil y configuración operativa al organizar la construcción en Flutter de las pantallas de intervalos y reglas del establecimiento, así como la documentación ejecutiva de los entregables.</li>
+
+</ul>
        <strong>Meza Solórzano, Didier Sebastian</strong>
 <ul>
   <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre la técnica 5W2H, el diagrama de Ishikawa, la metodología Lean UX, el análisis competitivo y el diseño de entrevistas para desarrollar de principio a fin la problemática, la solución y la validación con usuarios de SaludYa.</li>
   <li><strong>TB1:</strong> Apliqué nuevos conocimientos de diseño de experiencia de usuario y de aseguramiento de calidad para elaborar los mock-ups y los user flows de las aplicaciones, y para documentar las evidencias de desarrollo, pruebas y ejecución del Sprint 1.</li>
   <li><strong>AV2:</strong> Apliqué conocimientos de visualización de información al organizar el módulo Inicio en Flutter: pacientes con reserva por bloque, citas canceladas, indicadores del día, demanda por especialidad y exportación de reportes, además del diseño de las evidencias de desarrollo y pruebas.</li>
+  <li><strong>TB2:</strong> Apliqué conceptos de visualización de información y analítica de datos al desarrollar el módulo Inicio, integrando tableros con indicadores diarios, demanda por especialidades y exportación de reportes de atención.</li>
+
 </ul>
         <strong>Montoya Nina, Paula Fernanda</strong>
         <ul>
           <li><strong>AV1:</strong> Investigué y apliqué conceptos avanzados de arquitectura de software para documentar el diseño a nivel de código de los Bounded Contexts. Esto incluyó la definición técnica de controladores, servicios y repositorios, plasmando esta lógica de negocio en diagramas relacionales de base de datos y diagramas de clases precisos para el proyecto.</li>
           <li><strong>TB1:</strong> Apliqué conocimientos de diseño de wireframes y de gestión ágil de proyectos para elaborar los wireframes y wireflow diagrams de la aplicación, así como el Sprint Planning y el Sprint Backlog del primer sprint.</li>
           <li><strong>AV2:</strong> Apliqué la planificación ágil al definir el objetivo y descomponer las 24 historias del Sprint 2; organicé el desarrollo del calendario operativo en Flutter, con selección de especialidad, consulta de bloques y edición de horarios. Actualicé las secciones de colaboración del informe y Student Outcome.</li>
+          <li><strong>TB2:</strong> Apliqué metodologías de gestión ágil para estructurar la descomposición del backlog del sprint y diseñar la navegación del calendario operativo de citas médicas, optimizando la consulta de disponibilidad por profesional y especialidad.</li>
         </ul> 
         <strong>Ramos Mera, Neo Daniel</strong>
         <ul>
@@ -412,13 +417,15 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 </li>
           <li><strong>TB1:</strong> Apliqué conocimientos de diseño de wireframes y de documentación de servicios para elaborar los wireframes y wireflow diagrams, y para evidenciar la documentación de los servicios web, el despliegue y la colaboración del equipo durante el Sprint 1.</li>
           <li><strong>AV2:</strong> Apliqué conocimientos de autenticación e integración móvil al organizar el acceso del Super Admin y del personal de admisión, así como la unión de los módulos administrativos y la documentación de servicios y despliegue del Sprint 2.</li>
+          <li><strong>TB2:</strong> Apliqué conocimientos de seguridad, control de acceso por roles (Super Admin y admisión) y arquitectura de integración para documentar y verificar la comunicación mediante servicios REST entre los clientes y la plataforma.</li>
         </ul>
         <strong>Torres Juárez, Alisee Muriel</strong>
         <ul>
           <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre EventStorming, diagramas de usuario y la redacción de User Stories para desarrollar de principio a fin la problemática, la solución y la validación de SaludYa </li>
           <li><strong>TB1:</strong> Apliqué conocimientos de prototipado, de entornos de desarrollo y de control de versiones para elaborar los mock-ups, los user flows, el prototipo de la aplicación y las secciones de entorno de desarrollo y gestión del código.</li>
           <li><strong>AV2:</strong> Apliqué conocimientos de interacción con la cámara y gestión de estados para organizar el registro de llegada por QR o código, la cola y la atención presencial, junto con la matriz de líderes y colaboradores y el análisis de colaboración del Sprint 2.</li>
-        </ul>
+          <li><strong>TB2:</strong> Apliqué patrones de desarrollo móvil para la integración de hardware (cámara) y gestión de estados al implementar el registro de llegada (vía QR y código manual) y el flujo de atención en cola para pacientes.</li> 
+</ul>
       </td>
       <td width="25%">
         <p><strong>AV1:</strong><br>
@@ -427,6 +434,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         Como equipo, aplicamos nuevos conocimientos de diseño UX/UI, documentación de servicios, configuración de software y análisis de nuestra colaboración en GitHub para construir los capítulos III y IV del informe y evidenciar el Sprint 1, demostrando que la actualización de conceptos nos permitió entregar artefactos de mayor calidad.</p>
         <p><strong>AV2:</strong><br>
         Como equipo, aplicamos conocimientos de desarrollo móvil con Flutter/Dart y gestión ágil para distribuir las 24 historias y 84 puntos del Sprint 2 entre acceso, calendario, atención presencial, configuración e indicadores, con una visión compartida de la experiencia administrativa de SaludYa.</p>
+<p><strong>TB2:</strong><br>
+Como equipo, aplicamos conocimientos integrados de desarrollo móvil con Flutter/Dart, diseño de servicios web y prácticas ágiles de trabajo en equipo para construir y consolidar los módulos administrativos y de atención presencial de la plataforma SaludYa.
+</p>
       </td>
     </tr>
     <tr style="break-inside:auto">
@@ -439,12 +449,14 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><strong>AV1:</strong> Reconocí la necesidad de investigar de forma autónoma técnicas de modelado estratégico y táctico que no había aplicado antes, como EventStorming y Domain-Driven Design, para sustentar con criterios arquitectónicos sólidos el diseño de SaludYa. La correcta delimitación de los bounded contexts y la identificación de las dos colas del dominio me exigieron un análisis profundo para alinear el lenguaje ubicuo con la arquitectura del sistema.</li>
           <li><strong>TB1:</strong> Reconocí la importancia de investigar sobre diseño inclusivo, accesibilidad y arquitectura de la información para sustentar la propuesta visual del producto, así como de conocer las prácticas de despliegue y publicación de la solución.</li>
           <li><strong>AV2:</strong> Reconocí que la implementación de reglas operativas requiere estudiar cómo representar parámetros y validaciones de manera comprensible para el Super Admin. La ejecución de estos flujos en Flutter me permitió relacionar el aprendizaje autónomo con las necesidades reales de configuración del establecimiento.</li>
-        </ul>
+          <li><strong>TB2:</strong> Reconocí la importancia de investigar de forma autónoma sobre guías de accesibilidad, usabilidad e interfaces parametrizables para asegurar que las opciones de configuración del sistema respondan a las necesidades del administrador.</li>
         <strong>Meza Solórzano, Didier Sebastian</strong>
 <ul>
   <li><strong>AV1:</strong> Reconocí la necesidad de seguir aprendiendo de forma autónoma metodologías que no había aplicado antes, como Lean UX y el diseño de entrevistas cualitativas, para poder sustentar con información real el desarrollo de SaludYa.</li>
   <li><strong>TB1:</strong> Reconocí la necesidad de aprender sobre patrones de diseño de interfaces y de pruebas de software para sustentar los mock-ups y las evidencias de testing del sprint con criterios de calidad.</li>
   <li><strong>AV2:</strong> Reconocí la necesidad de aprender a presentar indicadores y demanda por especialidad con claridad, además de verificar los filtros y formatos de los reportes operativos. El trabajo en Inicio y las pruebas del Sprint 2 reforzaron la importancia de contrastar las interfaces con sus historias de usuario.</li>
+          <li><strong>Tb2:</strong> Reconocí la necesidad de profundizar en patrones de diseño visual para paneles de control en salud y técnicas de verificación, asegurando que las vistas e indicadores cumplan con los criterios de aceptación establecidos.</li>
+
 </ul>
         <strong>Montoya Nina, Paula Fernanda</strong>
         <ul>
@@ -452,19 +464,23 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 </li>
           <li><strong>TB1:</strong> Reconocí el valor de la planificación y priorización ágil para organizar el trabajo del equipo y de representar los flujos de usuario para sustentar el diseño del producto.</li>
           <li><strong>AV2:</strong> Reconocí la necesidad de profundizar en la navegación entre especialidad, fecha y profesional, así como en las reglas de edición de bloques horarios. Al planificar y trabajar el calendario operativo del Sprint 2, relacioné el aprendizaje de Flutter con el flujo cotidiano del personal de admisión.</li>
-        </ul>
+          <li><strong>TB2:</strong> Reconocí la necesidad del aprendizaje continuo en la optimización de flujos de agenda médica e integración de navegación compleja, relacionando el estudio autónomo en Flutter con la dinámica diaria del personal del centro de salud.</li>
+
+</ul>
         <strong>Ramos Mera, Neo Daniel</strong>
         <ul>
           <li><strong>AV1:</strong> Reconocí la importancia de investigar de manera autónoma sobre arquitectura hexagonal y patrones de diseño. Entendí que este aprendizaje continuo es indispensable para definir correctamente entidades, agregados y repositorios, garantizando que el diseño del software sea escalable y mantenible en el entorno profesional.</li>
           <li><strong>TB1:</strong> Reconocí la importancia de aprender sobre documentación de API y de analizar la colaboración del equipo en GitHub para evidenciar el avance del sprint.</li>
           <li><strong>AV2:</strong> Reconocí que integrar los módulos administrativos exige profundizar en el control de acceso por rol y en la compatibilidad entre las pantallas Flutter y los servicios. La documentación de servicios y despliegue me permitió consolidar una estrategia de aprendizaje basada en la integración de funcionalidades.</li>
+          <li><strong>TB2:</strong> Reconocí la importancia de investigar continuamente sobre esquemas de autenticación (IAM), gestión de sesiones y compatibilidad de endpoints para mantener una integración robusta y escalable entre la app y el backend.</li>
         </ul>
         <strong>Torres Juárez, Alisee Muriel</strong>
         <ul>
           <li><strong>AV1:</strong> Reconocí la importancia de poner en práctica herramientas y metodologías que no había aplicado antes —como el EventStorming, los diagramas de usuario y la estructuración de User Stories para sustentar y modelar con precisión el desarrollo de SaludYa. La correcta definición de las User Stories técnicas, me exigió un análisis mucho más profundo para alinear los eventos del sistema con la arquitectura tecnológica</li>
           <li><strong>TB1:</strong> Reconocí la importancia de documentar el entorno de desarrollo y aplicar buenas prácticas de control de versiones, así como del prototipado para validar la experiencia antes del desarrollo.</li>
           <li><strong>AV2:</strong> Reconocí la necesidad de aprender sobre lectura de QR, registro manual y transiciones de estado de la cola para cubrir situaciones reales de atención. Este estudio guio mi trabajo en los flujos de llegada, llamado, atención y ausencia del Sprint 2.</li>
-        </ul>
+          <li><strong>TB2:</strong> Reconocí la necesidad de aprender de forma permanente sobre procesamiento de imágenes en tiempo real (lectura de QR) y manejo de eventos de estado para responder eficazmente a situaciones reales en sala de espera.</li>          
+</ul>
       </td>
       <td>
         <p><strong>AV1:</strong><br> El equipo reconoció que el aprendizaje autónomo es un pilar fundamental en el desarrollo del proyecto. La exigencia de investigar y dominar nuevas herramientas tecnológicas, técnicas de entrevistas y patrones arquitectónicos nos demostró que la actualización constante es la única vía para proponer soluciones de software de calidad.</p>
@@ -472,7 +488,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         El equipo reconoció que el aprendizaje permanente también se reflejó en esta entrega, al investigar de forma autónoma sobre diseño de interfaces, documentación de API, entornos de despliegue y análisis de colaboración, competencias necesarias para documentar y sustentar el trabajo del sprint.</p>
         <p><strong>AV2:</strong><br>
         El equipo reconoció que el desarrollo del módulo administrativo requiere aprender continuamente sobre Flutter/Dart, integración de servicios, estados de la atención y pruebas. La distribución de responsabilidades del Sprint 2 permitió aplicar estos conocimientos a los flujos del establecimiento y fortalecer las competencias de desarrollo móvil colaborativo.</p>
-      </td>
+<strong>TB2:</strong><br>
+      Reconocimos que el desarrollo del sistema requirió un aprendizaje colaborativo constante sobre Flutter/Dart, automatización de pruebas con datos simulados y validación cualitativa para optimizar la experiencia de los usuarios de SaludYa.</td>
     </tr>
   </tbody>
 </table>
