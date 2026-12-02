@@ -12613,9 +12613,21 @@ La [Figura 279](#figura-279) muestra la portada del video. Haz clic en la imagen
 
 # Video About the Team
 
-El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo y los testimonios de cada integrante sobre las actividades realizadas, el logro del Student Outcome y las competencias desarrolladas. La portada del video se presenta a continuación.
+El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo y los testimonios de cada integrante sobre las actividades realizadas, el logro del Student Outcome y las competencias desarrolladas. Se conserva la versión AV2 como antecedente y se incorpora la versión final TB2. La portada del video TB2 se presenta a continuación.
 
-Enlace al video: [About the Team — SaludYa (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB). Duración total: 06:09.
+**Versión final TB2:** [About the Team — SaludYa (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB). Duración total: 06:09.
+
+**Versión anterior AV2:** [About the Team — SaludYa (AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=EO61q9).
+
+**Pauta de secuencias del TB2:**
+
+| Integrante | Inicio |
+| :--- | :---: |
+| Paula Montoya | 00:12 |
+| Neo Ramos | 01:52 |
+| Rodrigo Aguilar | 03:17 |
+| Didier Meza | 04:28 |
+| Alisee Torres | 05:25 |
 
 <a id="figura-280"></a>
 
@@ -12693,9 +12705,10 @@ Demostración de la aplicación SaludYa para pacientes y opinión de una persona
 
 ## Anexo C: Video About the Team
 
-Presentación del equipo de trabajo de SaludYa. El enlace al video se incluye a continuación.
+Presentación del equipo de trabajo de SaludYa. Se incluyen la versión final TB2 y la versión anterior AV2.
 
 - [Ver el video About the Team de SaludYa en SharePoint (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB)
+- [Ver la versión anterior del video About the Team (AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=EO61q9)
 
 ## Anexo D: Video de Navegación de Prototipos
 
