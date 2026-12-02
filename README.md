@@ -7579,6 +7579,8 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 
 [Prototipo interactivo — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 
+[Video de navegación del prototipo — SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD86sK0jy8MQr6KZPQ2wFZgAcXdULlyn8c5rXMmLGdAi0c?e=rsMBhg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 # Capítulo IV: Product Implementation & Validation
 
 ## 4. Product Implementation & Validation
@@ -11259,6 +11261,8 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Campo | Detalle |
 |:--|:--|
 | Nombre(s) y apellidos | Selina Fernández Juárez |
+| Edad | 25 años |
+| Distrito | Surquillo |
 | Ocupación / rol | Personal administrativo del establecimiento de salud |
 | Entrevistador(a) | Torres Juárez, Alisee Muriel |
 | Enlace del video | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
@@ -12598,6 +12602,7 @@ Presentación del equipo de trabajo de SaludYa. Se incluyen la versión final TB
 El prototipo interactivo presenta los flujos principales del Landing Page y de las aplicaciones móviles. Se encuentra disponible en Figma y se incluye una captura de la navegación.
 
 - [Mobile Applications Prototyping — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
+- [Video de navegación del prototipo — SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD86sK0jy8MQr6KZPQ2wFZgAcXdULlyn8c5rXMmLGdAi0c?e=rsMBhg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 <p align="center">
   <img src="assets/prototyping-navigation.png" alt="Captura del video de navegación del prototipo de SaludYa" width="85%"/>
