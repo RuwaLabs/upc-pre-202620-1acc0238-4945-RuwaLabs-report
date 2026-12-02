@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="340" viewBox="0 0 500 340">
+  <g fill="#243447" font-family="Source Sans 3, sans-serif" font-size="18" text-anchor="middle">
+    <text x="90" y="28" font-weight="700">Código</text>
+    <text x="320" y="28" font-weight="700">Apellidos y nombres</text>
+    <text x="90" y="70">u202318309</text>
+    <text x="320" y="70">Aguilar Untiveros, Rodrigo Fabrizio</text>
+    <text x="90" y="106">u202319950</text>
+    <text x="320" y="106">Meza Solórzano, Didier Sebastian</text>
+    <text x="90" y="142">u20241d934</text>
+    <text x="320" y="142">Montoya Nina, Paula Fernanda</text>
+    <text x="90" y="178">u20241e418</text>
+    <text x="320" y="178">Ramos Mera, Neo Daniel</text>
+    <text x="90" y="214">u202624323</text>
+    <text x="320" y="214">Torres Juárez, Alisee Muriel</text>
+    <text x="250" y="278" font-weight="700">Período 202620</text>
+    <text x="250" y="316" font-weight="700">Diciembre 2026</text>
+  </g>
+</svg>

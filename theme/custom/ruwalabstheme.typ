@@ -75,18 +75,22 @@
   outline(title: none, target: figure.where(kind: table), depth: 1)
 }
 #let page-header(cfg) = context {
-  set text(size: 8pt, fill: palette.muted)
-  grid(columns: (1fr, auto), column-gutter: 10pt,
-    [#cfg.course], align(right)[#cfg.title])
-  v(4pt)
-  line(length: 100%, stroke: 0.65pt + palette.rule)
+  if counter(page).get().first() != 1 {
+    set text(size: 8pt, fill: palette.muted)
+    grid(columns: (1fr, auto), column-gutter: 10pt,
+      [#cfg.course], align(right)[#cfg.title])
+    v(4pt)
+    line(length: 100%, stroke: 0.65pt + palette.rule)
+  }
 }
 #let page-footer(cfg) = context {
-  line(length: 100%, stroke: 0.55pt + palette.rule)
-  v(4pt)
-  set text(size: 8pt, fill: palette.muted)
-  grid(columns: (1fr, auto), [#cfg.institution],
-    text(weight: "bold", fill: palette.accent-dark, counter(page).display()))
+  if counter(page).get().first() != 1 {
+    line(length: 100%, stroke: 0.55pt + palette.rule)
+    v(4pt)
+    set text(size: 8pt, fill: palette.muted)
+    grid(columns: (1fr, auto), [#cfg.institution],
+      text(weight: "bold", fill: palette.accent-dark, counter(page).display()))
+  }
 }
 #let rules(cfg, body) = {
   set document(title: cfg.title, author: cfg.authors)
@@ -97,6 +101,7 @@
   set text(font: "Source Sans 3", size: cfg.page.fontsize * 1pt,
     lang: cfg.lang, hyphenate: true, fill: palette.ink)
   set par(justify: true, leading: 0.9em, spacing: 1.25em)
+  set block(width: 100%)
   set footnote(numbering: "1")
   show footnote.entry: set text(size: 8.7pt, fill: palette.muted)
   set heading(numbering: none)
@@ -131,12 +136,16 @@
     #set text(size: 9.5pt, weight: "semibold", fill: palette.muted)
     #it.body
   ]
+  show figure.where(kind: image): set align(center)
   show figure.where(kind: image): set figure(supplement: [Figura], numbering: "1", gap: 0.7em)
   show figure.where(kind: table): set figure(supplement: [Tabla], numbering: "1", gap: 0.7em)
   show figure.caption: set text(size: 9pt, fill: palette.muted)
   show figure: set block(breakable: false, above: 12pt, below: 12pt)
   show table: it => {
-    set table(inset: (x: 8pt, y: 7pt), stroke: 0.45pt + palette.rule)
+    set text(size: 9.5pt, hyphenate: false)
+    set par(justify: false, leading: 0.65em, spacing: 0.75em)
+    set table.cell(breakable: false)
+    set table(inset: (x: 4pt, y: 5pt), stroke: 0.45pt + palette.rule)
     show table.cell.where(y: 0): set table.cell(fill: palette.accent-soft)
     show table.cell.where(y: 0): set text(size: 9.5pt, weight: "bold", fill: palette.accent-dark)
     it

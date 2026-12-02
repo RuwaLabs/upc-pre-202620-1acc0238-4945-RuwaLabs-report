@@ -1,4 +1,4 @@
-<div align="center" style="text-align:center">
+<div style="text-align:center" align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Logo UPC" width="150">
 </div>
 
@@ -30,24 +30,13 @@
 
 <p align="center" style="text-align:center"><strong>Integrantes</strong></p>
 
-<p align="center" style="text-align:center; line-height:1.6;">
-  <span style="display:inline-block; width:110px; text-align:left;">u202318309</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Aguilar Untiveros, Rodrigo Fabrizio</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u202319950</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Meza Solórzano, Didier Sebastian</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u20241d934</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Montoya Nina, Paula Fernanda</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u20241e418</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Ramos Mera, Neo Daniel</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u202624323</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Torres Juárez, Alisee Muriel</span>
-</p>
-
-<p align="center" style="text-align:center"><strong>Período 202620</strong></p>
-<p align="center" style="text-align:center"><strong>Diciembre 2026</strong></p>
+<p style="text-align:center" align="center"><img src="assets/integrantes-caratula.svg" alt="Integrantes de RuwaLabs: u202318309 Aguilar Untiveros, Rodrigo Fabrizio; u202319950 Meza Solórzano, Didier Sebastian; u20241d934 Montoya Nina, Paula Fernanda; u20241e418 Ramos Mera, Neo Daniel; u202624323 Torres Juárez, Alisee Muriel; Período 202620; Diciembre 2026" width="460"></p>
 
 
----
+
+
+
+
 <!-- pdf-pagebreak -->
 # Registro de Versiones del Informe
 
@@ -59,6 +48,8 @@ El registro de versiones permite seguir las fechas, los responsables y las modif
 **Tabla 1**
 
 *Historial de versiones del reporte*
+
+:::table{widths="9.032%,10.968%,23.226%,56.774%"}
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
@@ -86,9 +77,11 @@ El registro de versiones permite seguir las fechas, los responsables y las modif
 | 3.0.0 | 24-11-26 | Montoya Nina, Paula Fernanda | TB2 — Planificación del Sprint 3: enfoque en el cierre del registro de llegada por QR, pruebas end-to-end y preparación del release final. |
 | 3.0.1 | 25-11-26 | Torres Juárez, Alisee Muriel / Meza Solórzano, Didier Sebastian | TB2 — Implementación y ajuste del lector QR con cámara y del registro por código manual en la aplicación Flutter. |
 | 3.0.2 | 27-11-26 | Aguilar Untiveros, Rodrigo Fabrizio / Ramos Mera, Neo Daniel | TB2 — Verificación de servicios, control de acceso por roles y pruebas de integración entre las aplicaciones y el backend desplegado. |
-| 3.0.3 | 29-11-26 | Montoya Nina, Paula Fernanda / Torres Juárez, Alisee Muriel | TB2 — Pruebas de regresión del flujo de atención, corrección de incidencias y consolidación de la rama `develop`. |
+| 3.0.3 | 29-11-26 | Montoya Nina, Paula Fernanda / Torres Juárez, Alisee Muriel | TB2 — Pruebas de regresión del flujo de atención, corrección de incidencias y consolidación de la rama develop. |
 | 3.1.0 | 01-12-26 | Equipo RuwaLabs | TB2 — Evidencias del Sprint 3: development, testing, execution, services, deployment y team collaboration; generación del APK y distribución para validación. |
 | 3.1.1 | 02-12-26 | Equipo RuwaLabs | TB2 — Actualización del Student Outcome, Collaboration Insights, Registro de Versiones y Contenido. |
+
+:::
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -101,9 +94,15 @@ En esta sección se presenta la evidencia de la colaboración del equipo **RuwaL
 
 URL del Repositorio del Project Report: [upc-pre-202620-1acc0238-4945-RuwaLabs-report](https://github.com/RuwaLabs/upc-pre-202620-1acc0238-4945-RuwaLabs-report)
 
+::::keep
+
 ## Primera entrega (AV1)
 
 En la primera entrega, el equipo elaboró la estructura base del informe, la carátula, el registro de versiones y el formato del Student Outcome, así como los capítulos I y II (Presentación y Requirements Development and Software Solution Design). La redacción se distribuyó entre los cinco integrantes y se evidencia en el historial de colaboración y de commits del repositorio del informe, como se observa en la [Figura 1](#figura-1), la [Figura 2](#figura-2) y la [Figura 3](#figura-3).
+
+::::
+
+::::keep
 
 <a id="figura-1"></a>
 
@@ -111,24 +110,32 @@ En la primera entrega, el equipo elaboró la estructura base del informe, la car
 
 *Colaboración en GitHub: evidencia 1 (AV1)*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Colaboración en GitHub: evidencia 1" src="assets/insight_av1_1.jpg" width="100%">
 </div>
 
 *Nota. Captura del registro de colaboración del repositorio del informe en GitHub.*
 
+::::
+
 
 <!-- pdf-pagebreak -->
+::::keep
+
 <a id="figura-2"></a>
 **Figura 2**
 
 *Colaboración en GitHub: evidencia 2 (AV1)*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Colaboración en GitHub: evidencia 2" src="assets/insight_av1_2.jpg" width="100%">
 </div>
 
 *Nota. Captura del registro de colaboración del repositorio del informe en GitHub.*
+
+::::
+
+::::keep
 
 <a id="figura-3"></a>
 
@@ -136,17 +143,25 @@ En la primera entrega, el equipo elaboró la estructura base del informe, la car
 
 *Colaboración en GitHub: evidencia 3 (AV1)*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Colaboración en GitHub: evidencia 3" src="assets/insight_av1_3.jpg" width="80%">
 </div>
 
 *Nota. Captura del registro de colaboración del repositorio del informe en GitHub.*
 
+::::
+
 La actividad del equipo en GitHub queda registrada en la organización [RuwaLabs](https://github.com/RuwaLabs).
+
+::::keep
 
 ## Segunda entrega (TB1)
 
 En la segunda entrega, el equipo actualizó el informe incorporando el **Capítulo III: Solution UI/UX Design** y el **Capítulo IV: Product Implementation & Validation**, junto con la documentación del **Sprint 1** (Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog y las evidencias de desarrollo, pruebas, ejecución y documentación de servicios). Asimismo, se corrigieron y mejoraron artefactos presentados en la entrega anterior. La elaboración se distribuyó entre los cinco integrantes, como se evidencia en los analíticos del repositorio del informe, que registran la actividad del periodo **Oct 3 – Oct 10, 2026** con **11 pull requests** integrados y **50 commits** en `develop` realizados por 5 autores, como se observa en la [Figura 4](#figura-4) y la [Figura 5](#figura-5).
+
+::::
+
+::::keep
 
 <a id="figura-4"></a>
 
@@ -154,33 +169,47 @@ En la segunda entrega, el equipo actualizó el informe incorporando el **Capítu
 
 *Resumen de actividad del repositorio del informe (TB1)*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img src="assets/insight_tb1_overview.png" alt="Resumen de actividad del repositorio del informe de SaludYa" width="100%"/>
 </div>
 
 *Nota. Captura del panel Overview del repositorio del informe en GitHub (periodo del 3 al 10 de octubre de 2026).*
 
-<a id="figura-5"></a>
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
+
+<a id="figura-5"></a>
+
 
 
 **Figura 5**
 
 *Contribuciones por integrante (TB1)*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img src="assets/insight_tb1_contributors.png" alt="Contribuciones por integrante del repositorio del informe de SaludYa" width="75%"/>
 </div>
 
 *Nota. Captura del panel Contributors del repositorio del informe en GitHub.*
 
+::::
+
 *Nota. Elaboración del equipo RuwaLabs a partir del panel Contributors del repositorio del informe en GitHub.*
+
+::::keep
 
 ## Tercera entrega (AV2)
 
 En la tercera entrega el equipo actualizó el informe con las evidencias del **Sprint 2** (planificación, backlog, desarrollo, pruebas, ejecución, servicios y despliegue), las **entrevistas de validación** y las **evaluaciones según heurísticas**, además de incorporar las secciones de video y el glosario. La redacción se distribuyó entre los cinco integrantes y se evidencia en el historial de colaboración y de commits del repositorio del informe.
 
+::::
+
 La actividad del repositorio del informe durante el periodo se resume en las siguientes capturas: **2 pull requests fusionados**, **18 commits en `develop`** y **20 commits en todas las ramas**, con **5 autores** y **527 archivos modificados**.
+
+::::keep
 
 <a id="figura-6"></a>
 
@@ -188,11 +217,15 @@ La actividad del repositorio del informe durante el periodo se resume en las sig
 
 *Actividad del repositorio del informe durante AV2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/insight-report-av2-overview.png" alt="Resumen de actividad del repositorio del informe (AV2)" width="85%"/>
 </p>
 
 *Nota. Captura del panel Overview del repositorio del informe en GitHub para el periodo del 6 al 13 de noviembre de 2026.*
+
+::::
+
+::::keep
 
 <a id="figura-7"></a>
 
@@ -200,13 +233,17 @@ La actividad del repositorio del informe durante el periodo se resume en las sig
 
 *Contribuciones del repositorio del informe durante AV2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/insight-report-av2-contributors.png" alt="Contribuciones por integrante del repositorio del informe (AV2)" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio del informe en GitHub para el periodo del 6 al 13 de noviembre de 2026.*
 
+::::
+
 Como evidencia complementaria de la actividad del equipo durante el periodo del **6 al 13 de noviembre de 2026**, se presenta el analítico del repositorio de la aplicación Kotlin, que registra **2 autores**, **1 commit en `main`** y **7 commits en todas las ramas**, **101 archivos modificados** y la publicación de la release **v1.1.0-av2** con el APK de la aplicación.
+
+::::keep
 
 <a id="figura-8"></a>
 
@@ -214,20 +251,28 @@ Como evidencia complementaria de la actividad del equipo durante el periodo del 
 
 *Actividad del repositorio Kotlin durante AV2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/insight-kotlin-av2.png" alt="Actividad del repositorio Kotlin durante la AV2" width="85%"/>
 </p>
 
 *Nota. Captura del panel Insights de GitHub del repositorio `frontend-kotlin-saludya` para el periodo del 6 al 13 de noviembre de 2026.*
 
+::::
+
+::::keep
+
 ## Cuarta entrega (TB2)
 
 En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cierre del lector QR, las pruebas end-to-end, la consolidación de la rama `develop`, la generación del APK y la actualización final del informe. La actividad del periodo **23 de noviembre al 01 de diciembre de 2026** se distribuyó entre los cinco integrantes y se evidencia en los commits de los repositorios del informe, Flutter y Kotlin.
+
+::::
 
 - En el repositorio del informe se integraron los commits `c4fa276` (Student Outcome), `e6095f8` (LACX del Sprint 3) y `efbfc15` (servicios y despliegue del Sprint 3).
 - En `frontend-flutter-saludya` se integró el pull request **#1** desde `integration/qr-settings-nov30`, con el lector QR, el registro manual y las pruebas de escaneo.
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
 - En `backend-saludya` se publicó la corrección `a79c7a5` (PR #1), integrada en `develop` como `6acb031`, y se verificó su documentación OpenAPI pública.
+
+::::keep
 
 **Evidencia — Contributors del repositorio del informe (TB2)**
 
@@ -237,11 +282,15 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Contributors del repositorio del informe durante TB2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-report.png" alt="Contributors del repositorio del informe" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 **Evidencia — Contributors de la aplicación Flutter (TB2)**
 
@@ -251,11 +300,15 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Contributors de la aplicación Flutter durante TB2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-frontend-flutter.png" alt="Contributors de frontend-flutter-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 **Evidencia — Contributors de la aplicación Kotlin (TB2)**
 
@@ -265,11 +318,15 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Contributors de la aplicación Kotlin durante TB2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-frontend-kotlin.png" alt="Contributors de frontend-kotlin-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 **Evidencia — Contributors del backend (TB2)**
 
@@ -279,11 +336,13 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Contributors del backend durante TB2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-backend.png" alt="Contributors de backend-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `backend-saludya`, corte al 28-11-2026.*
+
+::::
 
 ---
 <!-- pdf-pagebreak -->
@@ -703,13 +762,21 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 # Capítulo I: Presentación
 
+::::keep
+
 ## 1.1. Startup Profile ##
 
 En esta sección, se presenta una descripción general de RuwaLabs, startup orientada al desarrollo de soluciones digitales que buscan atender problemáticas reales mediante el uso de la tecnología, considerando las necesidades de los usuarios y las características del contexto en el que se desenvuelven.
 
+::::
+
+::::keep
+
 ### 1.1.1. Descripción de la Startup ###
 
 En el contexto actual, donde el acceso oportuno a los servicios de salud representa un desafío para diversos sectores de la población, especialmente en establecimientos públicos de salud con una alta demanda de pacientes, RuwaLabs propone desarrollar soluciones tecnológicas orientadas a mejorar la experiencia de atención y optimizar los procesos relacionados con la gestión de citas médicas.
+
+::::
 
 RuwaLabs es una startup comprometida con el desarrollo de soluciones digitales innovadoras, enfocadas en facilitar el acceso a servicios y mejorar procesos mediante el uso de tecnologías móviles. Como parte de esta iniciativa, se desarrolla **SaludYa**, una solución compuesta por aplicaciones móviles dirigidas tanto a pacientes como al personal asistencial y administrativo de establecimientos públicos de salud.
 
@@ -741,9 +808,13 @@ Asimismo, SaludYa busca facilitar la gestión interna de los establecimientos de
 
 
 <!-- pdf-pagebreak -->
+::::keep
+
 ### 1.1.2. Perfiles de los integrantes del equipo ###
 
 En esta sección, se presentan los perfiles de los integrantes del equipo, incluyendo sus habilidades y conocimientos técnicos relevantes para el desarrollo de **SaludYa**, como se detalla en la [Tabla 10](#tabla-10).
+
+::::
 
 
 <a id="tabla-10"></a>
@@ -801,14 +872,20 @@ En esta sección, se presentan los perfiles de los integrantes del equipo, inclu
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 ## 1.2. Solution Profile
 
 En esta sección se describe el perfil de la solución propuesta por RuwaLabs, incluyendo los antecedentes y la problemática que aborda. Asimismo, se utiliza la técnica de las **5W's y 2H's** para comprender mejor el contexto, las necesidades de los usuarios y las condiciones en las que se presenta el problema.
+
+::::
 
 La aplicación lleva por nombre **"SaludYa"**. El propósito de la aplicación se centra en la gestión eficiente de citas médicas en establecimientos públicos de salud, permitiendo a los pacientes acceder de forma oportuna a la reserva, seguimiento y *check-in* de sus atenciones. Al mismo tiempo, brinda al personal asistencial y administrativo herramientas para gestionar citas, pacientes y el flujo de atención.
 
 Finalmente, **"SaludYa"** busca convertirse en una herramienta clave para conectar la gestión del paciente con la operación del establecimiento de salud, ayudando a reducir las colas presenciales, aprovechar mejor los cupos disponibles y facilitar el seguimiento de la atención. Además, permitirá contar con información oportuna y mejorar la experiencia general de acceso a los servicios de salud, como se observa en la [Figura 13](#figura-13).
 
+
+::::keep
 
 <a id="figura-13"></a>
 
@@ -816,7 +893,7 @@ Finalmente, **"SaludYa"** busca convertirse en una herramienta clave para conect
 
 *Identidad visual de SaludYa*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img
     src="https://i.imgur.com/7aTgCkT.jpeg"
     alt="Identidad visual de SaludYa"
@@ -826,14 +903,24 @@ Finalmente, **"SaludYa"** busca convertirse en una herramienta clave para conect
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 ### 1.2.1. Antecedentes y problemática
 
 En esta sección se presentan los antecedentes y la problemática que la solución propuesta busca abordar. Para ello, se utiliza la técnica de las **5W's y 2H's** para realizar un análisis detallado del problema y el **diagrama de Ishikawa** para identificar sus principales causas raíz.
 
+::::
+
+::::keep
+
 #### Antecedentes
 
 En los establecimientos públicos de salud existe una alta demanda de atención médica, lo que puede generar dificultades para acceder oportunamente a una cita. Los pacientes pueden encontrarse con procesos presenciales, disponibilidad limitada de cupos, tiempos de espera elevados y poca información sobre las citas disponibles. Estas dificultades pueden afectar especialmente a las personas que deben trasladarse desde zonas urbanas periféricas hacia establecimientos públicos de salud.
+
+::::
 
 Actualmente, el acceso a una cita médica en establecimientos del **Ministerio de Salud (MINSA)** puede realizarse mediante diferentes canales, como la atención presencial, vía telefónica y determinados servicios digitales. La existencia de estos canales representa un avance en la digitalización del proceso; sin embargo, todavía existen oportunidades para integrar la gestión de citas, la disponibilidad de cupos, las cancelaciones, las listas de espera y el seguimiento de la atención en una experiencia única para el paciente y el personal del establecimiento.
 
@@ -935,14 +1022,20 @@ El impacto de esta problemática es significativo, ya que genera costos de tiemp
 
 Además, las iniciativas implementadas por el MINSA para digitalizar las citas y reducir los tiempos de espera evidencian la importancia de optimizar estos procesos mediante herramientas tecnológicas.
 
+::::keep
+
 ### Diagrama de Ishikawa - Análisis de Causas
 
 El **diagrama de Ishikawa**, también conocido como diagrama de espina de pescado o diagrama de causa-efecto, permite identificar y visualizar de manera sistemática las múltiples causas que contribuyen al problema central:
+
+::::
 
 > **"Dificultad en el acceso oportuno y eficiente a citas médicas en establecimientos públicos de salud".**
 
 Este análisis estructurado facilita la comprensión integral del problema y orienta el desarrollo de soluciones específicas para cada categoría de causas identificadas.
 
+
+::::keep
 
 <a id="figura-14"></a>
 
@@ -950,7 +1043,7 @@ Este análisis estructurado facilita la comprensión integral del problema y ori
 
 *Diagrama de Ishikawa: causas de las dificultades para acceder a citas médicas*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img
     src="https://i.imgur.com/V84h3fK.jpeg"
     alt="Diagrama de Ishikawa: causas de las dificultades para acceder a citas médicas"
@@ -959,6 +1052,8 @@ Este análisis estructurado facilita la comprensión integral del problema y ori
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 El diagrama identifica **seis categorías principales de causas** que contribuyen al problema, como se observa en la [Figura 14](#figura-14):
@@ -1022,10 +1117,9 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 - Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva.
 - Si el personal asistencial y administrativo dispone de una aplicación que les permita visualizar el flujo de pacientes y gestionar cambios o cancelaciones, entonces podrán optimizar la atención y reducir la carga operativa asociada a la gestión manual de citas.
 
-#### 1.2.2.3. Lean UX Hypothesis Statements ####
-
 <!-- pdf-pagebreak -->
 
+#### 1.2.2.3. Lean UX Hypothesis Statements ####
 
 - **Hypothesis Statement 1**
 **Creemos que** los pacientes de zonas urbanas periféricas reducirán el tiempo y la incertidumbre para conseguir una cita si pueden consultar horarios disponibles en tiempo real y reservar desde la aplicación.
@@ -1040,9 +1134,15 @@ La reasignación implementada se activa por ausencia; la cancelación solo liber
 **Creemos que** el personal de admisión reducirá la carga operativa si gestiona acceso, agenda, llegada, cola, reglas e indicadores desde la aplicación Flutter.
 **Lo sabremos cuando** el personal complete una jornada simulada con 5 citas y 3 llegadas sin apoyo del equipo; el indicador será el número de errores registrados y el tiempo de gestión de la jornada.
 
+::::keep
+
 #### 1.2.2.4. Lean UX Canvas ####
 
 El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el equipo necesitaba aprender. Las tres ampliaciones conservan el **canvas original de la etapa de diseño** para hacerlo legible; **no constituyen una actualización del alcance técnico TB2**. Las hipótesis verificables vigentes son las reformuladas en 1.2.2.3. En particular, el flujo actual consiste en que el personal escanea el QR del paciente y la reasignación implementada se activa por ausencia, no por cancelación.
+
+::::
+
+::::keep
 
 <a id="figura-15"></a>
 
@@ -1050,11 +1150,15 @@ El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el 
 
 *Lean UX Canvas de SaludYa*
 
-<div align="center">
-  <img src="assets/lean-ux/primera-parte.png" alt="Lean UX Canvas, primera parte" width="100%"/>
+<div style="text-align:center" align="center">
+  <img src="assets/lean-ux/primera-parte.png" alt="Lean UX Canvas, primera parte" width="100%" height="178mm"/>
 </div>
 
 *Nota. Primera de tres ampliaciones del canvas original.*
+
+::::
+
+::::keep
 
 <a id="figura-16"></a>
 
@@ -1062,11 +1166,15 @@ El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el 
 
 *Lean UX Canvas de SaludYa — segunda ampliación*
 
-<div align="center">
-  <img src="assets/lean-ux/segunda-parte.png" alt="Lean UX Canvas, segunda parte" width="100%"/>
+<div style="text-align:center" align="center">
+  <img src="assets/lean-ux/segunda-parte.png" alt="Lean UX Canvas, segunda parte" width="100%" height="178mm"/>
 </div>
 
 *Nota. Segunda parte del canvas original.*
+
+::::
+
+::::keep
 
 <a id="figura-17"></a>
 
@@ -1074,18 +1182,24 @@ El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el 
 
 *Lean UX Canvas de SaludYa — tercera ampliación*
 
-<div align="center">
-  <img src="assets/lean-ux/tercera-parte.png" alt="Lean UX Canvas, tercera parte" width="100%"/>
+<div style="text-align:center" align="center">
+  <img src="assets/lean-ux/tercera-parte.png" alt="Lean UX Canvas, tercera parte" width="100%" height="178mm"/>
 </div>
 
 *Nota. Canvas preliminar ampliado a partir de las imágenes del equipo. Las frases sobre cancelación, resultados de negocio e hipótesis reflejan la propuesta inicial y no beneficios medidos ni funcionalidades completas de TB2.*
 
+::::
+
 La imagen presenta una matriz dividida en ocho secciones que abordan desde la identificación del problema de acceso a citas médicas hasta los beneficios específicos para pacientes y personal de salud. Aquí se define el problema de negocio relacionado con la dificultad de acceso oportuno a citas médicas en establecimientos públicos de salud, seguido de las ideas de solución que incluyen la reserva digital de citas, la lista de espera dinámica y el check-in mediante código QR. Los resultados empresariales se enfocan en mejorar la percepción de RuwaLabs y ayudar a los establecimientos públicos de salud a reducir colas y optimizar el aprovechamiento de sus cupos disponibles, como se observa en la [Figura 15](#figura-15).
 
+
+::::keep
 
 ## 1.3. Segmentos objetivos ##
 
 A continuación, se determinan los segmentos objetivos a los que va dirigida la propuesta de solución **SaludYa** para la gestión de citas médicas en establecimientos públicos de salud.
+
+::::
 
 **Segmento objetivo 1: Pacientes de zonas urbanas periféricas que acuden a establecimientos públicos de salud**
 
@@ -1127,14 +1241,24 @@ A continuación, se determinan los segmentos objetivos a los que va dirigida la 
 
 *Análisis competitivo de SaludYa, Doctoralia, Cita Médica y MINSA*
 
+:::table{widths="18.919%,20.270%,20.270%,20.270%,20.270%"}
+
 | **Competitive Analysis Landscape**                             |                                                                                                                               **SaludYa**                                                                                                                               |                                                                                                            **Doctoralia**                                                                                                             |                                                                    **Cita Médica**                                                                     |                                                                                                      **Citas en Línea (MINSA)**                                                                                                       |
 | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Logo**                                                       |                                                                                                                          <a id="figura-18"></a><strong>Figura 18</strong><br><em>Logotipo de SaludYa</em><br><img src="assets/Icon_SaludYa.png" alt="Logotipo de SaludYa" width="190">                                                                                                                          |                                                                                            <a id="figura-19"></a><strong>Figura 19</strong><br><em>Logotipo de Doctoralia</em><br><img src="https://i.imgur.com/bKfYERK.png" alt="Logotipo de Doctoralia">                                                                                             |                                                    <a id="figura-20"></a><strong>Figura 20</strong><br><em>Logotipo de Cita Médica</em><br><img src="https://i.imgur.com/Jqy2pqA.png" alt="Logotipo de Cita Médica">                                                     |                                                                                              <a id="figura-21"></a><strong>Figura 21</strong><br><em>Logotipo del MINSA</em><br><img src="https://i.imgur.com/WIV8zHk.jpeg" alt="Logotipo del MINSA">                                                                                               |
+| **Logo**                                                       |                                                                                                                          <a id="figura-18"></a><strong>Figura 18</strong><br><em>Logotipo de SaludYa</em><br><p align="center" style="text-align:center"><img src="assets/Icon_SaludYa.png" alt="Logotipo de SaludYa" width="190"></p>                                                                                                                          |                                                                                            <a id="figura-19"></a><strong>Figura 19</strong><br><em>Logotipo de Doctoralia</em><br><p align="center" style="text-align:center"><img src="https://i.imgur.com/bKfYERK.png" alt="Logotipo de Doctoralia"></p>                                                                                             |                                                    <a id="figura-20"></a><strong>Figura 20</strong><br><em>Logotipo de Cita Médica</em><br><p align="center" style="text-align:center"><img src="https://i.imgur.com/Jqy2pqA.png" alt="Logotipo de Cita Médica"></p>                                                     |                                                                                              <a id="figura-21"></a><strong>Figura 21</strong><br><em>Logotipo del MINSA</em><br><p align="center" style="text-align:center"><img src="https://i.imgur.com/WIV8zHk.jpeg" alt="Logotipo del MINSA"></p>                                                                                               |
 | **Perfil / Overview**                                          |        Es una solución compuesta por dos aplicaciones móviles que conectan a pacientes y personal de establecimientos públicos de salud, permitiendo la reserva de citas, la gestión de listas de espera y el seguimiento del flujo de atención en tiempo real.         | Doctoralia es una plataforma internacional líder en reserva de citas médicas, que conecta a pacientes con más de 29 000 especialistas y clínicas privadas registrados, permitiendo agendar consultas presenciales o por videollamada. | Cita Médica es una aplicación peruana que permite reservar citas médicas en consultorios y clínicas privadas, de forma presencial o por videoconsulta. | Es una iniciativa del Ministerio de Salud (MINSA) que permite generar citas digitales en establecimientos de primer nivel de atención y hospitales seleccionados, como parte de la digitalización del Seguro Integral de Salud (SIS). |
 
+:::
 
+
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 *Continuación de la Tabla 11*
+
+:::table{widths="18.919%,20.270%,20.270%,20.270%,20.270%"}
 
 | **Competitive Analysis Landscape**                             |                                                                                                                               **SaludYa**                                                                                                                               |                                                                                                            **Doctoralia**                                                                                                             |                                                                    **Cita Médica**                                                                     |                                                                                                      **Citas en Línea (MINSA)**                                                                                                       |
 | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -1142,9 +1266,19 @@ A continuación, se determinan los segmentos objetivos a los que va dirigida la 
 | **Perfil de Marketing**<br>*Mercado objetivo*                  |                                                                          Pacientes de zonas urbanas periféricas y personal asistencial y administrativo de establecimientos públicos de salud.                                                                          |                                                                       Pacientes que buscan atención médica privada, así como especialistas y clínicas privadas.                                                                       |                                    Pacientes que buscan atención médica privada en consultorios y clínicas de Perú.                                    |                                                                Pacientes asegurados al SIS y usuarios de establecimientos públicos de salud en Lima y otras regiones.                                                                 |
 | **Estrategias de marketing**                                   |                                                                               Alianzas con establecimientos públicos de salud y difusión mediante campañas informativas y redes sociales.                                                                               |                                                                            Posicionamiento en redes sociales, SEO y alianzas con seguros médicos privados.                                                                            |                                 Posicionamiento en tiendas de aplicaciones (App Store, Google Play) y redes sociales.                                  |                                                                     Difusión institucional a través de comunicados del MINSA y de cada establecimiento de salud.                                                                      |
 
+:::
 
+::::
+
+
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 *Continuación de la Tabla 11*
+
+:::table{widths="18.919%,20.270%,20.270%,20.270%,20.270%"}
 
 | **Competitive Analysis Landscape**                             |                                                                                                                               **SaludYa**                                                                                                                               |                                                                                                            **Doctoralia**                                                                                                             |                                                                    **Cita Médica**                                                                     |                                                                                                      **Citas en Línea (MINSA)**                                                                                                       |
 | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -1152,9 +1286,19 @@ A continuación, se determinan los segmentos objetivos a los que va dirigida la 
 | **Perfil de Producto**<br>*Precios & Costos*                   |                                                 Al estar dirigida a establecimientos públicos de salud, se plantea como un servicio sin costo directo para el paciente, con un modelo de implementación institucional.                                                  |                                                            Gratuito para pacientes; planes de suscripción mensual para profesionales y clínicas (Plus, VIP, entre otros).                                                             |                                                         Aplicación gratuita para el paciente.                                                          |                                                                                                 Gratuito, al ser un servicio público.                                                                                                 |
 | **Canales de distribución**<br>*Web y/o Móvil*                 |                                                                                                                               Web y Móvil                                                                                                                               |                                                                                                              Web y Móvil                                                                                                              |                                                                 Móvil (iOS y Android)                                                                  |                                                                                      Móvil (aplicaciones por hospital) y, en algunos casos, Web                                                                                       |
 
+:::
 
+::::
+
+
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 *Continuación de la Tabla 11*
+
+:::table{widths="18.919%,20.270%,20.270%,20.270%,20.270%"}
 
 | **Competitive Analysis Landscape**                             |                                                                                                                               **SaludYa**                                                                                                                               |                                                                                                            **Doctoralia**                                                                                                             |                                                                    **Cita Médica**                                                                     |                                                                                                      **Citas en Línea (MINSA)**                                                                                                       |
 | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -1163,12 +1307,20 @@ A continuación, se determinan los segmentos objetivos a los que va dirigida la 
 | **Análisis SWOT — Oportunidades**                              |                                                                            Alineación con las iniciativas de digitalización del MINSA y expansión a más establecimientos públicos de salud.                                                                             |                                                                                  Expansión hacia convenios con aseguradoras y nuevas especialidades.                                                                                  |                                           Expansión hacia convenios con establecimientos públicos de salud.                                            |                                                                  Expansión a más establecimientos de salud a nivel nacional e integración de nuevas funcionalidades.                                                                  |
 | **Análisis SWOT — Amenazas**                                   |                                                                                 Competencia de plataformas privadas ya consolidadas y resistencia al cambio en instituciones públicas.                                                                                  |                                                                      Aparición de nuevas plataformas especializadas por sector, como establecimientos públicos.                                                                       |                                              Competencia de plataformas más consolidadas como Doctoralia.                                              |                                                                   Falta de mantenimiento o actualización tecnológica constante al depender de presupuesto público.                                                                    |
 
+:::
+
+::::
+
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+
+::::keep
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
 Una vez realizado la identificación de fortalezas, oportunidades, debilidades y amenazas con el análisis FODA de nuestros competidores en el sector del mercado, pasaremos a plantear las estrategias y tácticas para hacerle frente a estos mismos.
+
+::::
 
 * Expansión de integraciones: Integrar SaludYa con los sistemas de información del MINSA y del Seguro Integral de Salud (SIS), así como con los sistemas hospitalarios (HIS) de los establecimientos, facilitando la interoperabilidad y el registro unificado de citas.
 
@@ -1188,9 +1340,13 @@ Una vez realizado la identificación de fortalezas, oportunidades, debilidades y
 
 Las entrevistas fueron diseñadas como guías semiestructuradas, considerando tres entrevistas por cada segmento objetivo: pacientes de zonas urbanas periféricas y personal asistencial y administrativo de establecimientos públicos de salud.
 
+::::keep
+
 ### 2.2.2. Registro de entrevistas
 
 En esta sección, se registra cada entrevista realizada. En total, se realizaron tres entrevistas por cada segmento objetivo. Se detalla el nombre del miembro entrevistador y el del entrevistado. Además, se redacta un resumen general del contenido de la entrevista realizada.
+
+::::
 
 <!-- pdf-pagebreak -->
 **Segmento Objetivo 1: Pacientes de zonas urbanas periféricas que acuden a establecimientos públicos de salud**
@@ -1209,7 +1365,7 @@ La entrevista a Braulio Núñez recoge su experiencia con la gestión de citas m
 
 | Entrevista | Registro |
 |:---|:---|
-| <a id="figura-22"></a><strong>Figura 22</strong><br><em>Registro de la entrevista a Braulio Núñez</em><br><img src="https://i.imgur.com/y3RQhO6.jpeg" alt="Registro de la entrevista a Braulio Núñez"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small> | **Distrito:** Comas<br>**Entrevistado:** Braulio Núñez |
+| <a id="figura-22"></a><strong>Figura 22</strong><br><em>Registro de la entrevista a Braulio Núñez</em><br><p align="center" style="text-align:center"><img src="https://i.imgur.com/y3RQhO6.jpeg" alt="Registro de la entrevista a Braulio Núñez"></p><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small> | **Distrito:** Comas<br>**Entrevistado:** Braulio Núñez |
 | [Link](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQA1UOjt3ewoT49AZwwO8GtcASfbhFc_OfiWOZ0V9ZzQUvU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VApkCW) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | Timing: Minuto 00:00-04:22 | **Resumen:** Braulio Núñez, de 24 años, es técnico de mantenimiento y acude con frecuencia al Centro de Salud Comas para llevar a su sobrino a sus controles y vacunas. Relata que, para conseguir una cita, suele madrugar desde las cuatro y media de la mañana, ya que si llega más tarde ya no encuentra cupos disponibles en pediatría, y en alguna ocasión tuvo que regresar al día siguiente por no lograr atención. Menciona que casi nunca puede resolver esto por teléfono, pues las líneas del establecimiento no responden, por lo que siempre debe acudir de forma presencial. También comenta que una vez perdió una cita ya conseguida porque no contaba con ningún recordatorio. En cuanto a tecnología, utiliza un celular Android en el que emplea con frecuencia WhatsApp, Facebook y aplicaciones de delivery, y se muestra cómodo realizando trámites desde el celular. Considera que una aplicación que le muestre la disponibilidad de citas en tiempo real, le envíe notificaciones cuando se libere un cupo y respete el horario reservado, le ahorraría mucho tiempo y evitaría que tenga que madrugar sin certeza de conseguir atención. |
 
@@ -1233,7 +1389,7 @@ La entrevista a Yordi Salazar recoge su experiencia con la gestión de citas mé
 
 | Entrevista | Registro |
 |:---|:---|
-| <p align="center"><a id="figura-23"></a><strong>Figura 23</strong><br><em>Registro de la entrevista a Yordi Salazar</em><br><img src="https://i.imgur.com/rxN31fl.jpeg" alt="Registro de la entrevista a Yordi Salazar"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** Villa María del Triunfo<br>**Entrevistado:** Yordi Salazar |
+| <p style="text-align:center" align="center"><a id="figura-23"></a><strong>Figura 23</strong><br><em>Registro de la entrevista a Yordi Salazar</em><br><img src="https://i.imgur.com/rxN31fl.jpeg" alt="Registro de la entrevista a Yordi Salazar"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** Villa María del Triunfo<br>**Entrevistado:** Yordi Salazar |
 | [Link](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCq6uLH5lxNSpoxEAN9q1qfAVF0qgEoHWEvug_aNrID100?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=sXQwSj) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | Timing: Minuto 00:00-04:06 | **Resumen:** Yordi Salazar, de 27 años, es dueño de una tienda de abarrotes y acude junto con su madre a la posta de salud de su zona de forma mensual. Cuenta que en su última experiencia tuvo que ir hasta tres veces distintas antes de conseguir cupo, ya que las dos primeras veces ya no había disponibilidad al momento de llegar. Señala que la parte más complicada es no saber cuánta gente hay antes en la fila, y que en una ocasión perdió una cita porque solo le avisaron la fecha de forma verbal, sin ningún respaldo escrito. Cuando no logra conseguir cupo, opta por acudir a una clínica particular, aunque esto le representa un gasto adicional. En cuanto a tecnología, utiliza un celular sencillo y no se siente del todo cómodo con trámites digitales, por lo que suele apoyarse en su hijo para este tipo de gestiones. Considera que una aplicación sencilla, con letras grandes y pocos pasos, que le permita conocer la disponibilidad de citas y avisarle mediante llamada o mensaje de texto cuando se libere un cupo, sería de gran ayuda para evitar las largas colas que actualmente enfrenta. |
 
@@ -1257,7 +1413,7 @@ La entrevista a Kevin Huamán recoge su experiencia con la gestión de citas mé
 
 | Entrevista | Registro |
 |:---|:---|
-| <p align="center"><a id="figura-24"></a><strong>Figura 24</strong><br><em>Registro de la entrevista a Kevin Huamán</em><br><img src="https://i.imgur.com/mxB4a3G.jpeg"/><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** San Juan de Lurigancho<br>**Entrevistado:** Kevin Huamán |
+| <p style="text-align:center" align="center"><a id="figura-24"></a><strong>Figura 24</strong><br><em>Registro de la entrevista a Kevin Huamán</em><br><img src="https://i.imgur.com/mxB4a3G.jpeg"/><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** San Juan de Lurigancho<br>**Entrevistado:** Kevin Huamán |
 | [Link](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQAAwi-Crd0UR6aM_vPtIyU8AY5rcOh7FEgLdmqvsNkC1bU?e=JGBM7r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | Timing: Minuto 00:00-05:35 | **Resumen:** Kevin Huamán, de 22 años, se dedica al reparto mediante aplicaciones de delivery y acude ocasionalmente al centro materno infantil de su zona. Relata que la última vez que necesitó una cita tuvo que pedir el día libre en su trabajo, ya que ni siquiera sabía que existía otra forma de agendar una atención que no fuera de manera presencial. Señala que en una oportunidad llegó al establecimiento y ya no había citas disponibles para medicina general, lo que le hizo perder tiempo de trabajo sin obtener ningún resultado. A diferencia de otros pacientes, se siente muy cómodo utilizando aplicaciones móviles, pues las emplea constantemente para su trabajo de reparto, mapas y redes sociales. Considera que una aplicación confiable, que no se cuelgue y tenga buenas reseñas, que le permita reservar su cita al toque y recibir notificaciones push cuando se libere un cupo, le permitiría organizar mejor su tiempo de trabajo y evitar viajes innecesarios solo para consultar disponibilidad. |
 
@@ -1282,7 +1438,7 @@ La entrevista a Franco Alanoca recoge su experiencia con la gestión de citas m�
 
 | Entrevista | Registro |
 |:---|:---|
-| <p align="center"><a id="figura-25"></a><strong>Figura 25</strong><br><em>Registro de la entrevista a Franco Alanoca</em><br><img src="https://i.imgur.com/jkrjMWB.jpeg"/><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** San Juan de Lurigancho<br>**Entrevistado:** Franco Alanoca |
+| <p style="text-align:center" align="center"><a id="figura-25"></a><strong>Figura 25</strong><br><em>Registro de la entrevista a Franco Alanoca</em><br><img src="https://i.imgur.com/jkrjMWB.jpeg"/><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** San Juan de Lurigancho<br>**Entrevistado:** Franco Alanoca |
 | [Link](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQDwPo3p7nHzTo_3Q8Hdq5zRASpKzhsImRgOPsWf4awAsOU?e=pY3MtU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | Timing: Minuto 00:00-06:00 | **Resumen:** Franco Alanoca, de 26 años, es técnico de admisión en un centro de salud de San Juan de Lurigancho, cargo que desempeña desde hace dos años. Su labor consiste en registrar a los pacientes conforme llegan y asignar los cupos del día según el orden de llegada, sin que exista un sistema de reserva previa. Explica que cuando los cupos se agotan simplemente se informa a los pacientes que regresen al día siguiente, y que no cuentan con un mecanismo formal para gestionar cancelaciones o inasistencias, por lo que esos cupos terminan perdiéndose. Señala que el principal problema es la desorganización que se genera cuando hay mucha demanda, especialmente en las mañanas, lo que ocasiona reclamos y un ambiente tenso. Actualmente, la gestión se apoya en cuadernos físicos y hojas de Excel, lo que en ocasiones provoca pérdida de información. Considera que contar con un sistema que muestre en tiempo real la disponibilidad de cupos y el estado de cada paciente eliminaría gran parte del registro manual repetitivo y ayudaría a evitar confusiones en la atención diaria. |
 
@@ -1306,7 +1462,7 @@ La entrevista a Wilmer Contreras recoge su experiencia con la gestión de citas 
 
 | Entrevista | Registro |
 |:---|:---|
-| <p align="center"><a id="figura-26"></a><strong>Figura 26</strong><br><em>Registro de la entrevista a Wilmer Contreras</em><br><img src="https://i.imgur.com/I17V5E5.jpeg" alt="Registro de la entrevista a Wilmer Contreras"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** Comas<br>**Entrevistado:** Wilmer Contreras |
+| <p style="text-align:center" align="center"><a id="figura-26"></a><strong>Figura 26</strong><br><em>Registro de la entrevista a Wilmer Contreras</em><br><img src="https://i.imgur.com/I17V5E5.jpeg" alt="Registro de la entrevista a Wilmer Contreras"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small></p> | **Distrito:** Comas<br>**Entrevistado:** Wilmer Contreras |
 | [Link](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQBrqsrdMO0-QLVyjU8m37RyAcAk6_JKY5ZmpVbMa0_eAk8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Rr8mOi) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | Timing: Minuto 0:00-04:25 | **Resumen:** Wilmer Contreras, de 29 años, se desempeña como jefe de admisión en una posta de salud de Comas desde hace cinco años. Entre sus funciones se encuentra supervisar al personal de admisión, coordinar la distribución de cupos entre especialidades y atender los reclamos de los pacientes. Explica que el proceso actual depende de un cuaderno físico donde se revisa la disponibilidad y se asignan horarios aproximados que no siempre se cumplen, y que cuando los cupos se agotan se deriva a los pacientes a otros establecimientos o se les pide regresar otro día. Menciona que no existe un registro formal de cancelaciones ni de inasistencias, lo que dificulta reasignar los cupos liberados de manera oportuna. Identifica como principal problema la falta de un sistema centralizado que muestre la disponibilidad real de citas, lo que genera colas largas y personal saturado, especialmente los lunes y a inicios de mes. Considera que automatizar la asignación de cupos y las notificaciones a los pacientes sería clave para mejorar la atención y reducir la carga operativa del personal. |
 
@@ -1328,7 +1484,7 @@ La entrevista a Wilmer Contreras recoge su experiencia con la gestión de citas 
 
 | Entrevista | Registro |
 |:---|:---|
-| <a id="figura-27"></a><strong>Figura 27</strong><br><em>Registro de la entrevista a Deyvis Ochante</em><br><img src="https://i.imgur.com/HHqkl6t.jpeg" alt="Registro de la entrevista a Deyvis Ochante"><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small> | **Distrito:** Villa María del Triunfo<br>**Entrevistado:** Deyvis Ochante<br>**Edad:** 25 años |
+| <a id="figura-27"></a><strong>Figura 27</strong><br><em>Registro de la entrevista a Deyvis Ochante</em><br><p align="center" style="text-align:center"><img src="https://i.imgur.com/HHqkl6t.jpeg" alt="Registro de la entrevista a Deyvis Ochante"></p><br><small>Nota. Evidencia de las entrevistas realizadas por el equipo RuwaLabs; vídeos en el Anexo A.</small> | **Distrito:** Villa María del Triunfo<br>**Entrevistado:** Deyvis Ochante<br>**Edad:** 25 años |
 | [Ver entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQAxoPDUIPTuQou-upR_hnBwARbOntKKq5_cv4dAcDxMApU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldlYiJ9fQ%3D%3D&e=JfXt3p) | **Entrevistador:** Didier Sebastián Meza Solórzano |
 | **Timing:** 00:00-04:10 | **Resumen:** Deyvis Ochante, de 25 años, es técnico de enfermería encargado de la sala de espera en un centro materno infantil de Villa María del Triunfo, donde labora desde hace tres años. Su función principal es organizar el orden de atención de los pacientes y apoyar en el registro cuando es necesario. Relata que actualmente no existe un horario exacto asignado para cada paciente, y que el control de la sala de espera se realiza mediante una lista escrita a mano. Señala que el principal problema es no poder anticipar cuántos pacientes llegarán realmente cada día, lo que se agrava en las mañanas y durante campañas de vacunación. Además, indica que buscar las historias clínicas físicas de cada paciente le toma bastante tiempo, ya que en ocasiones se encuentran mal archivadas. Considera que contar con la información del paciente de forma digital, visible para todo el personal, ayudaría a reducir la dependencia del papel y a mejorar el seguimiento de la atención en los días de mayor demanda. |
 
@@ -1341,9 +1497,13 @@ Los vídeos que respaldan las entrevistas se reúnen en el [Anexo A](#anexo-a-v�
 <!-- pdf-pagebreak -->
 
 
+::::keep
+
 ### 2.2.3. Análisis de entrevistas
 
 En primer lugar, con base en las tres entrevistas realizadas al primer segmento objetivo, conformado por los pacientes de zonas urbanas periféricas, se puede concluir lo siguiente:
+
+::::
 
 * Los usuarios perciben que el proceso actual para conseguir una cita médica presencial no satisface sus necesidades, ya que depende de madrugar y hacer largas colas sin certeza de conseguir cupo, lo cual afecta su tiempo laboral y personal.
 
@@ -1356,17 +1516,21 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Uso previo de aplicaciones para reservar citas o turnos:
 
 
+::::keep
+
 <a id="figura-28"></a>
 
 **Figura 28**
 
 *Uso de aplicaciones móviles para reservar citas entre los pacientes entrevistados*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/jQEpbDj.png" alt="Uso de aplicaciones móviles para reservar citas entre los pacientes entrevistados" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que la mayoría de los entrevistados nunca ha utilizado una aplicación para reservar una cita médica, aunque sí han usado aplicaciones similares para otros rubros como restaurantes o bancos, como se observa en la [Figura 28](#figura-28).
@@ -1374,20 +1538,26 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Comodidad realizando trámites desde el celular:
 
 
+<!-- pdf-pagebreak -->
+
+::::keep
+
 <a id="figura-29"></a>
 
-<!-- pdf-pagebreak -->
+
 
 
 **Figura 29**
 
 *Comodidad de los pacientes entrevistados al utilizar el celular*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/nSAfgXx.png" alt="Comodidad de los pacientes entrevistados al utilizar el celular" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que la mayoría de los entrevistados se siente cómodo realizando trámites desde su celular. Sin embargo, hay una pequeña parte que aún depende de un familiar para este tipo de gestiones, como se observa en la [Figura 29](#figura-29).
@@ -1395,17 +1565,21 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Utilidad de ver la disponibilidad de citas en tiempo real:
 
 
+::::keep
+
 <a id="figura-30"></a>
 
 **Figura 30**
 
 *Utilidad percibida de consultar la disponibilidad de citas*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/KN9jH35.png" alt="Utilidad percibida de consultar la disponibilidad de citas" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que todos los entrevistados consideran muy útil poder conocer la disponibilidad de citas desde su celular antes de acudir al establecimiento, como se observa en la [Figura 30](#figura-30).
@@ -1423,17 +1597,21 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Sistema de gestión utilizado actualmente:
 
 
+::::keep
+
 <a id="figura-31"></a>
 
 **Figura 31**
 
 *Sistema actual de gestión de citas del personal entrevistado*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/2xmnVjy.png" alt="Sistema actual de gestión de citas del personal entrevistado" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que la mayoría del personal entrevistado gestiona las citas únicamente con registros en papel, mientras que una parte más pequeña combina el papel con hojas de Excel, como se observa en la [Figura 31](#figura-31).
@@ -1441,19 +1619,25 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Necesidad de un sistema con información en tiempo real:
 
 
-<a id="figura-32"></a>
 <!-- pdf-pagebreak -->
+
+::::keep
+
+<a id="figura-32"></a>
+
 
 
 **Figura 32**
 
 *Necesidad de un sistema digital según el personal entrevistado*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/2I5aa41.png" alt="Necesidad de un sistema digital según el personal entrevistado" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que todos los entrevistados consideran necesario contar con un sistema que les muestre información en tiempo real sobre los cupos y el estado de los pacientes, como se observa en la [Figura 32](#figura-32).
@@ -1461,37 +1645,51 @@ A continuación, se presentan los porcentajes destacados en las respuestas de lo
 * Momento del día con mayor cantidad de pacientes:
 
 
+::::keep
+
 <a id="figura-33"></a>
 
 **Figura 33**
 
 *Especialidades de mayor demanda según las entrevistas al personal*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/sEnlY8C.png" alt="Especialidades de mayor demanda según las entrevistas al personal" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs a partir de las entrevistas documentadas en el Anexo A.*
+
+::::
 
 
   En esta imagen, se visualiza una relación de respuestas sobre el tema planteado. Luego del análisis a este gráfico, se concluye que todos los entrevistados coinciden en que las mañanas son el momento de mayor afluencia de pacientes, como se observa en la [Figura 33](#figura-33).
 
 ---
 
+::::keep
+
 ## 2.3. Needfinding
 
   Con el análisis de datos completado, pasamos a la fase de Needfinding (Búsqueda de Necesidades). El objetivo es empatizar con los usuarios para diseñar una solución técnica y humana que elimine fricciones administrativas y brinde tranquilidad a las familias. Mediante herramientas como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping, definiremos quiénes son nuestros usuarios, sus acciones, emociones y necesidades reales.
 
+::::
+
 ---
+
+::::keep
 
 ### 2.3.1. User Personas
 
 A partir de la investigación realizada con personas de zonas periféricas y del entorno de la salud pública, se definieron dos perfiles clave de usuario. Estos representan los segmentos principales que interactúan directa e indirectamente con la plataforma: los **pacientes de zonas urbanas periféricas** que buscan un acceso ágil y oportuno a sus citas médicas, y el **personal asistencial y administrativo**, encargado de la gestión operativa diaria.
 
+::::
+
 Comprender sus dinámicas cotidianas, barreras y prioridades permite diseñar una experiencia accesible, eficiente y adaptada a la realidad de la atención pública.
 
 
 <!-- pdf-pagebreak -->
+::::keep
+
 #### Segmento Objetivo 1: Pacientes de zonas urbanas periféricas que acuden a establecimientos públicos de salud
 
 
@@ -1501,16 +1699,20 @@ Comprender sus dinámicas cotidianas, barreras y prioridades permite diseñar un
 
 *User persona del paciente*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/HjApNAa.png" alt="User persona del paciente" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 Kevin Huamán, de 22 años, es repartidor en San Juan de Lurigancho y domina bien la tecnología para su trabajo, pero acude poco al centro materno infantil de su zona por depender de procesos presenciales. Busca poder consultar disponibilidad y reservar citas desde su celular, y recibir notificaciones cuando se libere un cupo, evitando perder tiempo y días de trabajo yendo sin certeza de conseguir atención, como se observa en la [Figura 34](#figura-34).
 
 <!-- pdf-pagebreak -->
+::::keep
+
 #### Segmento Objetivo 2: Personal asistencial y administrativo de establecimientos públicos de salud
 
 
@@ -1520,19 +1722,25 @@ Kevin Huamán, de 22 años, es repartidor en San Juan de Lurigancho y domina bie
 
 *User persona del personal asistencial y administrativo*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/tYgAA19.png" alt="User persona del personal asistencial y administrativo" width="50%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 Franco Alanoca, de 26 años, es técnico de admisión en un centro de salud de San Juan de Lurigancho, donde registra pacientes y asigna cupos de forma manual con cuadernos y Excel. Busca un sistema que centralice el registro y la disponibilidad de citas en tiempo real, reduzca la carga manual y permita reasignar automáticamente los cupos cancelados, como se observa en la [Figura 35](#figura-35).
 
 
+::::keep
+
 ### 2.3.2. User Task Matrix
 
 Para el siguiente análisis pensamos en dos segmentos principales los cuales podrán utilizar el software **SaludYa**: el **Paciente de zonas urbanas periféricas**, que requiere un acceso ágil para agendar citas propias o de sus dependientes, y el **Personal asistencial y administrativo**, encargado de operar la admisión, el flujo de atención y el control de cupos dentro de los establecimientos públicos de salud. Ambos interactúan con el dominio del problema desde perspectivas distintas pero complementarias, y las tareas identificadas son realizadas por cada segmento con independencia de la existencia de cualquier solución tecnológica, como se detalla en la [Tabla 18](#tabla-18).
+
+::::
 
 
 <a id="tabla-18"></a>
@@ -1541,30 +1749,31 @@ Para el siguiente análisis pensamos en dos segmentos principales los cuales pod
 
 *User Task Matrix*
 
+:::table{widths="32.161%,8.543%,11.055%,12.060%,12.060%,12.060%,12.060%"}
+
 | Tarea | Paciente | Personal de salud | Frec. paciente | Import. paciente | Frec. personal | Import. personal |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Consultar disponibilidad de cupos y horarios | X | X | High | High | High | High |
 | Solicitar o asignar un cupo / cita médica | X | X | Medium | High | High | High |
 | Registrar o gestionar citas de familiares y dependientes | X | | Medium | High | Low | Medium |
 | Confirmar la asistencia o recibir recordatorios de cita | X | | Medium | High | Low | Medium |
-
-
-
-*Continuación de la Tabla 18*
-
-| Tarea | Paciente | Personal de salud | Frec. paciente | Import. paciente | Frec. personal | Import. personal |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Realizar el check-in / registro de llegada al establecimiento | X | X | Medium | High | High | High |
 | Gestionar la lista de espera y reasignación de cupos liberados | X | X | Low | High | High | High |
 | Controlar el flujo y estado de la atención en sala de espera | | X | Low | Low | High | High |
 | Registrar admisión y actualizar datos en registros/sistemas | | X | Low | Low | High | High |
 
+:::
+
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+
+::::keep
 
 #### Análisis del Task Matrix
 
 A partir del User Task Matrix elaborado, se identifican los siguientes hallazgos:
+
+::::
 
 * **Tareas con mayor frecuencia e importancia para ambos segmentos:** Consultar la disponibilidad de cupos, solicitar/asignar citas y realizar el registro de llegada (check-in) representan el núcleo del proceso de atención. Ambos segmentos les asignan importancia **High**, reflejando que la desinformación en tiempo real y las largas colas presenciales son los cuellos de botella principales que SaludYa busca resolver tanto para el usuario como para el personal.
 * **Principales diferencias entre segmentos:** El personal asistencial y administrativo concentra sus actividades en tareas de gestión operativa interna de frecuencia **High**, como controlar el flujo de la sala de espera y registrar admisiones para evitar la pérdida de información en cuadernos o archivos físicos. En cambio, el paciente enfoca su interacción en tareas puntuales de alta importancia (**High**), como la gestión de citas para familiares dependientes y el seguimiento de recordatorios para evitar la pérdida de turnos previamente conseguidos.
@@ -1572,9 +1781,15 @@ A partir del User Task Matrix elaborado, se identifican los siguientes hallazgos
 
 ---
 
+::::keep
+
 ### 2.3.3. User Journey Mapping
 
 A partir de los hallazgos obtenidos en las entrevistas con pacientes y personal de salud, se elaboraron los User Journey Maps utilizando la herramienta UXPressia. Estos esquemas analizan la experiencia de cada segmento a lo largo del proceso de atención, contrastando las fricciones de la gestión presencial/manual actual contra las oportunidades de optimización que introduce la plataforma **SaludYa**.
+
+::::
+
+::::keep
 
 #### Segmento 1: Pacientes de zonas urbanas periféricas
 
@@ -1585,15 +1800,19 @@ A partir de los hallazgos obtenidos en las entrevistas con pacientes y personal 
 
 *User journey del paciente*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/e3SXLtm.png" alt="User journey del paciente" width="100%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El recorrido de Kevin abarca cinco etapas: sintomatología, intento de reserva, espera y confirmación, check-in y atención médica. Su experiencia inicia con frustración al no obtener respuesta telefónica de la posta, mejora al reservar digitalmente desde SaludYa y recibir confirmación con QR, y culmina en alegría al evitar la cola presencial y conocer su posición real en la sala de espera, como se observa en la [Figura 36](#figura-36).
 
+
+::::keep
 
 #### Segmento 2: Personal asistencial y administrativo
 
@@ -1604,21 +1823,29 @@ El recorrido de Kevin abarca cinco etapas: sintomatología, intento de reserva, 
 
 *User journey del personal asistencial y administrativo*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/V0f8Chz.png" alt="User journey del personal asistencial y administrativo" width="100%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 El recorrido de Franco cubre cinco etapas: apertura de agenda, admisión de pacientes, liberaciones, verificación y cierre con reporte. Su experiencia pasa de la serenidad al organizar los cupos del día, a la satisfacción de una ventanilla descongestionada, hasta la total conformidad al cerrar el turno sin sobrecarga administrativa gracias a la digitalización del registro, como se observa en la [Figura 37](#figura-37).
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 ### 2.3.4. Empathy Mapping
 
 El diseño de una solución de software orientada a la salud pública requiere comprender no solo las acciones operativas de los usuarios, sino también sus vivencias emocionales y percepciones del servicio. En este sentido, el Empathy Mapping nos permite trascender el perfil demográfico tradicional para examinar las dinámicas internas de nuestros segmentos objetivo. Al sistematizar lo que el paciente y el personal de salud oyen, ven, dicen, piensan y hacen, se identifican las barreras críticas y las expectativas del dominio. Este análisis asegura que SaludYa no solo sea una plataforma funcionalmente robusta, sino también una herramienta que genere confianza, previsibilidad y bienestar en la atención diaria.
 
+::::
+
+
+::::keep
 
 #### Segmento 1: Pacientes de zonas urbanas periféricas
 
@@ -1629,16 +1856,20 @@ El diseño de una solución de software orientada a la salud pública requiere c
 
 *Empathy Map - Paciente de Zonas Periféricas*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/dH7lB2i.png" alt="Empathy Map - Paciente de Zonas Periféricas" width="60%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 Este mapa de empatía refleja la perspectiva de Kevin como paciente: escucha constantemente que "ya no hay citas para hoy" y comentarios de otros pacientes sobre lo difícil que es conseguir cupo, observa colas largas desde temprano y líneas telefónicas que nunca contestan, y piensa que debería existir una forma de saber la disponibilidad sin tener que ir físicamente y perder un día de trabajo. Su necesidad principal es reservar su cita desde el celular y recibir la confirmación sin depender de procesos presenciales, como se observa en la [Figura 38](#figura-38).
 
 <!-- pdf-pagebreak -->
+::::keep
+
 #### Segmento 2: Personal asistencial y administrativo de establecimientos públicos de salud
 
 
@@ -1648,9 +1879,11 @@ Este mapa de empatía refleja la perspectiva de Kevin como paciente: escucha con
 
 *Empathy Map - Personal Asistencial y Administrativo*
 
-<p align="center"><img src="https://i.imgur.com/5z2pe4Y.png" alt="Empathy Map - Personal Asistencial y Administrativo" width="80%"/></p>
+<p style="text-align:center" align="center"><img src="https://i.imgur.com/5z2pe4Y.png" alt="Empathy Map - Personal Asistencial y Administrativo" width="80%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 Este mapa de empatía muestra que el personal escucha reclamos por cupos agotados y presiona por acelerar la digitalización, mientras observa ventanillas saturadas y consultorios desaprovechados por inasistencias. Su dolor principal es la desorganización por el uso exclusivo de papel y Excel, y su motivación es centralizar la información en una herramienta digital que automatice la asignación de turnos, como se observa en la [Figura 39](#figura-39).
@@ -1660,15 +1893,25 @@ Este mapa de empatía muestra que el personal escucha reclamos por cupos agotado
 
 ---
 
+::::keep
+
 ### 2.3.5. Big Picture EventStorming
 
 Para armar un sistema que funcione bien, primero hay que entender cómo trabaja el centro de salud en el día a día. El **Big Picture EventStorming** es una dinámica en equipo que nos sirve para ver todos los hechos importantes que pasan en la posta médica. Al organizar estos sucesos paso a paso, podemos descubrir en qué momentos el proceso se vuelve lento, dónde se pierden los datos o dónde se forman las largas filas de pacientes.
 
+::::
+
+
+::::keep
 
 #### Step 1 – Free Exploration
 
 En este primer paso, nos juntamos a hacer una lluvia de ideas para anotar absolutamente todo lo que sucede en el proceso de atención, sin importar el orden todavía. La idea fue soltar todos los eventos reales del negocio en tiempo pasado (por ejemplo: *Cita reservada* o *Check-in realizado*), sin preocuparnos por la parte técnica ni por el diseño del software, como se observa en la [Figura 40](#figura-40).
 
+::::
+
+
+::::keep
 
 <a id="figura-40"></a>
 
@@ -1676,18 +1919,26 @@ En este primer paso, nos juntamos a hacer una lluvia de ideas para anotar absolu
 
 *Big Picture EventStorming - Step 1 Free Exploration*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="https://i.imgur.com/JwMsEx4.png" alt="Big Picture EventStorming - Step 1 Free Exploration" width="75%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 <!-- pdf-pagebreak -->
+::::keep
+
 #### Step 2 – Enforcing Timelines
 
 En el segundo paso, organizamos todas las tarjetas naranjas de izquierda a derecha siguiendo la línea de tiempo real. Esto nos permitió establecer la secuencia cronológica del servicio, desde que el paciente detecta un síntoma en casa hasta que concluye la consulta y se cierra la jornada en el establecimiento de salud, como se observa en la [Figura 41](#figura-41).
 
+::::
+
+
+::::keep
 
 <a id="figura-41"></a>
 
@@ -1695,15 +1946,23 @@ En el segundo paso, organizamos todas las tarjetas naranjas de izquierda a derec
 
 *Big Picture EventStorming: organización de la línea temporal*
 
-<p align="center"> <img src="https://i.imgur.com/rkI5utV.png" alt="Big Picture EventStorming: organización de la línea temporal" width="85%"/> </p>
+<p style="text-align:center" align="center"> <img src="https://i.imgur.com/rkI5utV.png" alt="Big Picture EventStorming: organización de la línea temporal" width="85%"/> </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### Step 3 – People and Systems (Actors & Read Models)
 
 En este tercer paso, agrupamos el proceso por flujos de trabajo (*Workflows*) e identificamos a los **Actores** (tarjetas amarillas) que desencadenan cada acción (*Patient* y *Admission Staff*). También mapeamos la información visible o **Read Models** (tarjetas verdes) que necesitan consultar en pantalla para tomar decisiones, como la disponibilidad de cupos y el estado de la lista de espera, como se observa en la [Figura 42](#figura-42).
 
+::::
+
+
+::::keep
 
 <a id="figura-42"></a>
 
@@ -1711,33 +1970,49 @@ En este tercer paso, agrupamos el proceso por flujos de trabajo (*Workflows*) e 
 
 *Step 3 - People and Systems*
 
-<p align="center"> <img src="https://i.imgur.com/qX7SP87.png" alt="Step 3 - People and Systems" width="85%"/> </p>
+<p style="text-align:center" align="center"> <img src="https://i.imgur.com/qX7SP87.png" alt="Step 3 - People and Systems" width="85%"/> </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### Step 4 – Explicit Hotspots & Exceptions
 
 En el paso final, identificamos los **Hotspots** (puntos críticos o dudas del negocio representados con tarjetas/rombos morados `????`). Esto nos ayudó a anticipar problemas y reglas no definidas, tales como el tiempo límite de tolerancia para el check-in QR, la gestión de pacientes sin teléfono inteligente o la confirmación de cupos liberados en la lista de espera dinámica, como se observa en la [Figura 43](#figura-43).
 
+::::
+
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-43"></a>
-<!-- pdf-pagebreak -->
+
 
 **Figura 43**
 
 *Step 4 - Hotspots and Exceptions*
 
-<p align="center"> <img src="https://i.imgur.com/QDRTLVm.png" alt="Step 4 - Hotspots and Exceptions" width="85%"/> </p>
+<p style="text-align:center" align="center"> <img src="https://i.imgur.com/QDRTLVm.png" alt="Step 4 - Hotspots and Exceptions" width="85%"/> </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 
+::::keep
+
 ### 2.3.6. Ubiquitous Language
 
 Para garantizar una comunicación fluida y sin ambigüedades entre el equipo de desarrollo, los diseñadores de UX y los actores del dominio (pacientes y personal de salud), se formalizó el **Lenguaje Ubicuo**. Este glosario unifica los términos clave del negocio que se reflejan tanto en las interfaces de usuario como en los modelos de código del sistema, como se detalla en la [Tabla 19](#tabla-19).
+
+::::
 
 
 <a id="tabla-19"></a>
@@ -1748,14 +2023,14 @@ Para garantizar una comunicación fluida y sin ambigüedades entre el equipo de 
 
 | Ubiquitous Language (Inglés / Código) | Definición en el Dominio de SaludYa |
 | :--- | :--- |
-| `Patient` | Usuario final que solicita, reserva o gestiona atenciones médicas para sí mismo o para sus familiares dependientes en un centro de salud público. |
-| `Admission Staff` | Usuario operativo encargado de aperturar agendas, gestionar la atención en ventanilla y monitorear el flujo de la sala de espera. |
-| `Time Slot` | Intervalo de tiempo asignado a una especialidad médica para la atención de un único paciente en una fecha y horario determinado. |
-| `Booking` / `Appointment` | Proceso mediante el cual un paciente asegura un cupo médico a través de la aplicación móvil antes de acudir presencialmente. |
-| `Check-in` | Validación de asistencia presencial realizada por el paciente mediante el escaneo de un código QR al llegar al centro de salud. |
-| `Reassignment` | Mecanismo automatizado que reasigna los cupos liberados por inasistencias a los pacientes de la cola de reserva, en orden de `bookingOrder`, formando una cadena de reasignación. |
-| `Virtual Waiting Room` / `Queue Display` | Vista en tiempo real dentro de la app que informa al paciente su posición exacta en la cola y el tiempo aproximado para su llamado. |
-| `Specialty Catalog` / `Quota Available` | Catálogo estructurado de servicios médicos y horarios configurados y publicados por el centro público de salud. |
+| Patient | Usuario final que solicita, reserva o gestiona atenciones médicas para sí mismo o para sus familiares dependientes en un centro de salud público. |
+| Admission Staff | Usuario operativo encargado de aperturar agendas, gestionar la atención en ventanilla y monitorear el flujo de la sala de espera. |
+| Time Slot | Intervalo de tiempo asignado a una especialidad médica para la atención de un único paciente en una fecha y horario determinado. |
+| Booking / Appointment | Proceso mediante el cual un paciente asegura un cupo médico a través de la aplicación móvil antes de acudir presencialmente. |
+| Check-in | Validación de asistencia presencial realizada por el paciente mediante el escaneo de un código QR al llegar al centro de salud. |
+| Reassignment | Mecanismo automatizado que reasigna los cupos liberados por inasistencias a los pacientes de la cola de reserva, en orden de bookingOrder, formando una cadena de reasignación. |
+| Virtual Waiting Room / Queue Display | Vista en tiempo real dentro de la app que informa al paciente su posición exacta en la cola y el tiempo aproximado para su llamado. |
+| Specialty Catalog / Quota Available | Catálogo estructurado de servicios médicos y horarios configurados y publicados por el centro público de salud. |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -1763,9 +2038,13 @@ Para garantizar una comunicación fluida y sin ambigüedades entre el equipo de 
 
 ---
 
+::::keep
+
 ## 2.4. Requirements specification
 
 En esta sección definimos la especificación formal de requisitos para la plataforma **SaludYa**, tomando como base los hallazgos del *Needfinding* y los flujos identificados en el *EventStorming*. A través de mapeos de escenarios futuros, Historias de Usuario (*User Stories*), *Impact Mapping* y un *Product Backlog* priorizado, transformamos las necesidades del dominio público de salud en entregables técnicos y funcionales ejecutables.
+
+::::
 
 ---
 
@@ -1811,7 +2090,7 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 | **EP0** | Plataforma de Presentación y Captación | Sitio web estático (Landing Page) orientado a la captación de pacientes potenciales, la explicación de la propuesta de valor y la redirección de descarga de las aplicaciones móviles. |
 | **EP1** | Authentication & Identity Management | Registro y autenticación de usuarios con verificación oficial por DNI, vinculación de menores de edad y recuperación de contraseñas. |
 | **EP2** | Appointments & Booking Engine | Consulta de disponibilidad en calendario, reserva de citas médicas para titulares o menores, y gestión de cancelaciones. |
-| **EP3** | Reassignment Protocol | Gestión automatizada de la reasignación de cupos liberados por ausencias, ofreciendo propuestas de adelanto a los pacientes de la cola de reserva en orden de `bookingOrder`. |
+| **EP3** | Reassignment Protocol | Gestión automatizada de la reasignación de cupos liberados por ausencias, ofreciendo propuestas de adelanto a los pacientes de la cola de reserva en orden de bookingOrder. |
 | **EP4** | Arrival & QR Check-in System | Confirmación presencial de llegada mediante escaneo de código QR, gestión de la cola de asistencia y emisión del ticket digital de atención. |
 | **EP5** | Hospital Operations & System Configuration | Control operativo de ausencias por vencimiento de tiempo, parametrización de reglas globales e intervalos del hospital, y visualización del dashboard operativo. |
 
@@ -2473,9 +2752,13 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 #### Technical stories
 
 Las historias técnicas documentan los enablers transversales que soportan los servicios web, la seguridad y la integración del sistema. Se presentan después de las user stories porque no representan una interacción directa con el usuario final y no forman parte de los story points comprometidos en los sprints.
+
+::::
 
 <!-- TECH-02: Endpoints API REST y OpenAPI -->
 
@@ -2663,9 +2946,13 @@ Las historias técnicas documentan los enablers transversales que soportan los s
 
 
 
+::::keep
+
 ### 2.4.2. Impact Mapping
 
 El mapa de impacto para nuestra plataforma de **gestión de citas médicas y control de sala de espera**, define una meta SMART: *«Optimizar la atención médica y reducir el tiempo de espera operativo; al primer año de despliegue contar con 15 clínicas afiliadas, 25 000 reservas procesadas y un 75% de confirmación de presencia vía QR»*. A partir de esta meta se explicitan los cambios de comportamiento esperados en los actores clave del sistema.
+
+::::
 
 Como referencia cualitativa se emplean dos personas modelo: **Personal de Admisión** (gestión operativa y flujo en sala) y **Paciente** (reserva autónoma y confirmación de llegada). Para el primero, el mapa recoge necesidades relativas a visibilidad en tiempo real de pacientes confirmados, claridad en el llamado a consultorio, flexibilidad para aplicar prioridades o reasignaciones por imprevistos, y generación de métricas de ausentismo; para el segundo, autonomía para seleccionar especialidad y horario, confianza mediante el registro rápido por código QR sin filas presenciales, y claridad sobre su estado dentro de la cola de espera.
 
@@ -2673,22 +2960,30 @@ A partir de estos impactos se declaran entregables de producto susceptibles de m
 
 
 
+::::keep
+
 <a id="figura-44"></a>
 
 **Figura 44**
 
 *Impact Mapping de SaludYa*
 
-<p align="center"> <img src="https://i.imgur.com/0D0vHje.png" alt="Impact Mapping de SaludYa" width="85%"/> </p>
+<p style="text-align:center" align="center"> <img src="https://i.imgur.com/0D0vHje.png" alt="Impact Mapping de SaludYa" width="85%"/> </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 ### 2.4.3. Product Backlog
 
 El Product Backlog ha sido priorizado en función del **valor directo entregado al negocio y a los usuarios**, asegurando que los entregables visibles y de alto impacto (como la Landing Page y el flujo principal de reservas) se aborden desde los primeros Sprints. La priorización sigue el principio de **valor de negocio primero**: las historias relacionadas con la propuesta de valor visible para el paciente (Landing Page, reserva de citas, check-in QR) y la operación crítica del establecimiento (gestión de cupos, reasignación de turnos liberados y dashboard operativo) se ubican en los primeros lugares, mientras que las historias de soporte técnico y configuración avanzada se postergan a Sprints posteriores.
+
+::::
 
 #### Tabla del Product Backlog
 
@@ -2778,17 +3073,21 @@ La sesión se realizó con una duración aproximada de **2 horas**, con la parti
 **1. Identificación de los Domain Events:** En la primera fase, se identificaron los eventos clave que ocurren dentro del dominio (por ejemplo, "Appointment booked", "Slot released", "Check-in completed"). Estos se colocaron en secuencia sobre una línea de tiempo para visualizar el flujo del negocio. En esta fase se incorporaron los eventos `Booking Order assigned`, `Patient in attendance queue` y `Patient called`, que reflejan la existencia de dos colas complementarias dentro del dominio: la **cola por pedido de cita** (ordenada por `Booking Order`) y la **cola de asistencia** (ordenada por `checkInTimestamp`).
 
 
+::::keep
+
 <a id="figura-45"></a>
 
 **Figura 45**
 
 *EventStorming - Domain Events*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/DomainEvents.png" alt="EventStorming - Domain Events" width="90%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **2. Organización cronológica de los eventos:** Luego, los eventos fueron ordenados según el momento en que ocurren dentro del proceso real de atención, permitiendo entender la secuencia lógica de las operaciones desde la pre-atención hasta el cierre de la consulta. En esta línea de tiempo se distingue que el evento `Booking Order assigned` ocurre inmediatamente después de `Appointment booked`, mientras que `Patient in attendance queue` y `Patient called` ocurren después de `Check-in completed`, evidenciando que ambas colas operan en momentos distintos del flujo, como se observa en la [Figura 45](#figura-45).
@@ -2796,21 +3095,27 @@ La sesión se realizó con una duración aproximada de **2 horas**, con la parti
 
 
 
+::::keep
+
 <a id="figura-46"></a>
 
 **Figura 46**
 
 *EventStorming - Timeline*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Timeline.png" alt="EventStorming - Timeline" width="90%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 **3. Identificación de Pain Points y Pivotal Points:** En esta etapa se marcaron los **pain points**, es decir, las posibles dificultades o cuellos de botella del proceso actual, y los **pivotal points**, que representan los eventos más críticos o de cambio dentro del flujo. Se identificaron como puntos críticos la **asignación del `Booking Order`** (que determina la prioridad en la lista de espera) y el **waitlist timeout** (que define el paso al siguiente paciente cuando nadie responde una propuesta de cupo liberado). Asimismo, se incorporaron como read models la **attendance queue** y la **waitlist**, como se observa en la [Figura 46](#figura-46).
 
+
+::::keep
 
 <a id="figura-47"></a>
 
@@ -2818,15 +3123,19 @@ La sesión se realizó con una duración aproximada de **2 horas**, con la parti
 
 *EventStorming - Pain Points y Pivotal Points*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="assets/PaintPints-PivotalPoints.png" alt="EventStorming - Pain Points y Pivotal Points" width="85%"/>
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 **4. Incorporación de Commands, Policies y Read Models:** Finalmente, se agregaron los **commands** (acciones que disparan eventos), las **policies** (reglas de negocio que responden a eventos) y los **read models** (consultas de información). Esto permitió obtener una visión más completa y técnica del dominio de SaludYa. En esta fase se incorporaron los commands `Assign Booking Order`, `Add to attendance queue` y `Call next patient`; las policies `When a slot is released, notify the patient with the lowest Booking Order`, `When the timeout expires, move to the next patient in the list` y `If cancelled within the allowed time, release the slot`; y los read models `Attendance Queue` y `Waitlist`, como se observa en la [Figura 47](#figura-47) y la [Figura 48](#figura-48).
 
+
+::::keep
 
 <a id="figura-48"></a>
 
@@ -2834,16 +3143,22 @@ La sesión se realizó con una duración aproximada de **2 horas**, con la parti
 
 *EventStorming - Commands, Policies y Read Models*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Commands.png" alt="EventStorming - Commands, Policies y Read Models" width="90%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### 2.5.1.1. Candidate Context Discovery
 
 A partir del modelado realizado en el EventStorming, se llevó a cabo una sesión de Candidate Context Discovery con el objetivo de identificar los bounded contexts dentro del dominio de SaludYa. Para ello, se aplicó la técnica **"look-for-pivotal-events"**, que permitió detectar los eventos clave del negocio que marcan transiciones de estado y delimitan responsabilidades entre diferentes partes del proceso.
+
+::::
 
 Durante la sesión, se reorganizó la línea de tiempo del EventStorming para agrupar los elementos relacionados —eventos, comandos, políticas y read models— en torno a sus respectivos aggregates. Esto facilitó distinguir los límites naturales entre los contextos y definir con mayor claridad las interacciones entre ellos.
 
@@ -2861,9 +3176,9 @@ Como resultado del proceso, se identificaron **cinco bounded contexts candidatos
 | # | Bounded Context | Propósito | Eventos clave |
 | :--- | :--- | :--- | :--- |
 | 1 | **Identity & Access Management** | Gestionar el registro, autenticación y roles de pacientes y personal administrativo. | Account created, Session started, Minor linked |
-| 2 | **Appointments & Booking** | Gestionar la búsqueda de disponibilidad, reserva y cancelación de citas médicas. Incluye el atributo `Booking Order`, que asigna un número secuencial a cada cita reservada. | Appointment requested, Slot verified, Appointment booked, Booking Order assigned, Appointment cancelled |
-| 3 | **Dynamic Waitlist & Reassignment** | Gestionar la lista de espera dinámica y la reasignación de cupos liberados, ofreciendo las propuestas en orden de `Booking Order`. | Slot released, Appointment reassigned, Reassignment expired |
-| 4 | **Arrival & QR Check-in** | Validar la presencia presencial del paciente, emitir el ticket digital de atención y gestionar la `Attendance Queue`. | Check-in completed, Patient in attendance queue, Patient called, Ticket issued, Patient absent |
+| 2 | **Appointments & Booking** | Gestionar la búsqueda de disponibilidad, reserva y cancelación de citas médicas. Incluye el atributo Booking Order, que asigna un número secuencial a cada cita reservada. | Appointment requested, Slot verified, Appointment booked, Booking Order assigned, Appointment cancelled |
+| 3 | **Dynamic Waitlist & Reassignment** | Gestionar la lista de espera dinámica y la reasignación de cupos liberados, ofreciendo las propuestas en orden de Booking Order. | Slot released, Appointment reassigned, Reassignment expired |
+| 4 | **Arrival & QR Check-in** | Validar la presencia presencial del paciente, emitir el ticket digital de atención y gestionar la Attendance Queue. | Check-in completed, Patient in attendance queue, Patient called, Ticket issued, Patient absent |
 | 5 | **Hospital Operations & Configuration** | Configurar parámetros operativos del establecimiento y monitorear la operación diaria. | Rules updated, Report generated |
 
 
@@ -2880,25 +3195,35 @@ A continuación se detalla, para cada bounded context, los elementos incorporado
 
 La identificación de bounded contexts delimita las responsabilidades de identidad, reservas, reasignación, llegada y configuración operativa dentro del dominio de SaludYa, como se observa en la [Figura 49](#figura-49).
 
+::::keep
+
 <a id="figura-49"></a>
 
 **Figura 49**
 
 *Candidate Context Discovery - Bounded Contexts identificados*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/CandidateContextDiscovery.png" alt="Candidate Context Discovery - Bounded Contexts identificados" width="95%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### 2.5.1.2. Domain Message Flows Modeling
 
 En esta sección se presentan los principales flujos de colaboración entre los bounded contexts, modelados con la técnica de **Domain Message Flow Modelling** propuesta por ddd-crew. Cada diagrama muestra los comandos, eventos y queries que fluyen entre actores, bounded contexts y sistemas para un escenario específico, incluyendo el nombre del mensaje, su orden y los datos que transporta.
 
+::::
+
 Los flujos reflejan las dos colas complementarias del dominio: la **cola por pedido de cita** (ordenada por `bookingOrder`) y la **cola de asistencia** (ordenada por `checkInTimestamp`).
 <!-- pdf-pagebreak -->
+::::keep
+
 **Flow 1: Registro y autenticación de paciente**
 
 <a id="figura-50"></a>
@@ -2909,8 +3234,12 @@ Los flujos reflejan las dos colas complementarias del dominio: la **cola por ped
 
 ![Flow 1](assets/flow-01-registration.png)
 
+::::
+
 El paciente ejecuta `RegisterPatient`; **Identity & Access Management** valida la identidad con `ValidateIdentity` contra **ApiPeru.dev** (ACL hacia RENIEC) y responde con `IdentityVerified` → `AccountCreated`. Luego `Login` → `SessionStarted`, y `LinkMinor` → `MinorLinked`.
 <!-- pdf-pagebreak -->
+::::keep
+
 **Flow 2: Reserva de cita médica para el titular**
 
 <a id="figura-51"></a>
@@ -2921,8 +3250,12 @@ El paciente ejecuta `RegisterPatient`; **Identity & Access Management** valida l
 
 ![Flow 2](assets/flow-02-booking-titular.png)
 
+::::
+
 El paciente ejecuta `BookAppointment`; **Appointments & Booking** valida con `VerifySlotAvailability` → `SlotAvailable`, asigna el `AssignBookingOrder` y emite `AppointmentBooked`. Finalmente notifica al paciente vía `SendConfirmationEmail` → `EmailSent`.
 <!-- pdf-pagebreak -->
+::::keep
+
 **Flow 3: Reserva de cita médica para un menor a cargo**
 
 <a id="figura-52"></a>
@@ -2933,9 +3266,13 @@ El paciente ejecuta `BookAppointment`; **Appointments & Booking** valida con `Ve
 
 ![Flow 3](assets/flow-03-booking-menor.png)
 
+::::
+
 El titular ejecuta `GetLinkedMinors` (IAM) → `MinorRetrieved`, y luego `BookAppointmentForMinor` con el `minorId`. **Appointments & Booking** valida con `VerifySlotAvailability` → `SlotAvailable`, asigna el `bookingOrder` y emite `AppointmentBooked`, notificando al tutor.
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Flow 4: Check-in presencial mediante código QR**
 
@@ -2948,8 +3285,12 @@ El titular ejecuta `GetLinkedMinors` (IAM) → `MinorRetrieved`, y luego `BookAp
 
 ![Flow 4](assets/flow-04-checkin-qr.png)
 
+::::
+
 El paciente ejecuta `ScanQRCode`; **Arrival & QR Check-in** valida con `ValidateQRTolerance` → `ToleranceValid`, crea la entrada con `CreateQueueEntry`, calcula la posición (`PositionCalculated`) y emite `CheckInCompleted` y `TicketIssued`.
 <!-- pdf-pagebreak -->
+::::keep
+
 **Flow 5: Cancelación de cita y liberación de cupo**
 
 <a id="figura-54"></a>
@@ -2960,9 +3301,13 @@ El paciente ejecuta `ScanQRCode`; **Arrival & QR Check-in** valida con `Validate
 
 ![Flow 5](assets/flow-05-cancelacion.png)
 
+::::
+
 El paciente ejecuta `CancelAppointment`; **Appointments & Booking** valida con `VerifyCancellationDeadline` → `DeadlineValid`, ejecuta `ReleaseSlot` y emite `AppointmentCancelled`.
 
 > **Nota:** la cancelación **no dispara reasignación**. Solo la ausencia presencial lo hace (ver Flow 6).
+
+::::keep
 
 **Flow 6a: Declaración de ausencia**
 
@@ -2974,7 +3319,11 @@ El paciente ejecuta `CancelAppointment`; **Appointments & Booking** valida con `
 
 ![Flow 6a](assets/flow-06a-ausencia.png)
 
+::::
+
 El personal de admisión ejecuta `CallPatient`; **Arrival & QR Check-in** valida con `VerifyPostCallTolerance` → `ToleranceExpired`, y emite `PatientAbsentEvent` hacia **Reassignment**.
+
+::::keep
 
 **Flow 6b: Reasignación en cadena**
 
@@ -2986,10 +3335,14 @@ El personal de admisión ejecuta `CallPatient`; **Arrival & QR Check-in** valida
 
 ![Flow 6b](assets/flow-06b-reasignacion.png)
 
+::::
+
 **Reassignment** ejecuta `FindNextCandidate` en **Appointments & Booking** → `CandidateFound`, envía `ReassignmentOfferSent` al paciente, quien responde con `ReassignmentOfferAccepted`. **Reassignment** ejecuta `ReassignAppointment` y `ReleaseOriginalSlot` para liberar el slot del candidato y re-ofrecerlo al siguiente (cadena). Si el candidato acepta y no llega, se emite `ReassignmentOfferNoShow`.
 
 <!-- pdf-pagebreak -->
 
+
+::::keep
 
 **Flow 7: Configuración operativa del establecimiento**
 
@@ -3001,14 +3354,20 @@ El personal de admisión ejecuta `CallPatient`; **Arrival & QR Check-in** valida
 
 ![Flow 7](assets/flow-07-configuracion.png)
 
+::::
+
 El Super Admin ejecuta `UpdateConfiguration`; **Hospital Operations & Configuration** valida con `ValidateParameters` → `ParametersValid`, aplica con `ApplyConfiguration` y emite `ConfigurationUpdated`. Finalmente, `GetDashboard` → `DashboardRetrieved`.
 
 En conjunto, los flujos evidencian que la **cola por pedido de cita** se gestiona como atributo dentro de `Appointments & Booking` y se consume desde `Reassignment` para priorizar la reasignación, mientras que la **cola de asistencia** se gestiona como agregado dentro de `Arrival & QR Check-in` para ordenar el llamado a consultorio.
 
 
+::::keep
+
 #### 2.5.1.3. Bounded Context Canvases
 
 Para la presente sección, elaboramos el Bounded Context Canvas de cada uno de los Bounded Context candidatos que identificamos. Aplicamos el modelo **versión 5** propuesto por el Domain Driven Design Group, que permite documentar cada contexto desde una perspectiva estratégica y táctica, cubriendo el propósito, la clasificación estratégica, las comunicaciones de entrada y salida, el lenguaje ubicuo, las decisiones de negocio, los supuestos, las métricas de verificación y las preguntas abiertas.
+
+::::
 
 En cada uno de los canvases registramos las secciones específicas como el **Context Overview Definition**, **Business Rules Distillation** y el **Ubiquitous Language**, identificando claramente el tipo de Bounded Context y sus interacciones de entrada y salida con otros contextos. El resultado se presenta a continuación para cada uno de los cinco bounded contexts identificados en la sección 2.5.1.1.
 
@@ -3016,21 +3375,27 @@ En cada uno de los canvases registramos las secciones específicas como el **Con
 
 El bounded context **Identity & Access Management** gestiona el registro, autenticación, vinculación de menores y gestión de roles de los usuarios en SaludYa. Se clasifica como *Generic* con rol *Execution Context*, e interactúa principalmente con `Patient`, `Super Admin` y el servicio externo **ApiPeru.dev** (Anticorruption Layer hacia RENIEC) para la validación de identidad.
 
+::::keep
+
 <a id="figura-58"></a>
 
 **Figura 58**
 
 *Bounded Context Canvas — Identity & Access Management*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Bounded Context Canvas – Identity &amp; Access Management" src="assets/bounded-context-canvas-01-iam.png" width="75%">
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 **Bounded Context Canvas – Appointments & Booking**
 
 El bounded context **Appointments & Booking** gestiona la búsqueda de disponibilidad, reserva y cancelación de citas médicas. Se clasifica como *Core* con rol *Execution Context*, e incorpora el atributo `Booking Order`, que asigna un número secuencial a cada cita reservada y determina la prioridad en la cola de reserva consumida por `Reassignment`.
+
+::::keep
 
 <a id="figura-59"></a>
 
@@ -3038,16 +3403,20 @@ El bounded context **Appointments & Booking** gestiona la búsqueda de disponibi
 
 *Bounded Context Canvas — Appointments & Booking*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Bounded Context Canvas – Appointments &amp; Booking" src="assets/bounded-context-canvas-02-appointments.png" width="75%">
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 <!-- pdf-pagebreak -->
 
 **Bounded Context Canvas – Reassignment**
 
 El bounded context **Reassignment** gestiona la cola de reserva del sistema y reasigna los cupos liberados por **ausencias**, notificando oportunidades de adelanto a los pacientes. Se clasifica como *Core* con rol *Execution Context*, y aplica una **cadena de reasignación** en la que el candidato que acepta libera su slot original, el cual se re-ofrece al siguiente paciente de la cola.
+
+::::keep
 
 <a id="figura-60"></a>
 
@@ -3055,15 +3424,19 @@ El bounded context **Reassignment** gestiona la cola de reserva del sistema y re
 
 *Bounded Context Canvas — Reassignment*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Bounded Context Canvas – Reassignment" src="assets/bounded-context-canvas-03-reassignment.png" width="75%">
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 **Bounded Context Canvas – Arrival & QR Check-in**
 
 El bounded context **Arrival & QR Check-in** valida la presencia presencial del paciente mediante el escaneo de un código QR, gestiona la `Attendance Queue` (cola virtual ordenada por `checkInTimestamp`), emite el ticket digital y declara la ausencia del paciente cuando excede la tolerancia configurada. Se clasifica como *Core* con rol *Execution Context*.
+
+::::keep
 
 <a id="figura-61"></a>
 
@@ -3071,15 +3444,19 @@ El bounded context **Arrival & QR Check-in** valida la presencia presencial del 
 
 *Bounded Context Canvas — Arrival & QR Check-in*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Bounded Context Canvas – Arrival &amp; QR Check-in" src="assets/bounded-context-canvas-04-arrival.png" width="75%">
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 **Bounded Context Canvas – Hospital Operations & Configuration**
 
 El bounded context **Hospital Operations & Configuration** configura los parámetros operativos de cada establecimiento de salud (intervalos de atención, tolerancias, plazos de cancelación, `reassignmentResponseTimeoutMin`, `maxCapacityPerSlot`) y proporciona dashboards y reportes para monitorear la operación diaria, el ausentismo y la demanda. Se clasifica como *Supporting* con rol *Execution Context*.
+
+::::keep
 
 <a id="figura-62"></a>
 
@@ -3087,18 +3464,24 @@ El bounded context **Hospital Operations & Configuration** configura los paráme
 
 *Bounded Context Canvas — Hospital Operations & Configuration*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img alt="Bounded Context Canvas – Hospital Operations &amp; Configuration" src="assets/bounded-context-canvas-05-hospital-ops.png" width="75%">
 </div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 Los canvases presentados permiten visualizar de forma estructurada las responsabilidades, reglas de negocio, lenguaje común y métricas de verificación de cada bounded context, asegurando un entendimiento compartido entre los miembros del equipo y facilitando la comunicación con los stakeholders del dominio de SaludYa. Asimismo, se evidencia que las dos colas complementarias del dominio quedan correctamente ubicadas: la **cola por pedido de cita** como atributo (`Booking Order`) dentro de `Appointments & Booking`, y la **cola de asistencia** como agregado (`Attendance Queue`) dentro de `Arrival & QR Check-in`. Esta separación permite que cada contexto mantenga su propio lenguaje ubicuo y sus reglas de negocio sin acoplarse innecesariamente al resto del sistema.
 
+
+::::keep
 
 ### 2.5.2. Context Mapping
 
 El proceso de Context Mapping nos permitió analizar y definir las relaciones estructurales y los patrones de integración entre los bounded contexts del sistema SaludYa. Este análisis fue clave para garantizar una comunicación clara, minimizar dependencias innecesarias y mantener una alta cohesión interna dentro de cada contexto.
+
+::::
 
 **Análisis del proceso**
 
@@ -3126,6 +3509,8 @@ Durante la elaboración de los context maps, el equipo se planteó las siguiente
 
 **Patrones de integración aplicados**
 
+<!-- pdf-pagebreak -->
+
 A partir del análisis, se definieron los siguientes patrones de relación entre los bounded contexts de SaludYa, como se detalla en la [Tabla 24](#tabla-24):
 
 
@@ -3141,7 +3526,7 @@ A partir del análisis, se definieron los siguientes patrones de relación entre
 | Identity & Access Management | Appointments & Booking | **Shared Kernel** | Comparten el modelo de identidad y sesión activa del paciente. |
 | Identity & Access Management | Arrival & QR Check-in | **Shared Kernel** | Comparten la validación de sesión para el check-in. |
 | Identity & Access Management | Hospital Operations & Configuration | **Shared Kernel** | Comparten el modelo de roles para autorizar al Super Admin. |
-| Arrival & QR Check-in | Reassignment | **Customer/Supplier** | Check-in publica el evento de ausencia (`PatientAbsentEvent`) que Reassignment consume. |
+| Arrival & QR Check-in | Reassignment | **Customer/Supplier** | Check-in publica el evento de ausencia (PatientAbsentEvent) que Reassignment consume. |
 | Hospital Operations & Configuration | Appointments & Booking | **Conformist** | Booking adopta el modelo de parámetros operativos sin traducirlo. |
 | Hospital Operations & Configuration | Arrival & QR Check-in | **Conformist** | Check-in adopta el modelo de tolerancias sin traducirlo. |
 
@@ -3162,15 +3547,15 @@ A continuación se detallan los mensajes que se intercambian entre los bounded c
 
 | Mensaje | Bounded Context origen | Bounded Context destino | Contenido |
 | :--- | :--- | :--- | :--- |
-| `AppointmentBooked` | Appointments & Booking | Arrival & QR Check-in | Incluye `bookingOrder` de la cita reservada. |
-| `PatientAbsentEvent` | Arrival & QR Check-in | Reassignment | Evento de ausencia presencial que dispara la reasignación. |
-| `CheckInCompleted` | Arrival & QR Check-in | Appointments & Booking, Patient | Incluye `attendanceQueueId` y `position` del paciente en la cola de asistencia. |
-| `ReassignmentOfferSent` | Reassignment | Patient | Propuesta de cupo liberado enviada al paciente con menor `bookingOrder`. |
-| `ReassignmentOfferAccepted` | Reassignment | Appointments & Booking, Patient | Confirmación de aceptación del cupo liberado (mueve la cita y libera el slot original). |
-| `ReassignmentOfferRejected` | Reassignment | Patient | Rechazo del cupo liberado; se ofrece al siguiente candidato. |
-| `ReassignmentOfferExpired` | Reassignment | Patient | Expiración de la ventana única sin respuesta del paciente. |
-| `ReassignmentOfferAttended` | Reassignment | Appointments & Booking | El candidato aceptó y llegó; cierra la oferta. |
-| `ReassignmentOfferNoShow` | Reassignment | Appointments & Booking | El candidato aceptó y no llegó; marca su cita como ausente. |
+| AppointmentBooked | Appointments & Booking | Arrival & QR Check-in | Incluye bookingOrder de la cita reservada. |
+| PatientAbsentEvent | Arrival & QR Check-in | Reassignment | Evento de ausencia presencial que dispara la reasignación. |
+| CheckInCompleted | Arrival & QR Check-in | Appointments & Booking, Patient | Incluye attendanceQueueId y position del paciente en la cola de asistencia. |
+| ReassignmentOfferSent | Reassignment | Patient | Propuesta de cupo liberado enviada al paciente con menor bookingOrder. |
+| ReassignmentOfferAccepted | Reassignment | Appointments & Booking, Patient | Confirmación de aceptación del cupo liberado (mueve la cita y libera el slot original). |
+| ReassignmentOfferRejected | Reassignment | Patient | Rechazo del cupo liberado; se ofrece al siguiente candidato. |
+| ReassignmentOfferExpired | Reassignment | Patient | Expiración de la ventana única sin respuesta del paciente. |
+| ReassignmentOfferAttended | Reassignment | Appointments & Booking | El candidato aceptó y llegó; cierra la oferta. |
+| ReassignmentOfferNoShow | Reassignment | Appointments & Booking | El candidato aceptó y no llegó; marca su cita como ausente. |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -3186,6 +3571,8 @@ A continuación se detallan los mensajes que se intercambian entre los bounded c
 
 El mapa de contextos relaciona las áreas del dominio y sus dependencias para explicar cómo colaboran los componentes de SaludYa, como se observa en la [Figura 63](#figura-63).
 
+::::keep
+
 <a id="figura-63"></a>
 
 **Figura 63**
@@ -3195,6 +3582,8 @@ El mapa de contextos relaciona las áreas del dominio y sus dependencias para ex
 ![Context Map](assets/ContextMapping.png)
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ### 2.5.3. Software Architecture
@@ -3207,6 +3596,8 @@ El sistema SaludYa interactúa con tres tipos de usuarios principales: los **pac
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 <a id="figura-64"></a>
 
 **Figura 64**
@@ -3217,10 +3608,16 @@ El sistema SaludYa interactúa con tres tipos de usuarios principales: los **pac
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
 En el Software Architecture Container Diagram se detalla la estructura interna del sistema SaludYa, mostrando los contenedores principales que lo componen y cómo se comunican entre sí. Este nivel de abstracción permite visualizar las decisiones tecnológicas y la distribución de responsabilidades dentro del sistema.
+
+::::
 
 El sistema SaludYa está compuesto por dos aplicaciones móviles (una para pacientes y otra para el personal de admisión), un API Gateway que centraliza las peticiones, un Backend API que orquesta la lógica de negocio de los bounded contexts, una base de datos PostgreSQL para la persistencia, un Message Broker RabbitMQ para la comunicación asíncrona entre contextos, y un worker de Cron Jobs que ejecuta tareas programadas como la expiración de tolerancias, la reasignación de cupos y la expiración de propuestas de la cola de reserva.
 
@@ -3228,6 +3625,8 @@ El Backend API orquesta internamente la lógica de los cinco bounded contexts de
 
 El Backend API se integra con cuatro servicios externos: **RENIEC API** para la validación de identidad por DNI, **Firebase Cloud Messaging** para el envío de notificaciones push, un **Servicio de Correo** para notificaciones transaccionales, y una **Pasarela SMS** para el envío de mensajes de texto a los pacientes que no cuentan con smartphone, como se observa en la [Figura 65](#figura-65).
 
+
+::::keep
 
 <a id="figura-65"></a>
 
@@ -3239,15 +3638,23 @@ El Backend API se integra con cuatro servicios externos: **RENIEC API** para la 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+::::keep
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
 En el Software Architecture Deployment Diagram se muestra la distribución física de los contenedores del sistema SaludYa sobre la infraestructura tecnológica que los aloja. Este diagrama permite visualizar cómo se despliegan las aplicaciones móviles, los servicios del backend y los componentes de infraestructura en los diferentes nodos del sistema.
 
+::::
+
 El despliegue de SaludYa se distribuye en tres entornos principales. En primer lugar, las **aplicaciones móviles** se ejecutan directamente en los dispositivos de los usuarios: la app del paciente en smartphones Android/iOS, y la app del personal de admisión en smartphones o tablets del establecimiento. En segundo lugar, el **backend del sistema** se despliega en una infraestructura cloud (AWS o GCP) compuesta por un servidor de aplicaciones con contenedores Docker que alojan el API Gateway, el Backend API y los Cron Jobs y un servidor de base de datos PostgreSQL. Finalmente, el sistema se integra con **servicios externos** como RENIEC API para la validación de identidad, Firebase Cloud Messaging para notificaciones push, el servicio de correo SMTP para notificaciones transaccionales, y una pasarela SMS.
 
 Esta arquitectura de despliegue permite escalar horizontalmente los servicios del backend según la demanda, mantener la comunicación asíncrona entre bounded contexts mediante el message broker, y garantizar la disponibilidad de los servicios críticos mediante la infraestructura cloud, como se observa en la [Figura 66](#figura-66).
 
+
+::::keep
 
 <a id="figura-66"></a>
 
@@ -3259,6 +3666,8 @@ Esta arquitectura de despliegue permite escalar horizontalmente los servicios de
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
@@ -3266,9 +3675,13 @@ Esta arquitectura de despliegue permite escalar horizontalmente los servicios de
 
 El **bounded context de Identity & Access Management** gestiona el registro, autenticación, vinculación de menores y gestión de roles de los usuarios en SaludYa. Permite validar la identidad de los pacientes y del personal administrativo antes de acceder a los módulos principales del sistema.
 
+::::keep
+
 #### 2.6.1.1. Domain Layer
 
 La capa de **Domain** representa el núcleo del negocio de identidad. Aquí se definen las entidades, value objects, enums, aggregates, factories e interfaces que encapsulan las reglas de negocio.
+
+::::
 
 ##### UserAccount (Aggregate Root)
 
@@ -3407,9 +3820,13 @@ Define la interfaz para publicar eventos de dominio. La implementación concreta
 
 ---
 
+::::keep
+
 #### 2.6.1.2. Interface Layer
 
 La **Interface Layer** expone las funcionalidades del bounded context mediante endpoints REST.
+
+::::
 
 ##### UserAccountsController (REST API Controller)
 
@@ -3463,9 +3880,13 @@ Punto de entrada interno para otros bounded contexts. Evita que otros contextos 
 
 ---
 
+::::keep
+
 #### 2.6.1.3. Application Layer
 
 La **Application Layer** orquesta los casos de uso del dominio mediante **Command Services** y **Query Services**. Los **Command Handlers** viven dentro de los Command Services, y los **Event Handlers** en `application/internal/eventhandlers/`.
+
+::::
 
 ##### UserAccountCommandService (Interface)
 
@@ -3565,9 +3986,13 @@ Define las consultas relacionadas con el paciente.
 
 ---
 
+::::keep
+
 #### 2.6.1.4. Infrastructure Layer
 
 La capa de **Infrastructure** contiene las implementaciones concretas.
+
+::::
 
 ##### UserAccountRepositoryImpl
 **Implementa:** `UserAccountRepository`
@@ -3637,6 +4062,8 @@ Publica eventos de dominio usando Spring Events.
 
 ---
 
+::::keep
+
 #### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
 
 
@@ -3646,15 +4073,19 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — IAM*
 
-<img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de componentes del bounded context Identity & Access Management muestra la organización interna del Backend API en sus cuatro capas: Interface, Application, Domain e Infrastructure. Se aprecian los controladores REST, los servicios de aplicación, los aggregates del dominio, las interfaces de repositorio y los adapters de infraestructura, junto con sus dependencias y la comunicación con la base de datos PostgreSQL y los servicios externos, como se observa en la [Figura 67](#figura-67).
 
 #### 2.6.1.6. Bounded Context Software Architecture Code Level Diagrams
+
+::::keep
 
 ##### 2.6.1.6.1. Bounded Context Domain Layer Class Diagrams
 
@@ -3665,13 +4096,17 @@ El diagrama de componentes del bounded context Identity & Access Management mues
 
 *Diagrama de clases — IAM*
 
-<img src="assets/iam_uml_diagram.png" alt="Diagrama de clases — IAM" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/iam_uml_diagram.png" alt="Diagrama de clases — IAM" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de clases del dominio del bounded context Identity & Access Management representa los aggregates, entities, value objects, enums, factory e interfaces de repositorio que encapsulan las reglas de negocio de identidad. Se muestran las relaciones entre UserAccount, Patient y PatientMinor, junto con los value objects Email, Dni y PasswordHash, el enum Role y la factory UserAccountFactory, como se observa en la [Figura 68](#figura-68).
+
+::::keep
 
 ##### 2.6.1.6.2. Bounded Context Database Design Diagram
 
@@ -3682,9 +4117,11 @@ El diagrama de clases del dominio del bounded context Identity & Access Manageme
 
 *Diagrama de base de datos — IAM*
 
-<img src="assets/iam_database_diagram.png" alt="Diagrama de base de datos — IAM" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/iam_database_diagram.png" alt="Diagrama de base de datos — IAM" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -3692,13 +4129,21 @@ El diagrama de base de datos del bounded context Identity & Access Management mu
 
 ---
 
+::::keep
+
 ### 2.6.2. Bounded Context: Appointments & Booking
 
 El **bounded context de Appointments & Booking** gestiona el ciclo de vida de una cita médica: consulta de disponibilidad, reserva, confirmación y cancelación. Es el responsable de la **cola de pedido de cita** (`booking_order`), que define la prioridad del paciente para asumir cupos liberados.
 
+::::
+
+::::keep
+
 #### 2.6.2.1. Domain Layer
 
 La capa de **Domain** representa el núcleo del negocio de reserva de citas. Aquí se definen las entidades, value objects, enums, aggregates, domain events e interfaces que encapsulan las reglas de negocio.
+
+::::
 
 ##### Appointment (Aggregate Root)
 
@@ -3894,9 +4339,13 @@ Representa el hecho de negocio de que un paciente no se presentó a su cita.
 
 ---
 
+::::keep
+
 #### 2.6.2.2. Interface Layer
 
 La **Interface Layer** expone las funcionalidades del bounded context mediante endpoints REST.
+
+::::
 
 ##### AppointmentsController (REST API Controller)
 
@@ -3947,9 +4396,13 @@ Este controlador gestiona las operaciones sobre el aggregate `Doctor`.
 
 ---
 
+::::keep
+
 #### 2.6.2.3. Application Layer
 
 La **Application Layer** orquesta los casos de uso del dominio mediante **Command Services** y **Query Services**. Los command services retornan `Result<T, ApplicationError>` (patrón Result del módulo `shared`).
+
+::::
 
 ##### AppointmentCommandService (Interface)
 
@@ -4066,9 +4519,13 @@ Define las consultas relacionadas con el catálogo de médicos.
 
 ---
 
+::::keep
+
 #### 2.6.2.4. Infrastructure Layer
 
 La capa de **Infrastructure** contiene las implementaciones concretas.
+
+::::
 
 ##### AppointmentPersistenceAdapter
 **Implementa:** `AppointmentRepository`
@@ -4111,6 +4568,8 @@ Obtiene el correo del paciente mediante el ACL de `Identity & Access Management`
 
 ---
 
+::::keep
+
 #### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
 
 
@@ -4120,15 +4579,19 @@ Obtiene el correo del paciente mediante el ACL de `Identity & Access Management`
 
 *Diagrama de componentes — Appointment*
 
-<img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="85%"/>
+<p align="center" style="text-align:center"><img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de componentes del bounded context Appointments & Booking muestra la organización interna del Backend API en sus cuatro capas. En la Interface Layer, los controladores exponen los endpoints REST para reservar, cancelar, consultar disponibilidad, gestionar bloques horarios y explorar el catálogo médico. En la Application Layer, los Command Services y Query Services orquestan los casos de uso. En la Domain Layer, los aggregates Appointment y TimeSlot encapsulan las reglas de negocio, junto con los aggregates Doctor y Specialty y los domain events. En la Infrastructure Layer, los adapters implementan la persistencia con Spring Data JPA y la publicación de eventos de dominio con `ApplicationEventPublisher` de Spring, como se observa en la [Figura 70](#figura-70).
 
 #### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
+
+::::keep
 
 ##### 2.6.2.6.1. Bounded Context Domain Layer Class Diagrams
 
@@ -4139,15 +4602,19 @@ El diagrama de componentes del bounded context Appointments & Booking muestra la
 
 *Diagrama de clases — Appointment*
 
-<img src="chapter-02/assets/appointment_class_diagram_v2.png" alt="Diagrama de clases — Appointment" width="85%"/>
+<p align="center" style="text-align:center"><img src="chapter-02/assets/appointment_class_diagram_v2.png" alt="Diagrama de clases — Appointment" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de clases del dominio del bounded context Appointments & Booking representa los aggregates, value objects, enums, domain events e interfaces de repositorio que encapsulan las reglas de negocio de reserva de citas. Se muestran las relaciones entre Appointment, TimeSlot, Doctor y Specialty, junto con el value object BookingOrder, los enums AppointmentStatus y TimeSlotStatus, los domain events y los repositorios, como se observa en la [Figura 71](#figura-71).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 ##### 2.6.2.6.2. Bounded Context Database Design Diagram
 
@@ -4158,9 +4625,11 @@ El diagrama de clases del dominio del bounded context Appointments & Booking rep
 
 *Diagrama de base de datos — Appointment*
 
-<img src="assets/appointment_database_diagram.png" alt="Diagrama de base de datos — Appointment" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/appointment_database_diagram.png" alt="Diagrama de base de datos — Appointment" width="85%" height="178mm"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -4168,13 +4637,21 @@ El diagrama de base de datos del bounded context Appointments & Booking muestra 
 
 ---
 
+::::keep
+
 ### 2.6.3. Bounded Context: Reassignment
 
 El **bounded context de Reassignment** gestiona la reasignación de cupos liberados por **ausencias** presenciales. La reasignación opera sobre la **cola de reserva** (`appointments` ordenadas por `booking_order`); no existe lista de espera externa ni cascada hacia otros `Time Slot`. Cuando un paciente no se presenta y es declarado ausente, el sistema toma al siguiente paciente de la misma especialidad (por `booking_order`) y le ofrece el cupo liberado. El candidato dispone de una **ventana única** (`expiresAt`) para aceptar **y** presentarse. Si acepta y llega, se reasigna; al abandonar su slot original, este se libera y se re-ofrece al siguiente, formando una **cadena de reasignación**. Si rechaza o no responde, se pasa al siguiente candidato. Si acepta pero no llega, se declara ausente. Si nadie en la cola acepta, el cupo se cierra. La cancelación de citas **no** dispara este flujo.
 
+::::
+
+::::keep
+
 #### 2.6.3.1. Domain Layer
 
 La capa de **Domain** representa el núcleo del negocio de reasignación. Aquí se definen el aggregate root, el enum y los domain events (records inmutables) que encapsulan las reglas de negocio.
+
+::::
 
 ##### ReassignmentOffer (Aggregate Root)
 
@@ -4223,9 +4700,13 @@ Define las operaciones de persistencia para ofertas de reasignación.
 
 ---
 
+::::keep
+
 ##### Domain Events (records)
 
 Los domain events son **records inmutables** publicados por el persistence adapter vía `ApplicationEventPublisher` de Spring. El agregado los registra con `registerDomainEvent(...)` (heredado de `AbstractDomainAggregateRoot`).
+
+::::
 
 - **ReassignmentOfferSentEvent:** `offerId`, `appointmentId`, `freedTimeSlotId`, `offeredAt` — se envió una oferta.
 - **ReassignmentOfferAcceptedEvent:** `offerId`, `appointmentId`, `freedTimeSlotId`, `originalAppointmentId`, `candidateTimeSlotId`, `acceptedAt` — el candidato aceptó (lleva el snapshot para que Booking mueva la cita y libere el slot original).
@@ -4238,9 +4719,13 @@ Los domain events son **records inmutables** publicados por el persistence adapt
 
 ---
 
+::::keep
+
 #### 2.6.3.2. Interface Layer
 
 La **Interface Layer** expone las funcionalidades del bounded context mediante endpoints REST y un consumer de eventos.
+
+::::
 
 ##### ReassignmentOffersController (REST API Controller)
 
@@ -4262,9 +4747,13 @@ Escucha el evento `PatientAbsentEvent` publicado por `Arrival & QR Check-in` y d
 
 ---
 
+::::keep
+
 #### 2.6.3.3. Application Layer
 
 La **Application Layer** orquesta los casos de uso mediante **Command Services** y **Query Services**. Los command services retornan `Result<T, ApplicationError>` (patrón Result del módulo `shared`), y los **Event Handlers** viven en `application/internal/eventhandlers/`.
+
+::::
 
 ##### ReassignmentCommandService (Interface)
 
@@ -4343,9 +4832,13 @@ Puerto de acceso a `Hospital Operations & Configuration` para la ventana única,
 
 ---
 
+::::keep
+
 #### 2.6.3.4. Infrastructure Layer
 
 La capa de **Infrastructure** contiene las implementaciones concretas.
+
+::::
 
 ##### ReassignmentOfferRepositoryImpl
 **Implementa:** `ReassignmentOfferRepository`
@@ -4371,6 +4864,8 @@ Envía notificaciones de ofertas de reasignación al paciente mediante el adapta
 
 ---
 
+::::keep
+
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
 
 
@@ -4380,9 +4875,11 @@ Envía notificaciones de ofertas de reasignación al paciente mediante el adapta
 
 *Diagrama de componentes — Reassignment*
 
-<img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -4393,6 +4890,8 @@ El diagrama de componentes del bounded context Reassignment muestra la organizac
 
 #### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
 
+::::keep
+
 ##### 2.6.3.6.1. Bounded Context Domain Layer Class Diagrams
 
 
@@ -4402,13 +4901,17 @@ El diagrama de componentes del bounded context Reassignment muestra la organizac
 
 *Diagrama de clases — Reassignment*
 
-<img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de clases del dominio del bounded context Reassignment representa el aggregate root ReassignmentOffer que encapsula el estado de la oferta, junto con el enum ReassignmentStatus que define los estados posibles (PENDING, ACCEPTED, REJECTED, EXPIRED, ATTENDED, ABSENT). Se muestran los seis Domain Events (records) que publica el aggregate (ReassignmentOfferSentEvent, ReassignmentOfferAcceptedEvent, ReassignmentOfferRejectedEvent, ReassignmentOfferExpiredEvent, ReassignmentOfferAttendedEvent, ReassignmentOfferNoShowEvent) y la interfaz ReassignmentOfferRepository, como se observa en la [Figura 74](#figura-74).
+
+::::keep
 
 ##### 2.6.3.6.2. Bounded Context Database Design Diagram
 
@@ -4419,9 +4922,11 @@ El diagrama de clases del dominio del bounded context Reassignment representa el
 
 *Diagrama de base de datos — Reassignment*
 
-<img src="assets/reassignment_database_diagram.png" alt="Diagrama de base de datos — Reassignment" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/reassignment_database_diagram.png" alt="Diagrama de base de datos — Reassignment" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -4429,13 +4934,21 @@ El diagrama de base de datos del bounded context Reassignment muestra la tabla r
 
 ---
 
+::::keep
+
 ### 2.6.4. Bounded Context: Arrival & QR Check-in
 
 El **bounded context de Arrival & QR Check-in** gestiona la llegada física del paciente al establecimiento de salud, la validación del código QR y la **cola de asistencia** (`attendance_queue`), que ordena a los pacientes por orden de llegada dentro de cada `time_slot`. Cuando el paciente escanea el código QR, el sistema valida el token firmado por el propio backend, registra su presencia, lo ingresa a la cola de asistencia y emite el ticket digital con su posición. Si el paciente no se presenta dentro de la ventana de tolerancia o no responde al llamado, el sistema declara su ausencia y libera el cupo.
 
+::::
+
+::::keep
+
 #### 2.6.4.1. Domain Layer
 
 La capa de **Domain** representa el núcleo del negocio de llegada y check-in. Aquí se definen las entidades, value objects, enums, aggregates, factories, domain services e interfaces que encapsulan las reglas de la cola de asistencia y la validación de presencia.
+
+::::
 
 ##### CheckIn (Aggregate Root)
 
@@ -4629,9 +5142,13 @@ Representa el hecho de negocio de que un paciente fue declarado ausente por no p
 
 ---
 
+::::keep
+
 #### 2.6.4.2. Interface Layer
 
 La **Interface Layer** expone las funcionalidades del bounded context mediante endpoints REST.
+
+::::
 
 ##### CheckInsController (REST API Controller)
 
@@ -4668,9 +5185,13 @@ Este controlador gestiona las operaciones sobre la entity `QueueEntry`.
 
 ---
 
+::::keep
+
 #### 2.6.4.3. Application Layer
 
 La **Application Layer** orquesta los casos de uso del dominio mediante **Command Services** y **Query Services**. Los **Command Handlers** viven dentro de los Command Services, y los **Event Handlers** en `application/internal/eventhandlers/`.
+
+::::
 
 ##### CheckInCommandService (Interface)
 
@@ -4778,9 +5299,13 @@ Define las consultas relacionadas con la cola.
 
 ---
 
+::::keep
+
 #### 2.6.4.4. Infrastructure Layer
 
 La capa de **Infrastructure** contiene las implementaciones concretas.
+
+::::
 
 ##### CheckInRepositoryImpl
 **Implementa:** `CheckInRepository`
@@ -4852,6 +5377,8 @@ Ejecuta periódicamente `detectAbsences` para detectar ausencias automáticament
 
 ---
 
+::::keep
+
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
 
@@ -4861,9 +5388,11 @@ Ejecuta periódicamente `detectAbsences` para detectar ausencias automáticament
 
 *Diagrama de componentes — Arrival*
 
-<img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -4871,6 +5400,8 @@ El diagrama de componentes del bounded context Arrival & QR Check-in muestra la 
 <!-- pdf-pagebreak -->
 
 #### 2.6.4.6. Bounded Context Software Architecture Code Level Diagrams
+
+::::keep
 
 ##### 2.6.4.6.1. Bounded Context Domain Layer Class Diagrams
 
@@ -4881,14 +5412,18 @@ El diagrama de componentes del bounded context Arrival & QR Check-in muestra la 
 
 *Diagrama de clases — Arrival*
 
-<img src="assets/arrival_class_diagram.png" alt="Diagrama de clases — Arrival" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/arrival_class_diagram.png" alt="Diagrama de clases — Arrival" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
 El diagrama de clases del dominio del bounded context Arrival & QR Check-in representa los aggregates root CheckIn y AttendanceQueue, junto con la entity QueueEntry y el value object QueuePosition. Se muestran los enums CheckInStatus, AttendanceQueueStatus y QueueEntryStatus que definen los estados posibles de cada componente, la factory CheckInFactory que encapsula la creación de check-ins, el QueueDomainService que encapsula el cálculo de posición y la validación de la ventana de tolerancia, y las interfaces CheckInRepository, AttendanceQueueRepository, QueueEntryRepository y EventPublisher que definen los contratos de persistencia y publicación de eventos. Se muestran también los tres Domain Events que publica el aggregate: CheckInCompletedEvent, PatientCalledEvent y PatientAbsentEvent, como se observa en la [Figura 77](#figura-77).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 ##### 2.6.4.6.2. Bounded Context Database Design Diagram
 
@@ -4899,9 +5434,11 @@ El diagrama de clases del dominio del bounded context Arrival & QR Check-in repr
 
 *Diagrama de base de datos — Arrival*
 
-<img src="assets/arrival_database_diagram.png" alt="Diagrama de base de datos — Arrival" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/arrival_database_diagram.png" alt="Diagrama de base de datos — Arrival" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ---
@@ -4909,13 +5446,21 @@ El diagrama de base de datos del bounded context Arrival & QR Check-in muestra l
 
 ---
 
+::::keep
+
 ### 2.6.5. Bounded Context: Hospital Operations & Configuration
 
 El **bounded context de Hospital Operations & Configuration** gestiona la configuración operativa del establecimiento de salud y provee dashboards y reportes para monitorear la operación diaria, el ausentismo y la demanda de servicios. Parametriza el comportamiento de los demás bounded contexts mediante reglas configurables como la capacidad máxima por bloque horario, las tolerancias de check-in y post-llamado, el tiempo de respuesta para la reasignación y los plazos de reserva y cancelación.
 
+::::
+
+::::keep
+
 #### 2.6.5.1. Domain Layer
 
 La capa de **Domain** representa el núcleo del negocio de configuración y operación del hospital. Aquí se definen las entidades, value objects, enums e interfaces que encapsulan las reglas operativas.
+
+::::
 
 ##### HospitalConfiguration (Aggregate Root)
 
@@ -4967,9 +5512,13 @@ Define la interfaz para publicar eventos de dominio. La implementación concreta
 
 ---
 
+::::keep
+
 #### 2.6.5.2. Interface Layer
 
 La **Interface Layer** expone las funcionalidades del bounded context mediante endpoints REST.
+
+::::
 
 ##### ConfigurationController (REST API Controller)
 
@@ -4984,9 +5533,13 @@ Este controlador gestiona las operaciones sobre el aggregate `HospitalConfigurat
 
 ---
 
+::::keep
+
 #### 2.6.5.3. Application Layer
 
 La **Application Layer** orquesta los casos de uso del dominio mediante **Command Services** y **Query Services**. Los **Command Handlers** viven dentro de los Command Services, y los **Event Handlers** en `application/internal/eventhandlers/`.
+
+::::
 
 ##### ConfigurationCommandService (Interface)
 
@@ -5033,9 +5586,13 @@ Define las consultas relacionadas con la configuración, reportes y dashboard.
 
 ---
 
+::::keep
+
 #### 2.6.5.4. Infrastructure Layer
 
 La capa de **Infrastructure** contiene las implementaciones concretas.
+
+::::
 
 ##### HospitalConfigurationRepositoryImpl
 **Implementa:** `HospitalConfigurationRepository`
@@ -5060,6 +5617,8 @@ Publica eventos de dominio usando Spring Events.
 
 ---
 
+::::keep
+
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
 
 
@@ -5069,9 +5628,11 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — Hospital Operations & Configuration*
 
-<img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp; Configuration" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp; Configuration" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 El diagrama de componentes del bounded context Hospital Operations & Configuration muestra la organización interna del Backend API en sus cuatro capas. En la Interface Layer, el ConfigurationController expone los endpoints REST para consultar y actualizar la configuración, generar reportes y visualizar el dashboard. En la Application Layer, los Command Services y Query Services orquestan los casos de uso, junto con el ConfigurationUpdatedEventHandler que reacciona a los cambios de configuración. En la Domain Layer, el aggregate HospitalConfiguration encapsula las reglas operativas del establecimiento, junto con la interfaz HospitalConfigurationRepository. En la Infrastructure Layer, los adapters implementan la persistencia con Spring Data JPA (HospitalConfigurationRepositoryImpl), la generación de reportes (ReportGeneratorAdapter) y la publicación de eventos con Spring Events (SpringEventPublisherImpl). La comunicación con la base de datos PostgreSQL se realiza mediante JDBC/JPA, como se observa en la [Figura 79](#figura-79).
@@ -5080,6 +5641,8 @@ El diagrama de componentes del bounded context Hospital Operations & Configurati
 
 
 #### 2.6.5.6. Bounded Context Software Architecture Code Level Diagrams
+
+::::keep
 
 ##### 2.6.5.6.1. Bounded Context Domain Layer Class Diagrams
 
@@ -5090,12 +5653,16 @@ El diagrama de componentes del bounded context Hospital Operations & Configurati
 
 *Diagrama de clases — Hospital Operations & Configuration*
 
-<img src="assets/HospitalOperations_Configuration_class_diagram.png" alt="Diagrama de clases — Hospital Operations &amp; Configuration" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/HospitalOperations_Configuration_class_diagram.png" alt="Diagrama de clases — Hospital Operations &amp; Configuration" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El diagrama de clases del dominio del bounded context Hospital Operations & Configuration representa el aggregate root HospitalConfiguration que encapsula los parámetros operativos del establecimiento, junto con el enum BookingOrderScope que define el alcance del bookingOrder, la interfaz HospitalConfigurationRepository que define el contrato de persistencia y la interfaz EventPublisher que define el contrato para publicar eventos de dominio, como se observa en la [Figura 80](#figura-80).
+
+::::keep
 
 ##### 2.6.5.6.2. Bounded Context Database Design Diagram
 
@@ -5106,9 +5673,11 @@ El diagrama de clases del dominio del bounded context Hospital Operations & Conf
 
 *Diagrama de base de datos — Hospital Operations & Configuration*
 
-<img src="assets/HospitalOperations_Configuration_database_diagram.png" alt="Diagrama de base de datos — Hospital Operations &amp; Configuration" width="85%"/>
+<p align="center" style="text-align:center"><img src="assets/HospitalOperations_Configuration_database_diagram.png" alt="Diagrama de base de datos — Hospital Operations &amp; Configuration" width="85%"/></p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 El diagrama de base de datos del bounded context Hospital Operations & Configuration muestra la tabla hospital_configurations, que almacena los parámetros operativos del establecimiento. La tabla es un singleton, es decir, contiene un único registro que define la configuración global del hospital. Los campos incluyen la capacidad máxima por bloque horario, el alcance del bookingOrder, las tolerancias de check-in y post-llamado, el timeout de reasignación, la hora de corte para reservas, el plazo de cancelación y la visibilidad de la cola de asistencia, como se observa en la [Figura 81](#figura-81).
@@ -5119,15 +5688,23 @@ El diagrama de base de datos del bounded context Hospital Operations & Configura
 
 ### 3.1.1. Style Guidelines
 
+::::keep
+
 #### 3.1.1.1. General Style Guidelines
 
 Las presentes guías de estilo establecen los lineamientos visuales y de comunicación que rigen la identidad de **SaludYa**, producto digital desarrollado por la startup **RuwaLabs**. Su propósito es garantizar consistencia en todos los productos de la solución (Landing Page, aplicaciones móviles para pacientes y personal de salud, y servicios web), facilitando el trabajo colaborativo del equipo y asegurando una experiencia coherente para los usuarios.
 
+::::
+
 Las decisiones aquí documentadas se sustentan en los principios de diseño inclusivo, accesibilidad (a11y) e internacionalización (i18n) establecidos en el proyecto, y toman como referencia buenas prácticas de Design Systems reconocidos, adaptadas al contexto de los establecimientos públicos de salud del Perú.
+
+::::keep
 
 ##### Branding
 
 La identidad de marca de SaludYa se construye sobre los siguientes elementos:
+
+::::
 
 
 <a id="tabla-26"></a>
@@ -5153,13 +5730,17 @@ La identidad de marca de SaludYa se construye sobre los siguientes elementos:
 
 El logotipo se utiliza en el header y footer del Landing Page, así como en las pantallas de inicio de sesión de ambas aplicaciones móviles. Su versión reducida (`--logo-height-sm`) se emplea en contextos donde el espacio es limitado, como la versión móvil del Landing Page, como se detalla en la [Tabla 26](#tabla-26).
 
+::::keep
+
 ##### Typography
 
 La tipografía seleccionada prioriza la legibilidad en pantallas de distintos tamaños y en contextos de baja iluminación, frecuentes en establecimientos de salud.
 
-###### Landing Page (web)
+::::
 
 <!-- pdf-pagebreak -->
+
+###### Landing Page (web)
 
 <a id="tabla-27"></a>
 
@@ -5206,9 +5787,13 @@ La elección de fuentes del sistema (Segoe UI, Helvetica Neue, Arial) responde a
 
 En las aplicaciones móviles se utiliza la familia **Inter** con `letter-spacing` negativo en textos destacados (`-0.18px` en Body Bold Large) y `font-feature-settings: 'calt' off` para desactivar ligaduras contextuales. Los tamaños se expresan en **sp** (scale-independent pixels), conforme a las guías de Material Design para Android, como se detalla en la [Tabla 28](#tabla-28).
 
+::::keep
+
 ##### Colors
 
 La paleta de colores de SaludYa se inspira en el sector salud, utilizando tonos verdes que transmiten confianza, bienestar y cercanía, complementados con un acento amarillo para elementos de foco y llamadas de atención.
+
+::::
 
 ###### Landing Page (web)
 
@@ -5223,21 +5808,23 @@ La paleta establece los colores de marca y los tonos utilizados en fondos, texto
 
 | Color | Código HEX | Uso principal |
 |:---|:---|:---|
-| Primario | `#0b8f6b` | Botones, enlaces, iconos, acentos |
-| Primario oscuro | `#076e52` | Hover de botones, títulos de tarjetas |
-| Primario claro | `#e6f5f0` | Fondos de sección, hover de navegación |
-| Acento | `#ffb703` | Foco visible, detalles de marca |
-| Texto | `#1c2b2a` | Texto principal |
-| Texto atenuado | `#56706d` | Párrafos secundarios, roles |
-| Fondo | `#ffffff` | Fondo base |
-| Fondo alterno | `#f4faf8` | Secciones alternas |
-| Borde | `#d8e6e2` | Bordes de tarjetas y separadores |
-| Peligro | `#c0392b` | Mensajes de error (formularios) |
-| Blanco | `#ffffff` | Texto sobre fondos oscuros |
-| Footer | `#0d2722` | Fondo del pie de página |
+| Primario | #0b8f6b | Botones, enlaces, iconos, acentos |
+| Primario oscuro | #076e52 | Hover de botones, títulos de tarjetas |
+| Primario claro | #e6f5f0 | Fondos de sección, hover de navegación |
+| Acento | #ffb703 | Foco visible, detalles de marca |
+| Texto | #1c2b2a | Texto principal |
+| Texto atenuado | #56706d | Párrafos secundarios, roles |
+| Fondo | #ffffff | Fondo base |
+| Fondo alterno | #f4faf8 | Secciones alternas |
+| Borde | #d8e6e2 | Bordes de tarjetas y separadores |
+| Peligro | #c0392b | Mensajes de error (formularios) |
+| Blanco | #ffffff | Texto sobre fondos oscuros |
+| Footer | #0d2722 | Fondo del pie de página |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::keep
 
 <a id="figura-82"></a>
 
@@ -5249,6 +5836,10 @@ La paleta establece los colores de marca y los tonos utilizados en fondos, texto
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+<!-- pdf-pagebreak -->
 
 ###### Aplicaciones móviles (Android)
 
@@ -5261,17 +5852,17 @@ La paleta establece los colores de marca y los tonos utilizados en fondos, texto
 
 | Token | Código HEX | Uso principal |
 |:---|:---|:---|
-| WF White | `#FFFFFF` | Fondo base, superficies |
-| WF 100 | `#F7F9FC` | Fondo alterno muy claro |
-| WF 200 | `#EDF0F7` | Fondos de tarjetas y contenedores |
-| WF 300 | `#E2E7F0` | Separadores suaves |
-| WF 400 | `#CBD2E0` | Bordes suaves, elementos inactivos |
-| WF 600 | `#717D96` | Texto secundario |
-| WF 700 | `#4A5468` | Texto de énfasis medio |
-| WF 800 | `#2D3648` | Texto principal, bordes |
-| WF 900 | `#1A202C` | Texto de máximo contraste |
-| Negro | `#000000` | Texto en superficies claras |
-| Gris claro | `#D9D9D9` | Placeholders, elementos deshabilitados |
+| WF White | #FFFFFF | Fondo base, superficies |
+| WF 100 | #F7F9FC | Fondo alterno muy claro |
+| WF 200 | #EDF0F7 | Fondos de tarjetas y contenedores |
+| WF 300 | #E2E7F0 | Separadores suaves |
+| WF 400 | #CBD2E0 | Bordes suaves, elementos inactivos |
+| WF 600 | #717D96 | Texto secundario |
+| WF 700 | #4A5468 | Texto de énfasis medio |
+| WF 800 | #2D3648 | Texto principal, bordes |
+| WF 900 | #1A202C | Texto de máximo contraste |
+| Negro | #000000 | Texto en superficies claras |
+| Gris claro | #D9D9D9 | Placeholders, elementos deshabilitados |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5294,12 +5885,12 @@ Se define una escala de espaciado consistente basada en múltiplos de 0.25rem, a
 
 | Variable | Valor | Uso |
 |:---|:---|:---|
-| `--space-1` | 0.25rem | Separaciones mínimas |
-| `--space-2` | 0.5rem | Padding interno de botones pequeños |
-| `--space-3` | 0.75rem | Separación entre elementos inline |
-| `--space-4` | 1rem | Padding estándar |
-| `--space-5` | 1.5rem | Separación entre bloques |
-| `--space-6` | 2rem | Separación entre secciones |
+| --space-1 | 0.25rem | Separaciones mínimas |
+| --space-2 | 0.5rem | Padding interno de botones pequeños |
+| --space-3 | 0.75rem | Separación entre elementos inline |
+| --space-4 | 1rem | Padding estándar |
+| --space-5 | 1.5rem | Separación entre bloques |
+| --space-6 | 2rem | Separación entre secciones |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5316,12 +5907,12 @@ Se define una escala de espaciado consistente basada en múltiplos de 0.25rem, a
 
 | Token | Valor | Uso |
 |:---|:---|:---|
-| `--space-1` | 2dp | Separaciones mínimas, bordes internos |
-| `--space-2` | 8dp | Gap entre íconos y texto, separación inline |
-| `--space-3` | 11dp | Padding vertical de contenedores pequeños |
-| `--space-4` | 12dp | Padding interno de botones y cards |
-| `--space-5` | 28dp | Padding horizontal de secciones |
-| `--space-6` | 45dp | Separación entre bloques principales |
+| --space-1 | 2dp | Separaciones mínimas, bordes internos |
+| --space-2 | 8dp | Gap entre íconos y texto, separación inline |
+| --space-3 | 11dp | Padding vertical de contenedores pequeños |
+| --space-4 | 12dp | Padding interno de botones y cards |
+| --space-5 | 28dp | Padding horizontal de secciones |
+| --space-6 | 45dp | Separación entre bloques principales |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5344,9 +5935,9 @@ Los radios de esquina mantienen una forma consistente en botones, tarjetas y otr
 
 | Variable | Valor | Uso |
 |:---|:---|:---|
-| `--radius-sm` | 6px | Botones pequeños, badges |
-| `--radius-md` | 12px | Botones, tarjetas |
-| `--radius-lg` | 20px | Contenedores destacados, hero |
+| --radius-sm | 6px | Botones pequeños, badges |
+| --radius-md | 12px | Botones, tarjetas |
+| --radius-lg | 20px | Contenedores destacados, hero |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5363,8 +5954,8 @@ Los radios de esquina mantienen una forma consistente en botones, tarjetas y otr
 
 | Token | Valor | Uso |
 |:---|:---|:---|
-| `--radius-sm` | 12dp | Cards superiores (radio superior únicamente) |
-| `--radius-md` | 12dp | Botones y contenedores estándar |
+| --radius-sm | 12dp | Cards superiores (radio superior únicamente) |
+| --radius-md | 12dp | Botones y contenedores estándar |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5373,6 +5964,8 @@ Los radios de esquina mantienen una forma consistente en botones, tarjetas y otr
 En las aplicaciones móviles los contenedores principales utilizan un radio superior de **12dp** (`border-radius: 12dp 12dp 0 0`), reservado para cards ancladas a la parte inferior de la pantalla, como se detalla en la [Tabla 34](#tabla-34).
 
 ##### Shadows
+
+<!-- pdf-pagebreak -->
 
 ###### Landing Page (web)
 
@@ -5387,22 +5980,30 @@ Las sombras distinguen las superficies y refuerzan la jerarquía visual de tarje
 
 | Variable | Valor | Uso |
 |:---|:---|:---|
-| `--shadow-sm` | `0 1px 3px rgba(0, 0, 0, 0.08)` | Tarjetas en reposo |
-| `--shadow-md` | `0 6px 18px rgba(11, 143, 107, 0.12)` | Tarjetas en hover, menú móvil |
-| `--shadow-lg` | `0 12px 32px rgba(11, 143, 107, 0.18)` | Hero, elementos destacados |
+| --shadow-sm | 0 1px 3px rgba(0, 0, 0, 0.08) | Tarjetas en reposo |
+| --shadow-md | 0 6px 18px rgba(11, 143, 107, 0.12) | Tarjetas en hover, menú móvil |
+| --shadow-lg | 0 12px 32px rgba(11, 143, 107, 0.18) | Hero, elementos destacados |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 ###### Aplicaciones móviles (Android)
 
 Las aplicaciones móviles **no emplean sombras** en su diseño actual. La jerarquía visual se resuelve mediante contraste de color, bordes y espaciado, siguiendo un enfoque flat consistente con los wireframes de alta fidelidad definidos en Figma.
 
+::::
+
+
+::::keep
 
 ##### Tone of Voice
 
 El tono de comunicación de SaludYa se define a partir de cuatro dimensiones:
+
+::::
 
 
 <a id="tabla-36"></a>
@@ -5424,9 +6025,13 @@ El tono de comunicación de SaludYa se define a partir de cuatro dimensiones:
 
 El lenguaje empleado en el Landing Page y las aplicaciones evita tecnicismos innecesarios, prioriza frases cortas y utiliza un vocabulario accesible para ambos segmentos objetivo, como se detalla en la [Tabla 36](#tabla-36).
 
+::::keep
+
 ##### Iconography
 
 Se utiliza la librería **Font Awesome 6.5.2** para la iconografía del Landing Page, seleccionando iconos universales y reconocibles, como se detalla en la [Tabla 37](#tabla-37):
+
+::::
 
 
 <a id="tabla-37"></a>
@@ -5437,31 +6042,43 @@ Se utiliza la librería **Font Awesome 6.5.2** para la iconografía del Landing 
 
 | Icono | Uso |
 |:---|:---|
-| `fa-circle-check` | Bullets de beneficios en el Hero |
-| `fa-bullseye` | Misión en la sección Sobre nosotros |
-| `fa-eye` | Visión en la sección Sobre nosotros |
-| `fa-universal-access` | Valor de accesibilidad |
-| `fa-shield-halved` | Valor de transparencia |
-| `fa-handshake` | Valor de colaboración |
-| `fa-heart-pulse` | Valor de impacto social |
+| fa-circle-check | Bullets de beneficios en el Hero |
+| fa-bullseye | Misión en la sección Sobre nosotros |
+| fa-eye | Visión en la sección Sobre nosotros |
+| fa-universal-access | Valor de accesibilidad |
+| fa-shield-halved | Valor de transparencia |
+| fa-handshake | Valor de colaboración |
+| fa-heart-pulse | Valor de impacto social |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 ##### Design System de referencia
 
 Las decisiones visuales de SaludYa toman como referencia principios de **Material Design** (jerarquía, elevación, uso del color) y buenas prácticas de Design Systems accesibles, adaptadas al contexto peruano y a las restricciones técnicas del proyecto (rendimiento en redes móviles, compatibilidad con dispositivos de gama media y baja).
+
+::::
+
+::::keep
 
 ### 3.1.2. Information Architecture
 
 La arquitectura de información de **SaludYa** define la manera en que se organiza, etiqueta, navega y busca el contenido en los productos digitales que forman parte de la solución: el Landing Page, la aplicación móvil para pacientes y la aplicación móvil para el personal de salud. Su objetivo es que los visitantes y usuarios encuentren sin esfuerzo la información o funcionalidad que necesitan, reduciendo la carga cognitiva y facilitando la adopción del producto.
 
+::::
+
 Las decisiones aquí documentadas se sustentan en los principios de diseño inclusivo, accesibilidad (a11y) e internacionalización (i18n), y consideran las características de ambos segmentos objetivo: pacientes de zonas urbanas periféricas y personal asistencial y administrativo de establecimientos públicos de salud.
+
+::::keep
 
 #### 3.1.2.1. Organization Systems
 
 La organización del contenido en SaludYa combina distintos sistemas según el tipo de información y el objetivo del usuario en cada producto. Se aplican principios de organización visual (jerárquica, secuencial y matricial) y esquemas de categorización (alfabético, cronológico, por tópicos y según audiencia), buscando siempre reducir la carga cognitiva y facilitar el acceso a la información.
+
+::::
 
 ##### Landing Page
 
@@ -5550,9 +6167,13 @@ La organización de las secciones agrupa la información según las tareas del u
 - **Secuencial:** flujos paso a paso en la reserva de citas y en la inscripción a la lista de espera.
 - **Matricial:** grid de testimonios en el Landing Page, donde el usuario puede explorar varias tarjetas sin un orden estricto.
 
+::::keep
+
 #### 3.1.2.2. Labelling Systems
 
 Las etiquetas de SaludYa buscan ser simples, claras y libres de ambigüedad, empleando el mínimo número de palabras posible y un vocabulario accesible para ambos segmentos objetivo. Se prioriza el uso de términos del dominio de la salud y de la gestión de citas, evitando tecnicismos innecesarios y anglicismos.
+
+::::
 
 ##### Landing Page
 
@@ -5638,9 +6259,13 @@ Las etiquetas permiten reconocer las secciones y acciones mediante nombres que e
 - **Perfil** se asocia con **Notificaciones** y **Configuración**.
 - **Check-in QR** se asocia con **Mis citas** el día de la atención.
 
+::::keep
+
 #### 3.1.2.3. SEO Tags and Meta Tags
 
 Los SEO Tags y Meta Tags del Landing Page se definen en el `<head>` del documento y buscan posicionar el sitio en buscadores para consultas relacionadas con citas médicas en establecimientos públicos de salud del Perú. Asimismo, se definen los elementos de ASO (App Store Optimization) para las aplicaciones móviles publicadas en Google Play y App Store.
+
+::::
 
 ##### Landing Page
 
@@ -5662,13 +6287,13 @@ Los títulos, las descripciones y los metadatos identifican SaludYa y describen 
 | Meta Robots | index, follow |
 | Open Graph Title | SaludYa — Citas médicas sin colas |
 | Open Graph Description | Reserva tu cita, recibe avisos de cupos liberados y llega justo a tu atención. Para pacientes y personal de establecimientos públicos de salud. |
-| Open Graph Image | `assets/img/icon-saludya.png` |
+| Open Graph Image | assets/img/icon-saludya.png |
 | Open Graph Type | website |
 | Open Graph URL | https://ruwalabs.github.io/saludya-landing/ |
 | Twitter Card | summary_large_image |
 | Twitter Title | SaludYa — Citas médicas sin colas |
 | Twitter Description | Reserva de citas, lista de espera dinámica y check-in por QR para establecimientos públicos de salud. |
-| Twitter Image | `assets/img/icon-saludya.png` |
+| Twitter Image | assets/img/icon-saludya.png |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -5697,9 +6322,13 @@ Los títulos, las descripciones y los metadatos identifican SaludYa y describen 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 #### 3.1.2.4. Searching Systems
 
 Los sistemas de búsqueda de SaludYa están diseñados para evitar que el usuario se pierda entre el volumen de información, ofreciendo filtros claros, resultados consistentes y opciones de acción directa sobre los elementos encontrados.
+
+::::
 
 ##### Landing Page
 
@@ -5766,13 +6395,21 @@ Las opciones de búsqueda relacionan las consultas del usuario con los filtros d
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 ##### Visualización de resultados
 
 Los resultados se muestran en listas ordenadas cronológica o alfabéticamente, con indicadores visuales de estado (disponible, reservado, cancelado, atendido) y opciones de acción directa (reservar, cancelar, confirmar).
 
+::::
+
+::::keep
+
 #### 3.1.2.5. Navigation Systems
 
 Los sistemas de navegación de SaludYa guían al usuario a través del Landing Page y las aplicaciones móviles, permitiéndole cumplir sus metas e interactuar de forma satisfactoria con el producto. Las decisiones de navegación se alinean con la arquitectura de información y los sistemas de búsqueda previamente definidos.
+
+::::
 
 ##### Landing Page
 
@@ -5860,9 +6497,13 @@ La navegación conecta las secciones mediante accesos, menús y recorridos que p
 
 Los wireframes del Landing Page fueron elaborados en **Figma** para las versiones **Desktop Web Browser** y **Mobile Web Browser**, con el objetivo de definir previamente la estructura, distribución de contenidos, jerarquía visual y navegación de la interfaz antes de desarrollar los mock-ups de alta fidelidad.
 
+::::keep
+
 ##### Estructura general del wireframe
 
 La estructura del Landing Page se organizó en diez secciones principales, siguiendo un flujo orientado a presentar el problema, introducir la solución y facilitar el acceso a la aplicación:
+
+::::
 
 1. **Header / Navbar:** contiene el logotipo, menú de navegación, selector de idioma ES/EN y botón principal de descarga. En dispositivos móviles, el menú se adapta mediante un botón desplegable.
 2. **Hero:** presenta el mensaje principal de la solución, una descripción breve, botones de acción, beneficios principales e imagen representativa.
@@ -5896,6 +6537,8 @@ Las vistas del wireframe distribuyen las secciones de la landing page para su co
 <!-- pdf-pagebreak -->
 
 
+::::keep
+
 <a id="figura-83"></a>
 
 **Figura 83**
@@ -5906,11 +6549,15 @@ Las vistas del wireframe distribuyen las secciones de la landing page para su co
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 La vista inferior permite revisar la distribución de las secciones finales de la landing page en escritorio, como se observa en la [Figura 83](#figura-83) y la [Figura 84](#figura-84).
 
 <!-- pdf-pagebreak -->
 
+
+::::keep
 
 <a id="figura-84"></a>
 
@@ -5921,6 +6568,8 @@ La vista inferior permite revisar la distribución de las secciones finales de l
 ![Wireframe Desktop - Vista inferior](chapter-03/assets/landing-page/wireframes/wireframe-desktop-inferior.png)
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ##### Wireframe Mobile Web Browser
@@ -5944,6 +6593,8 @@ Las vistas del wireframe distribuyen las secciones de la landing page para su co
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 <a id="figura-85"></a>
 
 **Figura 85**
@@ -5954,9 +6605,13 @@ Las vistas del wireframe distribuyen las secciones de la landing page para su co
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 La vista inferior permite revisar la distribución de las secciones finales de la landing page en móvil, como se observa en la [Figura 85](#figura-85) y la [Figura 86](#figura-86).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-86"></a>
 
@@ -5968,6 +6623,8 @@ La vista inferior permite revisar la distribución de las secciones finales de l
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 ##### Principios de diseño aplicados
 
@@ -5977,9 +6634,13 @@ La vista inferior permite revisar la distribución de las secciones finales de l
 - **Consistencia visual:** se mantuvieron criterios uniformes de espaciado, tamaños, radios y componentes a lo largo de la interfaz.
 - **Diseño responsive:** la estructura fue adaptada para mantener la legibilidad y funcionalidad tanto en pantallas de escritorio como en dispositivos móviles.
 
+::::keep
+
 #### 3.1.3.2. Landing Page Mock-up
 
 Los mock-ups fueron desarrollados en **Figma** a partir de la estructura definida en los wireframes y aplicando el **Design System de SaludYa**. Este sistema establece los criterios visuales utilizados para mantener consistencia en colores, tipografía, espaciado, componentes e interacción.
+
+::::
 
 ##### Design System aplicado
 
@@ -5994,14 +6655,14 @@ El sistema de diseño reúne los colores, la tipografía y los criterios visuale
 
 | Elemento | Valor | Aplicación |
 |:---|:---|:---|
-| Color primario | `#0b8f6b` | Botones, enlaces e iconos |
-| Color primario oscuro | `#076e52` | Estados hover y elementos destacados |
-| Color primario claro | `#e6f5f0` | Fondos de sección y estados hover |
-| Color de acento | `#ffb703` | Indicadores de foco y elementos de énfasis |
-| Texto principal | `#1c2b2a` | Títulos y contenido principal |
-| Texto secundario | `#56706d` | Descripciones y contenido complementario |
-| Fondos | `#ffffff` / `#f4faf8` | Fondo principal y secciones alternas |
-| Borde | `#d8e6e2` | Tarjetas, controles y separadores |
+| Color primario | #0b8f6b | Botones, enlaces e iconos |
+| Color primario oscuro | #076e52 | Estados hover y elementos destacados |
+| Color primario claro | #e6f5f0 | Fondos de sección y estados hover |
+| Color de acento | #ffb703 | Indicadores de foco y elementos de énfasis |
+| Texto principal | #1c2b2a | Títulos y contenido principal |
+| Texto secundario | #56706d | Descripciones y contenido complementario |
+| Fondos | #ffffff / #f4faf8 | Fondo principal y secciones alternas |
+| Borde | #d8e6e2 | Tarjetas, controles y separadores |
 | Tipografía | Segoe UI / Helvetica Neue / Arial | Títulos y contenido |
 | Radios | 6px / 12px / 20px | Tarjetas, botones y contenedores |
 | Sombras | sm / md / lg | Jerarquía y profundidad visual |
@@ -6031,6 +6692,8 @@ Las vistas del mockup distribuyen las secciones de la landing page para su consu
 <!-- pdf-pagebreak -->
 
 
+::::keep
+
 <a id="figura-87"></a>
 
 **Figura 87**
@@ -6041,9 +6704,13 @@ Las vistas del mockup distribuyen las secciones de la landing page para su consu
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 La vista inferior permite revisar la distribución de las secciones finales de la landing page en escritorio, como se observa en la [Figura 87](#figura-87) y la [Figura 88](#figura-88).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-88"></a>
 
@@ -6054,6 +6721,8 @@ La vista inferior permite revisar la distribución de las secciones finales de l
 ![Mock-up Desktop - Vista inferior](chapter-03/assets/landing-page/mockups/mockup-desktop-inferior.png)
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 ##### Mock-up Mobile Web Browser
@@ -6076,6 +6745,8 @@ Las vistas del mockup distribuyen las secciones de la landing page para su consu
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 <!-- pdf-pagebreak -->
 
+::::keep
+
 <a id="figura-89"></a>
 
 **Figura 89**
@@ -6086,9 +6757,13 @@ Las vistas del mockup distribuyen las secciones de la landing page para su consu
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 La vista inferior permite revisar la distribución de las secciones finales de la landing page en móvil, como se observa en la [Figura 89](#figura-89) y la [Figura 90](#figura-90).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-90"></a>
 
@@ -6100,6 +6775,10 @@ La vista inferior permite revisar la distribución de las secciones finales de l
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
+
+<!-- pdf-pagebreak -->
 
 ##### Aplicación del Design System y diseño inclusivo
 
@@ -6152,11 +6831,17 @@ Los componentes reutilizables definen la apariencia y los estados de botones, ta
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
+::::keep
+
 ##### Landing Page implementado
 
 El diseño definido en los wireframes y mock-ups fue posteriormente trasladado a una implementación funcional. Esta versión permite visualizar la aplicación de los lineamientos establecidos en el Design System y comprobar la adaptación de la interfaz a diferentes tamaños de pantalla, como se observa en la [Figura 91](#figura-91).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-91"></a>
 
@@ -6168,15 +6853,21 @@ El diseño definido en los wireframes y mock-ups fue posteriormente trasladado a
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 **Landing Page de SaludYa:**
 
 https://ruwalabs.github.io/saludya-landing/
 
 
+::::keep
+
 ##### Conclusión de la sección
 
 Los wireframes y mock-ups del Landing Page evidencian la aplicación coherente del Design System, los principios de diseño inclusivo y la arquitectura de información. La propuesta comunica el modelo de negocio de RuwaLabs, el problema que resuelve SaludYa y los beneficios para ambos segmentos objetivo, facilitando la conversión del visitante hacia la descarga de las aplicaciones móviles. La inclusión de internacionalización y accesibilidad garantiza una experiencia inclusiva y consistente.
+
+::::
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
@@ -6186,11 +6877,17 @@ En esta sección se presenta la propuesta de wireframes de las aplicaciones móv
 
 La propuesta traduce las decisiones de arquitectura de información definidas en el apartado 3.1.2 (sistemas de organización, etiquetado, búsqueda y navegación) y evidencia la aplicación de principios y elementos de diseño, así como de criterios de **diseño inclusivo**: contraste suficiente entre el contenido y las superficies, jerarquía tipográfica clara, áreas táctiles amplias y etiquetas simples y libres de ambigüedad. Los wireframes cubren las **dos aplicaciones del alcance** (pacientes y personal de salud) y los diálogos transversales. El archivo de trabajo se encuentra disponible en [Mobile Application Wireframes](https://www.figma.com/design/WzyAnfvTsb6ZUsl9tUxLfd/Mobile-Application-Wireframes?node-id=0-1&p=f&t=EMPaZzmhHw9hIRHl-0).
 
+::::keep
+
 ##### Estilo de los wireframes
 
 Los wireframes emplean una escala de grises de baja fidelidad que permite distinguir jerarquías, superficies y estados sin depender del color, manteniendo el foco en la estructura y en la organización del contenido. La escala abarca desde el tono más oscuro (WF 900) hasta el blanco (WF White), como se observa en la [Figura 92](#figura-92).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-92"></a>
 
@@ -6198,16 +6895,24 @@ Los wireframes emplean una escala de grises de baja fidelidad que permite distin
 
 *Escala de grises para wireframes*
 
-<img src="chapter-03/assets/wireframes/color-wireframes.png" alt="Escala de grises para wireframes de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/color-wireframes.png" alt="Escala de grises para wireframes de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
+
+::::keep
 
 ##### Aplicación móvil para pacientes
 
 La aplicación para pacientes se organiza en torno a la barra de navegación inferior (**Inicio, Reservar cita, Asistencia y Configuración**), en línea con el sistema de navegación descrito en el apartado 3.1.2.5. Las vistas siguientes cubren el acceso, el inicio, la gestión de citas, la reserva, la asistencia, las notificaciones y la configuración.
 
+::::
+
 El acceso a la aplicación reúne la pantalla de bienvenida, con las acciones **Iniciar Sesión** y **Registrarse**, y el formulario de **Inicio de Sesión** con tipo y número de documento y contraseña, como se observa en la [Figura 93](#figura-93).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-93"></a>
 
@@ -6215,12 +6920,16 @@ El acceso a la aplicación reúne la pantalla de bienvenida, con las acciones **
 
 *Bienvenida e inicio de sesión*
 
-<img src="chapter-03/assets/wireframes/iam-bienvenida-login.png" alt="Wireframe de bienvenida e inicio de sesión de SaludYa" width="80%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/iam-bienvenida-login.png" alt="Wireframe de bienvenida e inicio de sesión de SaludYa" width="80%"/></p>
 
 *Nota. Elaboración propia.*
 
+::::
+
 El registro se compone de la verificación de identidad por documento, el alta de credenciales (correo, contraseña y celular) y la verificación del DNI mediante preguntas de seguridad, como se observa en la [Figura 94](#figura-94).
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-94"></a>
 
@@ -6228,13 +6937,17 @@ El registro se compone de la verificación de identidad por documento, el alta d
 
 *Registro y verificación de identidad*
 
-<img src="chapter-03/assets/wireframes/iam-registro.png" alt="Wireframe de registro y verificación de identidad de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/iam-registro.png" alt="Wireframe de registro y verificación de identidad de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La recuperación de acceso permite elegir el restablecimiento por correo, ingresar el código enviado y definir una nueva contraseña con su confirmación, como se observa en la [Figura 95](#figura-95).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-95"></a>
 
@@ -6242,13 +6955,17 @@ La recuperación de acceso permite elegir el restablecimiento por correo, ingres
 
 *Recuperación y cambio de contraseña*
 
-<img src="chapter-03/assets/wireframes/iam-recuperacion.png" alt="Wireframe de recuperación y cambio de contraseña de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/iam-recuperacion.png" alt="Wireframe de recuperación y cambio de contraseña de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 El inicio del paciente saluda al usuario, presenta las citas pendientes y el historial, y ofrece el acceso a las notificaciones y a las secciones principales mediante la barra inferior, como se observa en la [Figura 96](#figura-96).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-96"></a>
 
@@ -6256,13 +6973,17 @@ El inicio del paciente saluda al usuario, presenta las citas pendientes y el his
 
 *Inicio del paciente*
 
-<img src="chapter-03/assets/wireframes/paciente-home.png" alt="Wireframe de inicio del paciente de SaludYa" width="320"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-home.png" alt="Wireframe de inicio del paciente de SaludYa" width="320"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La vista de citas pendientes lista las reservas activas del paciente en tarjetas, con la cabecera de retroceso y la barra de navegación inferior, como se observa en la [Figura 97](#figura-97).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-97"></a>
 
@@ -6270,13 +6991,17 @@ La vista de citas pendientes lista las reservas activas del paciente en tarjetas
 
 *Citas pendientes*
 
-<img src="chapter-03/assets/wireframes/paciente-citas-pendientes.png" alt="Wireframe de citas pendientes de SaludYa" width="320"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-citas-pendientes.png" alt="Wireframe de citas pendientes de SaludYa" width="320"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 El historial presenta las atenciones pasadas y permite filtrarlas por fecha mediante un selector de calendario, como se observa en la [Figura 98](#figura-98).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-98"></a>
 
@@ -6284,13 +7009,17 @@ El historial presenta las atenciones pasadas y permite filtrarlas por fecha medi
 
 *Historial y filtro por fecha*
 
-<img src="chapter-03/assets/wireframes/paciente-historial.png" alt="Wireframe de historial y filtro por fecha de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-historial.png" alt="Wireframe de historial y filtro por fecha de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La reserva de cita permite buscar y elegir la especialidad, seleccionar la fecha en un calendario y escoger la hora entre los bloques disponibles, como se observa en la [Figura 99](#figura-99).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-99"></a>
 
@@ -6298,13 +7027,17 @@ La reserva de cita permite buscar y elegir la especialidad, seleccionar la fecha
 
 *Reserva de cita*
 
-<img src="chapter-03/assets/wireframes/paciente-reserva.png" alt="Wireframe de reserva de cita de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-reserva.png" alt="Wireframe de reserva de cita de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 Cuando el paciente reserva por profesional, la interfaz permite buscar y elegir al doctor y luego seleccionar la hora, como se observa en la [Figura 100](#figura-100).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-100"></a>
 
@@ -6312,13 +7045,17 @@ Cuando el paciente reserva por profesional, la interfaz permite buscar y elegir 
 
 *Reserva por doctor*
 
-<img src="chapter-03/assets/wireframes/paciente-reserva-por-doctor.png" alt="Wireframe de reserva por doctor de SaludYa" width="80%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-reserva-por-doctor.png" alt="Wireframe de reserva por doctor de SaludYa" width="80%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La asistencia reúne el registro de llegada mediante **código QR** y la consulta de la posición en la cola, junto con los diálogos de confirmación para dejar la cola y de atención finalizada, así como la cancelación de la cita, como se observa en la [Figura 101](#figura-101).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-101"></a>
 
@@ -6326,9 +7063,11 @@ La asistencia reúne el registro de llegada mediante **código QR** y la consult
 
 *Asistencia: check-in y cola*
 
-<img src="chapter-03/assets/wireframes/paciente-checkin.png" alt="Wireframe de asistencia con check-in y cola de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-checkin.png" alt="Wireframe de asistencia con check-in y cola de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 Las notificaciones listan los avisos del paciente, entre ellos la disponibilidad de una reasignación de horario, que se resuelve en un modal con las acciones **Rechazar** y **Aceptar**, como se observa en la [Figura 102](#figura-102).
 
@@ -6336,19 +7075,25 @@ Las notificaciones listan los avisos del paciente, entre ellos la disponibilidad
 
 <!-- pdf-pagebreak -->
 
+::::keep
+
 <a id="figura-102"></a>
 
 **Figura 102**
 
 *Notificaciones y reasignación*
 
-<img src="chapter-03/assets/wireframes/paciente-notificaciones.png" alt="Wireframe de notificaciones y reasignación de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-notificaciones.png" alt="Wireframe de notificaciones y reasignación de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La configuración permite acceder a los datos personales y a los pacientes vinculados, y el cambio de correo se completa verificando el nuevo correo mediante un código, como se observa en la [Figura 103](#figura-103).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-103"></a>
 
@@ -6356,13 +7101,17 @@ La configuración permite acceder a los datos personales y a los pacientes vincu
 
 *Configuración y cambio de correo*
 
-<img src="chapter-03/assets/wireframes/paciente-cambio-correo.png" alt="Wireframe de configuración y cambio de correo de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-cambio-correo.png" alt="Wireframe de configuración y cambio de correo de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La gestión de pacientes vinculados permite agregar y sincronizar menores, registrar un menor verificando su documento y administrar el vínculo desde el detalle, como se observa en la [Figura 104](#figura-104).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-104"></a>
 
@@ -6370,13 +7119,17 @@ La gestión de pacientes vinculados permite agregar y sincronizar menores, regis
 
 *Pacientes vinculados y registro de menor*
 
-<img src="chapter-03/assets/wireframes/paciente-menores-1.png" alt="Wireframe de pacientes vinculados y registro de menor de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-menores-1.png" alt="Wireframe de pacientes vinculados y registro de menor de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 El acceso al perfil de un menor incluye la verificación del vínculo, su propia vista de inicio y la opción de volver a la cuenta principal, como se observa en la [Figura 105](#figura-105).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-105"></a>
 
@@ -6384,17 +7137,25 @@ El acceso al perfil de un menor incluye la verificación del vínculo, su propia
 
 *Perfil del menor vinculado*
 
-<img src="chapter-03/assets/wireframes/paciente-menores-2.png" alt="Wireframe del perfil del menor vinculado de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/paciente-menores-2.png" alt="Wireframe del perfil del menor vinculado de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
+
+::::keep
 
 ##### Aplicación móvil del personal de salud
 
 La aplicación para el personal de salud se organiza en la barra inferior **Inicio, Calendario, Cita y Configuración**, y prioriza la gestión operativa del establecimiento.
 
+::::
+
 El inicio del personal presenta el resumen del día con las citas canceladas y pendientes, junto con el acceso a la edición del perfil, como se observa en la [Figura 106](#figura-106).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-106"></a>
 
@@ -6402,13 +7163,17 @@ El inicio del personal presenta el resumen del día con las citas canceladas y p
 
 *Inicio del personal de salud*
 
-<img src="chapter-03/assets/wireframes/admin-home.png" alt="Wireframe de inicio del personal de salud de SaludYa" width="320"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/admin-home.png" alt="Wireframe de inicio del personal de salud de SaludYa" width="320"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 El calendario permite elegir la especialidad, la fecha y la hora para gestionar la agenda del establecimiento, como se observa en la [Figura 107](#figura-107).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-107"></a>
 
@@ -6416,13 +7181,17 @@ El calendario permite elegir la especialidad, la fecha y la hora para gestionar 
 
 *Calendario: especialidad, fecha y hora*
 
-<img src="chapter-03/assets/wireframes/admin-calendario.png" alt="Wireframe del calendario del personal de salud de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/admin-calendario.png" alt="Wireframe del calendario del personal de salud de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La vista por profesional permite buscar y seleccionar al doctor y luego elegir la hora de atención, como se observa en la [Figura 108](#figura-108).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-108"></a>
 
@@ -6430,13 +7199,17 @@ La vista por profesional permite buscar y seleccionar al doctor y luego elegir l
 
 *Calendario por doctor*
 
-<img src="chapter-03/assets/wireframes/admin-calendario-doctor.png" alt="Wireframe del calendario por doctor de SaludYa" width="80%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/admin-calendario-doctor.png" alt="Wireframe del calendario por doctor de SaludYa" width="80%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La edición de un bloque horario reúne el estado, la hora de inicio, la especialidad, el doctor y los pacientes con reserva, con la acción de editar y la confirmación de cambios, como se observa en la [Figura 109](#figura-109).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-109"></a>
 
@@ -6444,13 +7217,17 @@ La edición de un bloque horario reúne el estado, la hora de inicio, la especia
 
 *Edición de bloque horario*
 
-<img src="chapter-03/assets/wireframes/admin-edicion-bloque.png" alt="Wireframe de edición de bloque horario de SaludYa" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/admin-edicion-bloque.png" alt="Wireframe de edición de bloque horario de SaludYa" width="100%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 La configuración general permite revisar y actualizar los parámetros operativos mediante campos editables y un diálogo para ingresar el nuevo valor, como se observa en la [Figura 110](#figura-110).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-110"></a>
 
@@ -6458,17 +7235,25 @@ La configuración general permite revisar y actualizar los parámetros operativo
 
 *Configuración general*
 
-<img src="chapter-03/assets/wireframes/admin-configuracion.png" alt="Wireframe de configuración general de SaludYa" width="70%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/admin-configuracion.png" alt="Wireframe de configuración general de SaludYa" width="70%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
+
+::::keep
 
 ##### Diálogos y componentes
 
 Los componentes transversales normalizan la confirmación de acciones y la comunicación de estados del sistema en ambas aplicaciones.
 
+::::
+
 El diálogo de confirmación de cita solicita validar la reserva antes de registrarla y comunica el resultado exitoso, como se observa en la [Figura 111](#figura-111).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-111"></a>
 
@@ -6476,13 +7261,17 @@ El diálogo de confirmación de cita solicita validar la reserva antes de regist
 
 *Diálogos de confirmación de cita*
 
-<img src="chapter-03/assets/wireframes/dialogs-cita-confirmada.png" alt="Wireframe de diálogos de confirmación de cita de SaludYa" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/dialogs-cita-confirmada.png" alt="Wireframe de diálogos de confirmación de cita de SaludYa" width="60%"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 Los diálogos de configuración comunican errores de validación (código incorrecto, datos incorrectos o inconsistencia de datos) y confirmaciones de éxito, como se observa en la [Figura 112](#figura-112).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-112"></a>
 
@@ -6490,15 +7279,21 @@ Los diálogos de configuración comunican errores de validación (código incorr
 
 *Diálogos de estado y validación*
 
-<img src="chapter-03/assets/wireframes/dialogs-configuracion.png" alt="Wireframe de diálogos de estado y validación de SaludYa" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-03/assets/wireframes/dialogs-configuracion.png" alt="Wireframe de diálogos de estado y validación de SaludYa" width="60%" height="160mm"/></p>
 
 *Nota. Elaboración propia.*
+
+::::
 <!-- pdf-pagebreak -->
 
+
+::::keep
 
 #### 3.1.4.2. Mobile Applications Wireflow Diagrams
 
 En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicaciones móviles de SaludYa, elaborada a partir de los Task Flows consensuados por el equipo. Cada Wireflow combina la secuencia de pasos de un User Goal con los wireframes de las pantallas que intervienen en el flujo; toda interacción que modifica el estado de una pantalla se representa agregando un paso con un wireframe del nuevo estado (validaciones, errores, estados vacíos y diálogos de confirmación). Se consideran las dos aplicaciones del alcance: la aplicación para pacientes (*User Persona*: Kevin Huamán) y la aplicación para el personal de admisión (*User Persona*: Franco Alanoca). Los wireflows se elaboraron en Figma y su orden responde a los User Goals priorizados para cada aplicación.
+
+::::
 
 ##### Wireflows de Pacientes
 
@@ -6506,17 +7301,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero crear mi cuenta para reservar y gestionar mis citas desde el celular.
 
+::::keep
+
 <a id="figura-113"></a>
 
 **Figura 113**
 
 *Wireflow de registro en la aplicación (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-01-registrarme-en-la-aplicacion.png" alt="Wireflow de registro en la aplicación de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 113](#figura-113) se observa que el recorrido va de Bienvenida a Registro (tipo y número de documento) y luego a Verificar DNI, con diálogos de datos incorrectos o validación exitosa. Después sigue Registro de credenciales, Verificación de celular con código (incorrecto o exitoso) y, al final, Inicio de sesión.
 
@@ -6524,17 +7323,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero iniciar sesión para acceder a mi información y a mis citas.
 
+::::keep
+
 <a id="figura-114"></a>
 
 **Figura 114**
 
 *Wireflow de inicio de sesión (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-02-iniciar-sesion.png" alt="Wireflow de inicio de sesión de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 114](#figura-114) se aprecia que, desde Inicio de sesión, si las credenciales son inválidas aparece un diálogo de error. Si son correctas, pasa a la verificación con código (segundo factor), con diálogo de código incorrecto o exitoso, y entra al Home.
 
@@ -6542,17 +7345,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero recuperar el acceso cuando olvido mi contraseña.
 
+::::keep
+
 <a id="figura-115"></a>
 
 **Figura 115**
 
 *Wireflow de recuperación de contraseña (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-03-recuperar-mi-contrasena.png" alt="Wireflow de recuperación de contraseña de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 115](#figura-115) se muestra que, desde Inicio de sesión, se abre la elección de método (celular o correo) y se verifica el código, con camino alterno de código incorrecto. Luego se define la nueva contraseña (diálogo si no coincide o si el cambio fue exitoso) y se vuelve al Inicio de sesión.
 <!-- pdf-pagebreak -->
@@ -6561,17 +7368,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 **User Goal:** Como paciente, quiero cerrar sesión de forma segura.
 
 
+::::keep
+
 <a id="figura-116"></a>
 
 **Figura 116**
 
 *Wireflow de cierre de sesión (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-05-cerrar-sesion.png" alt="Wireflow de cierre de sesión de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 116](#figura-116) se aprecia que, desde Configuración, se confirma el cierre y se vuelve al Inicio de sesión.
 
@@ -6579,23 +7390,29 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero reservar una cita eligiendo especialidad, fecha y horario.
 
+::::keep
+
 <a id="figura-117"></a>
 
 **Figura 117**
 
 *Wireflow de reserva de una cita médica (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-07-reservar-una-cita-medica.png" alt="Wireflow de reserva de una cita médica de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 117](#figura-117) se observa que el flujo va de Home a Reservar cita (búsqueda de especialidad), luego Elige tu fecha, Elige la hora, Elige al doctor y la hora con ese doctor. Termina en Confirmar cita y el diálogo «Cita confirmada».
 <!-- pdf-pagebreak -->
 ###### WF-08 · Consultar mis citas y su detalle
 
 **User Goal:** Como paciente, quiero ver mis próximas citas y su detalle.
+
+::::keep
 
 <a id="figura-118"></a>
 
@@ -6604,11 +7421,13 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 *Wireflow de consulta de citas y detalle (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-08-consultar-mis-citas-y-su-detalle.png" alt="Wireflow de consulta de citas y su detalle de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 118](#figura-118) se observa que, desde Home, «Ver más» abre Citas pendientes, y al seleccionar una cita se abre su detalle con las acciones disponibles.
 <!-- pdf-pagebreak -->
@@ -6616,17 +7435,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero revisar mis atenciones anteriores.
 
+::::keep
+
 <a id="figura-119"></a>
 
 **Figura 119**
 
 *Wireflow del historial de citas (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-09-revisar-el-historial-de-citas.png" alt="Wireflow del historial de citas de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 119](#figura-119) se observa que, desde Home, se abre Historial, se despliega el calendario de filtro por fecha y se muestra el historial acotado a la fecha elegida.
 
@@ -6634,17 +7457,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero vincular a un familiar dependiente y gestionar sus citas desde mi cuenta.
 
+::::keep
+
 <a id="figura-120"></a>
 
 **Figura 120**
 
 *Wireflow de gestión de citas de un familiar a cargo (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-10-gestionar-las-citas-de-un-familiar-a-mi-cargo.png" alt="Wireflow de gestión de citas de un familiar a cargo de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 120](#figura-120) se observa que, desde Configuración, se abre Parientes vinculados y se agrega un menor (Registro de menor). Luego viene Verificar DNI, con diálogos de «No eres pariente», datos incorrectos o validación exitosa, y se abre el Home del menor, desde donde se puede volver a la cuenta principal. Como camino alterno, se abre un pariente ya vinculado para desvincularlo.
 
@@ -6652,17 +7479,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero revisar mis avisos para no perder citas ni cupos liberados.
 
+::::keep
+
 <a id="figura-121"></a>
 
 **Figura 121**
 
 *Wireflow de revisión de notificaciones (paciente)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/wf-11-revisar-mis-notificaciones.png" alt="Wireflow de revisión de notificaciones de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 121](#figura-121) se observa que, desde el ícono de campana del Home, se abre el buzón de Notificaciones y, al seleccionar un aviso, se abre su detalle (por ejemplo, la oferta de reasignación).
 <!-- pdf-pagebreak -->
@@ -6670,17 +7501,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero registrar mi llegada y saber cuándo me atenderán sin hacer cola.
 
+::::keep
+
 <a id="figura-122"></a>
 
 **Figura 122**
 
 *Wireflow de registro de llegada y seguimiento del turno (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-12-registrar-mi-llegada-y-seguir-mi-turno.png" alt="Wireflow de registro de llegada y seguimiento del turno de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 122](#figura-122) se observa que, desde Asistencia, se elige la reserva y se registra con el código QR. Luego se muestra la Posición en la cola y se llega al aviso «Has sido atendido». Como camino alterno, se puede dejar la cola con un diálogo de confirmación.
 
@@ -6688,17 +7523,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero aprovechar un cupo liberado por una cancelación.
 
+::::keep
+
 <a id="figura-123"></a>
 
 **Figura 123**
 
 *Wireflow de aceptación o rechazo de un cupo liberado (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-13-aceptar-o-rechazar-un-cupo-liberado.png" alt="Wireflow de aceptación o rechazo de un cupo liberado de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 123](#figura-123) se observa que, desde la notificación, se abre el detalle de la oferta. Si acepta, aparece «Reasignación exitosa». Si rechaza, aparece un diálogo de confirmación del rechazo.
 
@@ -6706,17 +7545,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como paciente, quiero mantener actualizados mi celular y mi correo.
 
+::::keep
+
 <a id="figura-124"></a>
 
 **Figura 124**
 
 *Wireflow de actualización de datos de contacto (paciente)*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/wf-14-actualizar-mis-datos-de-contacto.png" alt="Wireflow de actualización de datos de contacto de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 124](#figura-124) se observa que, desde Configuración, se abre Mis datos y se elige cambiar celular o correo. Se edita el dato y se verifica con código en el nuevo contacto (con camino alterno de código incorrecto), y el cambio queda confirmado con un diálogo de éxito.
 <!-- pdf-pagebreak -->
@@ -6726,17 +7569,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero que se habilite mi cuenta con el correo corporativo y definir mi contraseña.
 
+::::keep
+
 <a id="figura-125"></a>
 
 **Figura 125**
 
 *Wireflow de registro del personal de admisión*
 
-<div align="center">
+<div style="text-align:center" align="center">
 <img src="chapter-03/assets/wireflows/s01-registrarme-como-personal-de-admision.png" alt="Wireflow de registro del personal de admisión de SaludYa" width="75%"/>
 </div>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 125](#figura-125) se observa que el administrador crea la cuenta y envía una invitación. El personal abre el enlace, define su contraseña (diálogo si no coincide o si fue exitoso) y pasa al Inicio de sesión.
 
@@ -6744,17 +7591,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero iniciar sesión para acceder a la gestión de citas y a la sala de espera.
 
+::::keep
+
 <a id="figura-126"></a>
 
 **Figura 126**
 
 *Wireflow de inicio de sesión del personal de admisión*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s02-iniciar-sesion-como-personal.png" alt="Wireflow de inicio de sesión del personal de admisión de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 126](#figura-126) se observa que va de Inicio de sesión (diálogo único si las credenciales son inválidas) a la verificación con código (diálogo de código incorrecto o exitoso) y entra al Home del administrador.
 
@@ -6762,17 +7613,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero registrar bloques de cita con doctor, fecha, horario y capacidad.
 
+::::keep
+
 <a id="figura-127"></a>
 
 **Figura 127**
 
 *Wireflow de registro de un bloque de cita*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s03-registrar-un-bloque-de-cita.png" alt="Wireflow de registro de un bloque de cita de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 127](#figura-127) se observa que, desde el Home, se elige la especialidad, la fecha, la hora y el doctor, y se termina en el diálogo «Confirmar bloque de cita».
 
@@ -6780,17 +7635,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero ajustar bloques existentes para corregir la programación.
 
+::::keep
+
 <a id="figura-128"></a>
 
 **Figura 128**
 
 *Wireflow de edición de un bloque de cita*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s04-editar-un-bloque-de-cita.png" alt="Wireflow de edición de un bloque de cita de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 128](#figura-128) se observa que se llega al bloque por especialidad, fecha y hora, se abre su detalle y se pasa a la pantalla de edición con «Confirmar cambios».
 <!-- pdf-pagebreak -->
@@ -6798,17 +7657,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero consultar los cupos por especialidad, doctor y fecha.
 
+::::keep
+
 <a id="figura-129"></a>
 
 **Figura 129**
 
 *Wireflow de consulta de disponibilidad de cupos*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s05-consultar-la-disponibilidad-de-cupos.png" alt="Wireflow de consulta de disponibilidad de cupos de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 129](#figura-129) se observa que, tras elegir especialidad y fecha, el flujo se bifurca en una vista por especialidad y otra por doctor, y ambas llegan al detalle del bloque con su capacidad.
 <!-- pdf-pagebreak -->
@@ -6816,17 +7679,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero ver las citas pendientes para organizar la agenda del día.
 
+::::keep
+
 <a id="figura-130"></a>
 
 **Figura 130**
 
 *Wireflow de consulta de citas pendientes*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s06-consultar-las-citas-pendientes.png" alt="Wireflow de consulta de citas pendientes de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 130](#figura-130) se observa que, desde la tarjeta «Citas pendientes» del Home, se abre el detalle con los pacientes con reserva.
 <!-- pdf-pagebreak -->
@@ -6834,17 +7701,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero consultar las citas ya atendidas y generar reportes por rango de fechas.
 
+::::keep
+
 <a id="figura-131"></a>
 
 **Figura 131**
 
 *Wireflow de consulta de citas atendidas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s07-consultar-las-citas-atendidas.png" alt="Wireflow de consulta de citas atendidas de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 131](#figura-131) se observa que el flujo parte del Home; las pantallas de listado y reporte se implementaron y se documentan con capturas en la sección 4.2.2.6.
 <!-- pdf-pagebreak -->
@@ -6852,17 +7723,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero registrar la llegada escaneando el QR o ingresando el código de reserva.
 
+::::keep
+
 <a id="figura-132"></a>
 
 **Figura 132**
 
 *Wireflow de registro de llegada del paciente (check-in)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s08-registrar-la-llegada-del-paciente-check-in.png" alt="Wireflow de registro de llegada del paciente de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 132](#figura-132) se observa que el flujo parte del Home; las pantallas de escaneo y alta en la cola se implementaron y se documentan con capturas en las secciones 4.2.2.6 y 4.2.3.6.
 <!-- pdf-pagebreak -->
@@ -6870,17 +7745,21 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero manejar la cola de la sala de espera.
 
+::::keep
+
 <a id="figura-133"></a>
 
 **Figura 133**
 
 *Wireflow de gestión de la cola de asistencia*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s09-gestionar-la-cola-de-asistencia.png" alt="Wireflow de gestión de la cola de asistencia de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
+
+::::
 
 **Explicación del flujo:** En la [Figura 133](#figura-133) se observa que, desde el Home, se elige la especialidad y se abre la lista «Hoy», donde se atiende y se finaliza cada cita en orden.
 
@@ -6888,27 +7767,37 @@ En esta sección se presenta la propuesta de Wireflow Diagrams de las aplicacion
 
 **User Goal:** Como personal de admisión, quiero configurar los parámetros operativos del centro.
 
+::::keep
+
 <a id="figura-134"></a>
 
 **Figura 134**
 
 *Wireflow de configuración de los parámetros del establecimiento*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/wireflows/s10-configurar-los-parametros-del-establecimiento.png" alt="Wireflow de configuración de los parámetros del establecimiento de SaludYa" width="100%"/>
 </p>
 
 *Nota. Elaboración propia.*
 
+::::
+
 **Explicación del flujo:** En la [Figura 134](#figura-134) se observa que, desde Configuración general, se edita un parámetro, que se actualiza con el diálogo «Ingrese el nuevo valor».
+
+::::keep
 
 #### 3.1.4.3. Mobile Applications Mock-ups
 
 En este entregable se presentan los mock-ups de alta fidelidad de la aplicación móvil de SaludYa para el paciente, incluyendo la gestión de citas de menores a su cargo. El diseño parte de los wireframes del equipo y las historias de usuario del reporte. Los recorridos del personal de admisión, Super Admin, configuración operativa y exportación de reportes se materializaron en la aplicación Flutter y se documentan con capturas en la sección 4.2.2.6.
 
+::::
+
 La identidad visual utiliza el verde primario `#0B8F6B`, fondos claros y tipografía Inter. Las pantallas tienen un tamaño de referencia de 375 × 812 píxeles; los botones principales, una altura de 48 píxeles y esquinas de 12 píxeles. Se incluyen estados de confirmación, error y ausencia de información. Los datos son ficticios y las imágenes representan el diseño de la experiencia.
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Autenticación y Registro — Identity & Access Management**
 
@@ -6921,16 +7810,20 @@ La identidad visual utiliza el verde primario `#0B8F6B`, fondos claros y tipogra
 
 *Bienvenida y registro del paciente*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/iam-registro.png" alt="Bienvenida y registro del paciente" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 Presenta la bienvenida, el ingreso del DNI, la verificación de datos personales y el registro del correo, contraseña y celular. Los botones de acceso y registro se agrupan en la bienvenida. La cuenta se verifica mediante un código enviado al correo electrónico registrado. El celular se conserva como dato de contacto; no se utiliza verificación por SMS, como se observa en la [Figura 135](#figura-135).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-136"></a>
 
@@ -6938,16 +7831,20 @@ Presenta la bienvenida, el ingreso del DNI, la verificación de datos personales
 
 *Acceso y recuperación de la cuenta del paciente*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/iam-acceso-recuperacion.png" alt="Acceso y recuperación de la cuenta del paciente" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El paciente inicia sesión con su correo y contraseña. El rol de este recorrido es Paciente y no se ofrece un selector de perfiles administrativos. La recuperación envía un enlace al correo registrado, con vigencia de 15 minutos; se muestran la solicitud enviada, el enlace vencido, la nueva contraseña y los errores de acceso, como se observa en la [Figura 136](#figura-136).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Dashboard del Paciente**
 
@@ -6960,16 +7857,20 @@ El paciente inicia sesión con su correo y contraseña. El rol de este recorrido
 
 *Inicio, citas pendientes e historial del paciente*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/dashboard.png" alt="Inicio, citas pendientes e historial del paciente" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El inicio reúne las citas pendientes, el acceso al historial y la reserva de una nueva cita. La campana de notificaciones se ubica en el extremo derecho de la cabecera. Las tarjetas identifican al beneficiario, la especialidad, el profesional, la fecha y el estado de la cita. Se incluyen el filtro por fecha, el detalle de la reserva y los estados sin citas o con error de carga, como se observa en la [Figura 137](#figura-137).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Reserva de Citas**
 
@@ -6980,16 +7881,20 @@ El inicio reúne las citas pendientes, el acceso al historial y la reserva de un
 
 *Selección de especialidad, beneficiario, fecha, profesional y horario*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/reservas-seleccion.png" alt="Selección de especialidad, beneficiario, fecha, profesional y horario" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El paciente selecciona la especialidad, al titular o menor vinculado y una fecha disponible. Puede elegir primero al profesional o consultar directamente los horarios mediante la opción ubicada antes de la lista. Los horarios sin cupos se distinguen con texto y color de estado y no permiten selección, como se observa en la [Figura 138](#figura-138).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-139"></a>
 
@@ -6997,16 +7902,20 @@ El paciente selecciona la especialidad, al titular o menor vinculado y una fecha
 
 *Resumen, confirmación y estados de la reserva*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/reservas-confirmacion.png" alt="Resumen, confirmación y estados de la reserva" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El resumen permite revisar los datos antes de confirmar la cita. La reserva confirmada muestra su código identificador y los detalles de atención. Los estados alternativos contemplan cupos ocupados, cruces de horarios, falta de disponibilidad y restricciones de cancelación. Un fallo en el envío del comprobante no anula la reserva, como se observa en la [Figura 139](#figura-139).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Check-in y Atención del Paciente**
 
@@ -7018,11 +7927,13 @@ El resumen permite revisar los datos antes de confirmar la cita. La reserva conf
 
 *Registro de llegada, escaneo del QR del establecimiento, ticket y cola*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/check-in-atencion.png" alt="Registro de llegada, escaneo del QR del establecimiento, ticket y cola" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 La [Figura 140](#figura-140) conserva el recorrido del prototipo original, en el que el paciente escaneaba el QR del establecimiento. No representa el flujo implementado: ahora el paciente muestra el QR de su reserva y el personal lo escanea con Flutter o ingresa el código manualmente. El backend valida la cita y la ventana horaria antes de registrar la llegada.
@@ -7032,6 +7943,8 @@ La [Figura 140](#figura-140) conserva el recorrido del prototipo original, en el
 Después del check-in se habilitan el ticket digital y la posición en la cola, ordenada por llegada presencial. Para los menores se identifica al beneficiario y a su representante. Se muestran el llamado a consultorio, la atención finalizada, la ausencia y los errores de QR o de horario. La variante que ocultaba la posición de la cola queda fuera de este entregable.
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Configuración y Perfil del Paciente**
 
@@ -7043,16 +7956,20 @@ Después del check-in se habilitan el ticket digital y la posición en la cola, 
 
 *Configuración, datos personales y actualización del contacto*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/configuracion-perfil.png" alt="Configuración, datos personales y actualización del contacto" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El paciente consulta sus datos y actualiza su celular o correo. El nuevo correo se verifica con un código enviado a esa dirección. Para cambiar el celular, confirma la operación mediante un código enviado al correo registrado; el número se mantiene como dato de contacto. Se presentan los estados de actualización, código incorrecto o vencido y datos inválidos. La identidad verificada permanece como información de consulta, como se observa en la [Figura 141](#figura-141).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Gestión de Menores Vinculados**
 
@@ -7064,16 +7981,20 @@ El paciente consulta sus datos y actualiza su celular o correo. El nuevo correo 
 
 *Vinculación, verificación y gestión de menores a cargo*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/configuracion-menores.png" alt="Vinculación, verificación y gestión de menores a cargo" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::
+
 
 El titular consulta sus menores vinculados, registra un menor y verifica sus datos para gestionar sus citas. Se incluyen el detalle del menor, el inicio del representado, la lista vacía, las restricciones de vinculación y la confirmación de desvinculación, como se observa en la [Figura 142](#figura-142).
 
 <!-- pdf-pagebreak -->
+
+::::keep
 
 **Sección Notificaciones y Reasignación de Citas**
 
@@ -7084,11 +8005,13 @@ El titular consulta sus menores vinculados, registra un menor y verifica sus dat
 
 *Notificaciones y ofertas de reasignación de citas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/notificaciones.png" alt="Notificaciones y ofertas de reasignación de citas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 Las notificaciones informan sobre reservas, llamados y propuestas de adelanto. El paciente compara el horario actual con el ofrecido y acepta o rechaza la propuesta dentro del plazo. El rechazo, el vencimiento de la oferta o la ocupación del cupo conservan la reserva original, como se observa en la [Figura 143](#figura-143).
@@ -7096,6 +8019,8 @@ Las notificaciones informan sobre reservas, llamados y propuestas de adelanto. E
 **Archivo de diseño**
 
 [Mobile Application Mockups — SaludYa](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=2-2)
+
+::::keep
 
 **Mock-ups del personal de admisión — agenda y bloques**
 
@@ -7105,11 +8030,15 @@ Las notificaciones informan sobre reservas, llamados y propuestas de adelanto. E
 
 *Mock-ups del personal de admisión — agenda y bloques*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/personal-01.png" alt="Mock-ups del personal: inicio, especialidad, calendario, bloques y detalle" width="100%"/>
 </p>
 
 *Nota. Pantallas P01 a P10: inicio del personal, selección de especialidad, calendario operativo, bloques del día, detalle de bloque, edición, profesionales y horarios.*
+
+::::
+
+::::keep
 
 **Mock-ups del personal de admisión — atención, llegada y citas**
 
@@ -7119,15 +8048,21 @@ Las notificaciones informan sobre reservas, llamados y propuestas de adelanto. E
 
 *Mock-ups del personal de admisión — atención, llegada y citas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mockups/personal-02.png" alt="Mock-ups del personal: cola, atención, llegada, citas y pacientes con reserva" width="100%"/>
 </p>
 
 *Nota. Pantallas P11 a P20: cola presencial, paciente llamado, ausencia, registro de llegada por QR, llegada confirmada, citas canceladas y pacientes con reserva.*
 
+::::
+
+::::keep
+
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
 Los user flow diagrams describen los recorridos del paciente y del titular que gestiona citas de menores a su cargo. Se elaboraron a partir de los mock-ups corregidos y las historias de usuario del reporte, manteniendo el alcance de este entregable.
+
+::::
 
 Se presentan 15 objetivos mediante 30 diagramas. Cada objetivo incluye un **Happy Path**, correspondiente al recorrido esperado, y sus **Unhappy Paths**, con errores, restricciones y decisiones alternativas. La lectura es de izquierda a derecha: los extremos redondeados representan inicio o resultado, los rectángulos indican pantallas o acciones, los rombos muestran decisiones y las flechas enlazan los pasos.
 
@@ -7140,17 +8075,21 @@ Los recorridos de este entregable comprenden registro, acceso, recuperación, pe
 El paciente accede a Bienvenida, selecciona Registrarse e ingresa su DNI y datos personales. Tras validar su identidad, completa los datos de acceso y verifica su correo mediante el código recibido por email. El recorrido finaliza con la cuenta creada, como se observa en la [Figura 146](#figura-146).
 
 
+::::keep
+
 <a id="figura-146"></a>
 
 **Figura 146**
 
 *Registrarse como paciente — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-01-happy.png" alt="Registrarse como paciente — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7158,17 +8097,21 @@ El paciente accede a Bienvenida, selecciona Registrarse e ingresa su DNI y datos
 Se consideran datos de identidad no coincidentes, correo registrado, código incorrecto e indisponibilidad del servicio de identidad. El paciente corrige sus datos o reintenta la validación antes de crear la cuenta, como se observa en la [Figura 147](#figura-147).
 
 
+::::keep
+
 <a id="figura-147"></a>
 
 **Figura 147**
 
 *Registrarse como paciente — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-01-unhappy.png" alt="Registrarse como paciente — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 2:** Iniciar sesión como paciente.
@@ -7178,17 +8121,21 @@ Se consideran datos de identidad no coincidentes, correo registrado, código inc
 El paciente ingresa su correo y contraseña. Si la cuenta está activa y las credenciales son válidas, accede a Inicio. El recorrido corresponde exclusivamente al paciente, sin selección de perfiles administrativos, como se observa en la [Figura 148](#figura-148).
 
 
+::::keep
+
 <a id="figura-148"></a>
 
 **Figura 148**
 
 *Iniciar sesión como paciente — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-02-happy.png" alt="Iniciar sesión como paciente — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7196,17 +8143,21 @@ El paciente ingresa su correo y contraseña. Si la cuenta está activa y las cre
 Las credenciales incorrectas mantienen al paciente en el acceso. Para una cuenta inactiva se indica la consulta con admisión. El acceso se realiza por correo y contraseña, sin verificación por SMS, como se observa en la [Figura 149](#figura-149).
 
 
+::::keep
+
 <a id="figura-149"></a>
 
 **Figura 149**
 
 *Iniciar sesión como paciente — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-02-unhappy.png" alt="Iniciar sesión como paciente — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 3:** Recuperar la contraseña.
@@ -7216,17 +8167,21 @@ Las credenciales incorrectas mantienen al paciente en el acceso. Para una cuenta
 El paciente solicita la recuperación con su correo registrado. La aplicación muestra una confirmación genérica; el enlace recibido permite definir una nueva contraseña durante sus 15 minutos de vigencia, como se observa en la [Figura 150](#figura-150).
 
 
+::::keep
+
 <a id="figura-150"></a>
 
 **Figura 150**
 
 *Recuperar la contraseña — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-03-happy.png" alt="Recuperar la contraseña — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7234,17 +8189,21 @@ El paciente solicita la recuperación con su correo registrado. La aplicación m
 Se presentan enlaces vencidos o inválidos, contraseñas diferentes y pérdida de acceso al correo. Un correo no registrado recibe una respuesta genérica y no genera token. La recuperación asistida requiere verificar la identidad del paciente, como se observa en la [Figura 151](#figura-151).
 
 
+::::keep
+
 <a id="figura-151"></a>
 
 **Figura 151**
 
 *Recuperar la contraseña — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-03-unhappy.png" alt="Recuperar la contraseña — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 <!-- pdf-pagebreak -->
 
@@ -7255,17 +8214,21 @@ Se presentan enlaces vencidos o inválidos, contraseñas diferentes y pérdida d
 El titular ingresa los datos del menor y confirma su vinculación después de verificar identidad y filiación. Desde el detalle puede consultar sus citas o confirmar la desvinculación, como se observa en la [Figura 152](#figura-152).
 
 
+::::keep
+
 <a id="figura-152"></a>
 
 **Figura 152**
 
 *Vincular o desvincular a un menor — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-04-happy.png" alt="Vincular o desvincular a un menor — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7273,17 +8236,21 @@ El titular ingresa los datos del menor y confirma su vinculación después de ve
 Se representan vínculos existentes, datos o edad inválidos y cancelación de la desvinculación. Cuando se requiere revisión de tutela, el titular consulta con admisión, como se observa en la [Figura 153](#figura-153).
 
 
+::::keep
+
 <a id="figura-153"></a>
 
 **Figura 153**
 
 *Vincular o desvincular a un menor — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-04-unhappy.png" alt="Vincular o desvincular a un menor — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 5:** Actualizar el correo o celular del perfil.
@@ -7293,17 +8260,21 @@ Se representan vínculos existentes, datos o edad inválidos y cancelación de l
 El paciente consulta sus datos y modifica su correo o celular. Si cambia el correo, verifica la nueva dirección; si cambia el celular, confirma la operación con un código enviado al correo registrado. El recorrido finaliza con la actualización y su confirmación, como se observa en la [Figura 154](#figura-154).
 
 
+::::keep
+
 <a id="figura-154"></a>
 
 **Figura 154**
 
 *Actualizar el correo o celular del perfil — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-05-happy.png" alt="Actualizar el correo o celular del perfil — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7311,17 +8282,21 @@ El paciente consulta sus datos y modifica su correo o celular. Si cambia el corr
 Se consideran formatos inválidos, correo duplicado y códigos incorrectos o vencidos. El paciente corrige el dato o solicita un nuevo código por correo. Los datos de identidad permanecen de consulta, como se observa en la [Figura 155](#figura-155).
 
 
+::::keep
+
 <a id="figura-155"></a>
 
 **Figura 155**
 
 *Actualizar el correo o celular del perfil — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-05-unhappy.png" alt="Actualizar el correo o celular del perfil — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 6:** Consultar disponibilidad de citas.
@@ -7331,17 +8306,21 @@ Se consideran formatos inválidos, correo duplicado y códigos incorrectos o ven
 El paciente selecciona una especialidad y una fecha. Consulta profesionales y horarios disponibles; la alternativa de elegir por horario se encuentra antes de la lista de profesionales, como se observa en la [Figura 156](#figura-156).
 
 
+::::keep
+
 <a id="figura-156"></a>
 
 **Figura 156**
 
 *Consultar disponibilidad de citas — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-06-happy.png" alt="Consultar disponibilidad de citas — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7349,17 +8328,21 @@ El paciente selecciona una especialidad y una fecha. Consulta profesionales y ho
 Una búsqueda sin resultados permite cambiar el texto. Si no hay cupos para el día, el paciente vuelve al calendario y elige otra fecha. Los horarios sin cupos no se seleccionan, como se observa en la [Figura 157](#figura-157).
 
 
+::::keep
+
 <a id="figura-157"></a>
 
 **Figura 157**
 
 *Consultar disponibilidad de citas — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-06-unhappy.png" alt="Consultar disponibilidad de citas — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 7:** Reservar una cita y recibir confirmación.
@@ -7369,17 +8352,21 @@ Una búsqueda sin resultados permite cambiar el texto. Si no hay cupos para el d
 El titular indica el beneficiario, elige fecha, profesional y horario y revisa el resumen. Al confirmar, recibe el código de reserva y el comprobante de la cita, como se observa en la [Figura 158](#figura-158).
 
 
+::::keep
+
 <a id="figura-158"></a>
 
 **Figura 158**
 
 *Reservar una cita y recibir confirmación — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-07-happy.png" alt="Reservar una cita y recibir confirmación — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7387,17 +8374,21 @@ El titular indica el beneficiario, elige fecha, profesional y horario y revisa e
 Se contemplan un cupo tomado, una cita coincidente, cancelación de la confirmación y fallo en el envío del comprobante. Si el correo queda pendiente, la reserva continúa confirmada, como se observa en la [Figura 159](#figura-159).
 
 
+::::keep
+
 <a id="figura-159"></a>
 
 **Figura 159**
 
 *Reservar una cita y recibir confirmación — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-07-unhappy.png" alt="Reservar una cita y recibir confirmación — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 8:** Consultar citas, detalles e historial.
@@ -7407,17 +8398,21 @@ Se contemplan un cupo tomado, una cita coincidente, cancelación de la confirmac
 Desde Inicio, el paciente consulta citas pendientes o historial, aplica un filtro por fecha y abre el detalle de una cita propia o de un menor, como se observa en la [Figura 160](#figura-160).
 
 
+::::keep
+
 <a id="figura-160"></a>
 
 **Figura 160**
 
 *Consultar citas, detalles e historial — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-08-happy.png" alt="Consultar citas, detalles e historial — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7425,17 +8420,21 @@ Desde Inicio, el paciente consulta citas pendientes o historial, aplica un filtr
 Se presentan ausencia de citas, error de carga y necesidad de seleccionar al menor representado. El paciente puede reservar, reintentar la consulta o cambiar de beneficiario, como se observa en la [Figura 161](#figura-161).
 
 
+::::keep
+
 <a id="figura-161"></a>
 
 **Figura 161**
 
 *Consultar citas, detalles e historial — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-08-unhappy.png" alt="Consultar citas, detalles e historial — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 9:** Cancelar una reserva dentro del plazo.
@@ -7445,17 +8444,21 @@ Se presentan ausencia de citas, error de carga y necesidad de seleccionar al men
 El paciente abre el detalle de una reserva y solicita cancelarla. Dentro del plazo permitido, confirma la operación y consulta el estado Cancelada, como se observa en la [Figura 162](#figura-162).
 
 
+::::keep
+
 <a id="figura-162"></a>
 
 **Figura 162**
 
 *Cancelar una reserva dentro del plazo — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-09-happy.png" alt="Cancelar una reserva dentro del plazo — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7463,17 +8466,21 @@ El paciente abre el detalle de una reserva y solicita cancelarla. Dentro del pla
 Fuera del plazo, la reserva sigue activa y se indica la consulta con admisión. Si cancela la confirmación, conserva la cita. Cancelar una reserva se distingue de dejar la cola presencial, como se observa en la [Figura 163](#figura-163).
 
 
+::::keep
+
 <a id="figura-163"></a>
 
 **Figura 163**
 
 *Cancelar una reserva dentro del plazo — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-09-unhappy.png" alt="Cancelar una reserva dentro del plazo — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 10:** Responder a una oferta de adelanto.
@@ -7483,17 +8490,21 @@ Fuera del plazo, la reserva sigue activa y se indica la consulta con admisión. 
 El paciente recibe una oferta de adelanto, compara ambos horarios y acepta mientras la oferta y el cupo siguen vigentes. El nuevo horario reemplaza al anterior, como se observa en la [Figura 164](#figura-164).
 
 
+::::keep
+
 <a id="figura-164"></a>
 
 **Figura 164**
 
 *Responder a una oferta de adelanto — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-10-happy.png" alt="Responder a una oferta de adelanto — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7501,17 +8512,21 @@ El paciente recibe una oferta de adelanto, compara ambos horarios y acepta mient
 El rechazo, el vencimiento o un cupo ya tomado conservan la cita original. Cada estado permite volver a consultar la reserva actual, como se observa en la [Figura 165](#figura-165).
 
 
+::::keep
+
 <a id="figura-165"></a>
 
 **Figura 165**
 
 *Responder a una oferta de adelanto — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-10-unhappy.png" alt="Responder a una oferta de adelanto — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 11:** Registrar llegada presencial mediante QR.
@@ -7523,17 +8538,21 @@ La [Figura 166](#figura-166) ilustra un diseño anterior: el paciente escaneaba 
 *Nota de alcance:* este diagrama es un recorrido de diseño anterior a la integración de Flutter. En el flujo implementado al 02-12-2026, Kotlin muestra el QR de la **reserva**, el personal de admisión lo escanea con Flutter y el backend valida la llegada; no se ha probado que el paciente escanee un QR del local.
 
 
+::::keep
+
 <a id="figura-166"></a>
 
 **Figura 166**
 
 *Registrar llegada presencial mediante QR — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-11-happy.png" alt="Registrar llegada presencial mediante QR — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 <!-- pdf-pagebreak -->
 
@@ -7542,17 +8561,21 @@ La [Figura 166](#figura-166) ilustra un diseño anterior: el paciente escaneaba 
 Un QR inválido o una reserva inactiva impiden registrar la llegada. Una llegada anticipada requiere esperar la ventana; una llegada fuera de tolerancia registra la inasistencia y activa la liberación del cupo, como se observa en la [Figura 167](#figura-167).
 
 
+::::keep
+
 <a id="figura-167"></a>
 
 **Figura 167**
 
 *Registrar llegada presencial mediante QR — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-11-unhappy.png" alt="Registrar llegada presencial mediante QR — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 12:** Obtener el ticket digital de atención.
@@ -7562,17 +8585,21 @@ Un QR inválido o una reserva inactiva impiden registrar la llegada. Una llegada
 Después del check-in, el paciente obtiene su código de turno y consulta el ticket con los datos del beneficiario, profesional, sala y consultorio, como se observa en la [Figura 168](#figura-168).
 
 
+::::keep
+
 <a id="figura-168"></a>
 
 **Figura 168**
 
 *Obtener el ticket digital de atención — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-12-happy.png" alt="Obtener el ticket digital de atención — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7580,17 +8607,21 @@ Después del check-in, el paciente obtiene su código de turno y consulta el tic
 Sin presencia confirmada debe registrar primero la llegada. Si el turno ya finalizó o fue declarado ausente, consulta el estado correspondiente, como se observa en la [Figura 169](#figura-169).
 
 
+::::keep
+
 <a id="figura-169"></a>
 
 **Figura 169**
 
 *Obtener el ticket digital de atención — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-12-unhappy.png" alt="Obtener el ticket digital de atención — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 13:** Consultar posición o dejar la cola.
@@ -7601,17 +8632,21 @@ Sin presencia confirmada debe registrar primero la llegada. Si el turno ya final
 El paciente con check-in confirmado y turno activo consulta su posición y el total de pacientes, ordenados por llegada presencial. También puede confirmar que deja la cola, como se observa en la [Figura 170](#figura-170).
 
 
+::::keep
+
 <a id="figura-170"></a>
 
 **Figura 170**
 
 *Consultar posición o dejar la cola — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-13-happy.png" alt="Consultar posición o dejar la cola — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7619,17 +8654,21 @@ El paciente con check-in confirmado y turno activo consulta su posición y el to
 Sin check-in se solicita registrar la llegada. Un turno atendido o ausente muestra su estado final; cancelar la salida conserva al paciente en espera. No se incluye la variante de cola oculta, como se observa en la [Figura 171](#figura-171).
 
 
+::::keep
+
 <a id="figura-171"></a>
 
 **Figura 171**
 
 *Consultar posición o dejar la cola — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-13-unhappy.png" alt="Consultar posición o dejar la cola — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 14:** Recibir el llamado y acudir al consultorio.
@@ -7639,17 +8678,21 @@ Sin check-in se solicita registrar la llegada. Un turno atendido o ausente muest
 El paciente recibe el llamado, consulta el ticket y se dirige al consultorio dentro del margen establecido para su atención, como se observa en la [Figura 172](#figura-172).
 
 
+::::keep
+
 <a id="figura-172"></a>
 
 **Figura 172**
 
 *Recibir el llamado y acudir al consultorio — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-14-happy.png" alt="Recibir el llamado y acudir al consultorio — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 <!-- pdf-pagebreak -->
@@ -7658,17 +8701,21 @@ El paciente recibe el llamado, consulta el ticket y se dirige al consultorio den
 Se contemplan turno aún no llamado, vencimiento del plazo posterior al llamado y falta de respuesta. La aplicación muestra el estado y orienta al paciente sobre el siguiente paso, como se observa en la [Figura 173](#figura-173).
 
 
+::::keep
+
 <a id="figura-173"></a>
 
 **Figura 173**
 
 *Recibir el llamado y acudir al consultorio — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-14-unhappy.png" alt="Recibir el llamado y acudir al consultorio — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 - **User Goal 15:** Cerrar sesión o recuperar acceso a una sesión.
@@ -7678,17 +8725,21 @@ Se contemplan turno aún no llamado, vencimiento del plazo posterior al llamado 
 El paciente abre su perfil, solicita cerrar sesión y confirma. La aplicación finaliza la sesión y vuelve a Bienvenida, como se observa en la [Figura 174](#figura-174).
 
 
+::::keep
+
 <a id="figura-174"></a>
 
 **Figura 174**
 
 *Cerrar sesión o recuperar acceso a una sesión — recorrido esperado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-15-happy.png" alt="Cerrar sesión o recuperar acceso a una sesión — recorrido esperado" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Unhappy Paths**
@@ -7696,30 +8747,40 @@ El paciente abre su perfil, solicita cerrar sesión y confirma. La aplicación f
 Cancelar el cierre conserva la sesión activa. Una sesión expirada requiere volver a ingresar con las credenciales del paciente, como se observa en la [Figura 175](#figura-175).
 
 
+::::keep
+
 <a id="figura-175"></a>
 
 **Figura 175**
 
 *Cerrar sesión o recuperar acceso a una sesión — errores y alternativas*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/userflows/user-goal-15-unhappy.png" alt="Cerrar sesión o recuperar acceso a una sesión — errores y alternativas" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 **Archivo de diagramas**
 
 [Mobile Applications User Flow Diagrams — SaludYa](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 
+::::keep
+
 #### 3.1.4.5. Mobile Applications Prototyping
 
 En esta sección se presenta el prótotipo interactivo desarrollado en Figma para la aplicación móvil. El diseño y los flujos de navegación están alineados con la arquitectura de información y los user flow diagrams definidos.
 
+::::
+
 
 A continuación, se adjunta el enlace al video de demostración, como se observa en la [Figura 176](#figura-176).
 
+
+::::keep
 
 <a id="figura-176"></a>
 
@@ -7727,11 +8788,13 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 
 *Mobile applications prototyping*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-03/assets/mobile-application-prototyping.png" alt="Mobile applications prototyping" width="100%"/>
 </p>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::
 
 
 [Prototipo interactivo — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
@@ -7744,9 +8807,13 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 
 ## 4.1. Software Configuration Management
 
+::::keep
+
 ### 4.1.1. Software Development Environment Configuration
 
 En esta sección se especifican los productos de software que el equipo **RuwaLabs** utilizó para colaborar en el ciclo de vida de **SaludYa**, abarcando las actividades de **gestión del proyecto**, **gestión de requisitos**, **diseño UX/UI**, **desarrollo**, **despliegue** y **documentación**. Para cada producto se indica su **propósito de uso en el proyecto** y su **ruta de referencia** (cuando es software basado en modelos SaaS) o **ruta de descarga** (cuando es software que se ejecuta en el equipo de los integrantes), como se detalla en la [Tabla 59](#tabla-59).
+
+::::
 
 <a id="tabla-59"></a>
 
@@ -7786,9 +8853,13 @@ En esta sección se especifican los productos de software que el equipo **RuwaLa
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::keep
+
 ### 4.1.2. Source Code Management
 
 En esta sección se establecen los medios y el esquema de organización que el equipo **RuwaLabs** aplica para el seguimiento de modificaciones a lo largo del ciclo de vida de **SaludYa**. Como plataforma y sistema de control de versiones se utiliza **GitHub**, sobre el cual se aplica **GitFlow** como modelo de ramificación, **Conventional Commits** para los mensajes de commit y **Semantic Versioning** para nombrar las releases.
+
+::::
 
 Cada producto de la solución cuenta con su propio repositorio, como se detalla en la [Tabla 60](#tabla-60).
 
@@ -7818,11 +8889,11 @@ Para el control de versiones se adopta **GitFlow**. Sobre la rama principal `mai
 
 | Rama | Propósito | Convención / ramas utilizadas en el proyecto |
 | :--- | :--- | :--- |
-| `main` | Versión estable en producción | `main` |
-| `develop` | Rama de integración del equipo | `develop` |
-| Feature | Desarrollo de una funcionalidad o bounded context | Nombre del aspecto en kebab-case: `iam`, `booking`, `reassignment`, `arrival`, `hospitalconfig` (Web Services); `patient-reservations`, `patient-check-in`, `patient-configuration`, `patient-dashboard`, `notifications-reassignment` (Kotlin); `login`, `home`, `schedule`, `settings`, `qr`, `integration/qr-settings-nov30` (Flutter) |
-| Release | Preparación de una versión estable | `release/<MAJOR.MINOR.PATCH>` |
-| Hotfix | Corrección urgente sobre producción | `hotfix/<aspecto>` |
+| main | Versión estable en producción | main |
+| develop | Rama de integración del equipo | develop |
+| Feature | Desarrollo de una funcionalidad o bounded context | Nombre del aspecto en kebab-case: iam, booking, reassignment, arrival, hospitalconfig (Web Services); patient-reservations, patient-check-in, patient-configuration, patient-dashboard, notifications-reassignment (Kotlin); login, home, schedule, settings, qr, integration/qr-settings-nov30 (Flutter) |
+| Release | Preparación de una versión estable | release/<MAJOR.MINOR.PATCH> |
+| Hotfix | Corrección urgente sobre producción | hotfix/<aspecto> |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -7838,25 +8909,35 @@ Finalmente, los mensajes de commit siguen **Conventional Commits**, como se deta
 
 | Tipo | Uso |
 | :--- | :--- |
-| `feat` | Nueva funcionalidad |
-| `fix` | Corrección de error |
-| `docs` | Cambios en documentación |
-| `style` | Formato sin cambios de lógica |
-| `refactor` | Reestructuración sin cambiar comportamiento |
-| `test` | Añadir o modificar pruebas |
-| `chore` | Tareas de mantenimiento |
+| feat | Nueva funcionalidad |
+| fix | Corrección de error |
+| docs | Cambios en documentación |
+| style | Formato sin cambios de lógica |
+| refactor | Reestructuración sin cambiar comportamiento |
+| test | Añadir o modificar pruebas |
+| chore | Tareas de mantenimiento |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::keep
 
 ### 4.1.3. Source Code Style Guide & Conventions
 
 En esta sección se establecen las convenciones de estilo y nomenclatura que el equipo **RuwaLabs** adopta para el desarrollo de la solución **SaludYa**, compuesta por el Landing Page, las aplicaciones móviles (pacientes y personal de salud) y los servicios web. El objetivo es garantizar la legibilidad, mantenibilidad y consistencia del código a lo largo del ciclo de vida del proyecto, así como facilitar la colaboración entre los miembros del equipo.
 
+::::
+
 Todas las convenciones se aplican en **inglés** para nombres de archivos, variables, funciones, clases y comentarios, siguiendo las buenas prácticas de la industria y las guías oficiales de cada tecnología.
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 #### Landing Page
 
 El Landing Page se desarrolla con **HTML5, CSS3 y JavaScript (ES6+)**, aplicando las siguientes convenciones:
+
+::::
 
 
 <a id="tabla-63"></a>
@@ -7867,17 +8948,17 @@ El Landing Page se desarrolla con **HTML5, CSS3 y JavaScript (ES6+)**, aplicando
 
 | Elemento | Convención | Ejemplo |
 |:---|:---|:---|
-| Archivos HTML | kebab-case | `index.html` |
-| Archivos CSS | kebab-case | `styles.css`, `responsive.css` |
-| Archivos JS | kebab-case | `i18n.js`, `main.js` |
-| Carpetas | kebab-case | `assets/css/`, `assets/img/`, `assets/locales/` |
-| Variables CSS | kebab-case con prefijo `--` | `--color-primary`, `--space-4` |
-| Clases CSS | BEM simplificado (bloque__elemento--modificador) | `.hero__title`, `.card--active` |
-| IDs HTML | kebab-case | `#primary-nav`, `#hero-title` |
-| Variables JS | camelCase | `currentLang`, `headerHeight` |
-| Constantes JS | UPPER_SNAKE_CASE | `DEFAULT_LANG`, `STORAGE_KEY` |
-| Funciones JS | camelCase | `detectInitialLang()`, `applyTranslations()` |
-| Atributos `data-*` | kebab-case | `data-i18n`, `data-i18n-attr`, `data-lang` |
+| Archivos HTML | kebab-case | index.html |
+| Archivos CSS | kebab-case | styles.css, responsive.css |
+| Archivos JS | kebab-case | i18n.js, main.js |
+| Carpetas | kebab-case | assets/css/, assets/img/, assets/locales/ |
+| Variables CSS | kebab-case con prefijo -- | --color-primary, --space-4 |
+| Clases CSS | BEM simplificado (bloque__elemento--modificador) | .hero__title, .card--active |
+| IDs HTML | kebab-case | #primary-nav, #hero-title |
+| Variables JS | camelCase | currentLang, headerHeight |
+| Constantes JS | UPPER_SNAKE_CASE | DEFAULT_LANG, STORAGE_KEY |
+| Funciones JS | camelCase | detectInitialLang(), applyTranslations() |
+| Atributos data-* | kebab-case | data-i18n, data-i18n-attr, data-lang |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -7894,9 +8975,13 @@ Se adoptan las guías **Google HTML/CSS Style Guide** y **HTML Style Guide and C
 - Separación de responsabilidades: estructura (HTML), presentación (CSS) y comportamiento (JS).
 - Uso de `aria-*` y roles semánticos para accesibilidad.
 
+::::keep
+
 #### Aplicación del paciente (Kotlin)
 
 La aplicación del paciente se desarrolla con **Kotlin** (Android nativo y Jetpack Compose), mientras que la aplicación del personal de admisión se desarrolla con **Flutter** y **Dart**. Ambas siguen las convenciones oficiales de su lenguaje y una organización por funcionalidades.
+
+::::
 
 
 <a id="tabla-64"></a>
@@ -7907,15 +8992,15 @@ La aplicación del paciente se desarrolla con **Kotlin** (Android nativo y Jetpa
 
 | Elemento | Convención | Ejemplo |
 |:---|:---|:---|
-| Clases | PascalCase | `AppointmentRepository`, `PatientViewModel` |
-| Interfaces | PascalCase con prefijo descriptivo | `AppointmentRepository` |
-| Funciones | camelCase | `getAvailableSlots()` |
-| Variables | camelCase | `availableSlots`, `patientId` |
-| Constantes | UPPER_SNAKE_CASE | `MAX_WAITING_LIST_SIZE` |
-| Paquetes | minúsculas separadas por punto | `pe.edu.upc.saludya.appointments` |
-| Archivos Kotlin | PascalCase | `AppointmentViewModel.kt` |
-| Recursos XML | snake_case | `activity_main.xml`, `ic_check_in.xml` |
-| Strings | snake_case | `app_name`, `btn_reserve` |
+| Clases | PascalCase | AppointmentRepository, PatientViewModel |
+| Interfaces | PascalCase con prefijo descriptivo | AppointmentRepository |
+| Funciones | camelCase | getAvailableSlots() |
+| Variables | camelCase | availableSlots, patientId |
+| Constantes | UPPER_SNAKE_CASE | MAX_WAITING_LIST_SIZE |
+| Paquetes | minúsculas separadas por punto | pe.edu.upc.saludya.appointments |
+| Archivos Kotlin | PascalCase | AppointmentViewModel.kt |
+| Recursos XML | snake_case | activity_main.xml, ic_check_in.xml |
+| Strings | snake_case | app_name, btn_reserve |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -7932,9 +9017,13 @@ Se adoptan las guías **Android Kotlin Style Guide** y **Kotlin Coding Conventio
 - Nomenclatura en inglés para todos los identificadores.
 - Comentarios KDoc para clases y funciones públicas.
 
+::::keep
+
 ##### Aplicación del personal de admisión (Flutter/Dart)
 
 La aplicación del personal se organiza por funcionalidades (`features`) y separa presentación, aplicación, dominio e infraestructura. Se aplican las convenciones oficiales de Dart y Flutter, además de las reglas de `flutter_lints` declaradas en `analysis_options.yaml`:
+
+::::
 
 - **Estructura:** `lib/features/<feature>/{presentation,application,domain,infrastructure}` y `lib/core/` para tema, configuración, inyección de dependencias y utilidades.
 - **Archivos:** `snake_case` (`home_page.dart`, `attendance_page.dart`, `operations_repository_impl.dart`).
@@ -7950,9 +9039,15 @@ La aplicación del personal se organiza por funcionalidades (`features`) y separ
 - **Nomenclatura:** identificadores y comentarios en inglés; los textos de interfaz se mantienen en español y se externalizan para su futura internacionalización.
 - **Formato y análisis:** `dart format .` y `flutter analyze` antes de cada pull request.
 
+<!-- pdf-pagebreak -->
+
+::::keep
+
 #### Servicios web
 
 Los servicios web se desarrollan con **Spring Boot** (Java) y **OpenAPI Specification** para la documentación, siguiendo las convenciones oficiales:
+
+::::
 
 
 <a id="tabla-65"></a>
@@ -7963,15 +9058,15 @@ Los servicios web se desarrollan con **Spring Boot** (Java) y **OpenAPI Specific
 
 | Elemento | Convención | Ejemplo |
 |:---|:---|:---|
-| Clases | PascalCase | `AppointmentController`, `PatientService` |
-| Métodos | camelCase | `createAppointment()`, `findPatientById()` |
-| Variables | camelCase | `appointmentId`, `patientName` |
-| Constantes | UPPER_SNAKE_CASE | `MAX_APPOINTMENTS_PER_DAY` |
-| Paquetes | minúsculas separadas por punto | `pe.edu.upc.saludya.appointments` |
-| Endpoints REST | kebab-case en plural | `/api/v1/appointments`, `/api/v1/patients` |
-| Archivos `.feature` (Gherkin) | kebab-case | `reserve-appointment.feature` |
-| Tablas de base de datos | snake_case en plural | `appointments`, `patients` |
-| Columnas de base de datos | snake_case | `created_at`, `patient_id` |
+| Clases | PascalCase | AppointmentController, PatientService |
+| Métodos | camelCase | createAppointment(), findPatientById() |
+| Variables | camelCase | appointmentId, patientName |
+| Constantes | UPPER_SNAKE_CASE | MAX_APPOINTMENTS_PER_DAY |
+| Paquetes | minúsculas separadas por punto | pe.edu.upc.saludya.appointments |
+| Endpoints REST | kebab-case en plural | /api/v1/appointments, /api/v1/patients |
+| Archivos .feature (Gherkin) | kebab-case | reserve-appointment.feature |
+| Tablas de base de datos | snake_case en plural | appointments, patients |
+| Columnas de base de datos | snake_case | created_at, patient_id |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -7986,13 +9081,21 @@ Se adoptan las guías **Google Java Style Guide**, **Spring Boot Features** y **
 - Documentación de endpoints con **OpenAPI** y **Swagger UI**.
 - Criterios de aceptación en **Gherkin** con estructura Given-When-Then.
 
+::::keep
+
 ### 4.1.4. Software Deployment Configuration
 
 En esta sección se describe la configuración de despliegue de la solución **SaludYa**, incluyendo los pasos necesarios para publicar cada uno de los productos digitales que la componen: el Landing Page, las aplicaciones móviles (pacientes y personal de salud) y los servicios web. Asimismo, se presenta el **Deployment Diagram** del modelo C4, que ilustra la distribución física de los componentes de software sobre la infraestructura de hardware y servicios en la nube.
 
+::::
+
+::::keep
+
 #### Landing Page
 
 El Landing Page se despliega como un sitio estático alojado en **GitHub Pages**, aprovechando la integración directa con el repositorio de GitHub del equipo.
+
+::::
 
 
 <a id="tabla-66"></a>
@@ -8003,12 +9106,12 @@ El Landing Page se despliega como un sitio estático alojado en **GitHub Pages**
 
 | Paso | Acción |
 |:---|:---|
-| 1 | Asegurar que el archivo `index.html` se encuentre en la raíz del repositorio `saludya-landing` |
+| 1 | Asegurar que el archivo index.html se encuentre en la raíz del repositorio saludya-landing |
 | 2 | Acceder a **Settings → Pages** en el repositorio de GitHub |
-| 3 | Seleccionar la rama `main` y la carpeta `/ (root)` como fuente |
+| 3 | Seleccionar la rama main y la carpeta / (root) como fuente |
 | 4 | Guardar la configuración y esperar la publicación |
-| 5 | Verificar el despliegue en la URL generada: `https://ruwalabs.github.io/saludya-landing/` |
-| 6 | (Opcional) Configurar un dominio personalizado `saludya.pe` mediante registros CNAME |
+| 5 | Verificar el despliegue en la URL generada: https://ruwalabs.github.io/saludya-landing/ |
+| 6 | (Opcional) Configurar un dominio personalizado saludya.pe mediante registros CNAME |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -8016,9 +9119,13 @@ El Landing Page se despliega como un sitio estático alojado en **GitHub Pages**
 
 **Tecnologías involucradas:** HTML5, CSS3, JavaScript (ES6+), Font Awesome 6.5.2, como se detalla en la [Tabla 66](#tabla-66).
 
+::::keep
+
 #### Aplicaciones móviles
 
 Las aplicaciones móviles se distribuyen mediante **Firebase App Distribution** para las pruebas con usuarios de validación, y se publican en **Google Play Store** y **App Store** para la versión final.
+
+::::
 
 
 <a id="tabla-67"></a>
@@ -8042,9 +9149,13 @@ Las aplicaciones móviles se distribuyen mediante **Firebase App Distribution** 
 
 **Tecnologías involucradas:** Kotlin y Android Studio para la aplicación del paciente; Flutter, Dart y JDK 21 para la aplicación del personal; Firebase App Distribution para la distribución de los APK de prueba, como se detalla en la [Tabla 67](#tabla-67).
 
+::::keep
+
 #### Servicios web
 
 Los servicios web se despliegan en **AWS EC2**, con base de datos **PostgreSQL** desplegada en la misma infraestructura.
+
+::::
 
 
 <a id="tabla-68"></a>
@@ -8056,12 +9167,12 @@ Los servicios web se despliegan en **AWS EC2**, con base de datos **PostgreSQL**
 | Paso | Acción |
 |:---|:---|
 | 1 | Crear una cuenta en **AWS** y aprovisionar una instancia **EC2** |
-| 2 | Conectar el repositorio de GitHub del backend (`backend-saludya`) |
+| 2 | Conectar el repositorio de GitHub del backend (backend-saludya) |
 | 3 | Configurar las variables de entorno (credenciales de base de datos, claves JWT, etc.) |
 | 4 | Instalar y configurar la base de datos PostgreSQL en la instancia EC2 |
-| 5 | Configurar el comando de build y el comando de inicio (`./mvnw spring-boot:run` o `java -jar app.jar`) |
+| 5 | Configurar el comando de build y el comando de inicio (./mvnw spring-boot:run o java -jar app.jar) |
 | 6 | Desplegar y verificar la URL pública del servicio |
-| 7 | Acceder a la documentación OpenAPI en `/swagger-ui/index.html` |
+| 7 | Acceder a la documentación OpenAPI en /swagger-ui/index.html |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -8069,9 +9180,13 @@ Los servicios web se despliegan en **AWS EC2**, con base de datos **PostgreSQL**
 
 **Tecnologías involucradas:** Spring Boot, Java, PostgreSQL, OpenAPI, Swagger UI, AWS EC2, como se detalla en la [Tabla 68](#tabla-68).
 
+::::keep
+
 #### Deployment Diagram (C4 Model)
 
 El **Deployment Diagram** ilustra la distribución física de los componentes de SaludYa sobre la infraestructura de hardware y servicios en la nube, como se detalla en la [Tabla 69](#tabla-69):
+
+::::
 
 
 <a id="tabla-69"></a>
@@ -8110,9 +9225,13 @@ El **Deployment Diagram** ilustra la distribución física de los componentes de
 
 ### 4.2.1. Sprint 1
 
+::::keep
+
 #### 4.2.1.1. Sprint Planning 1
 
 A continuación se presentan los aspectos principales de la reunión de planificación del Sprint 1 de **SaludYa**. En esta reunión el equipo **RuwaLabs** definió el Sprint Goal, el alcance de user stories enfocado en el paciente y la capacidad de trabajo del primer sprint, como se detalla en la [Tabla 70](#tabla-70).
+
+::::
 
 <a id="tabla-70"></a>
 
@@ -8167,9 +9286,13 @@ El alcance del Sprint 1 se compone de las user stories orientadas al paciente y 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::keep
+
 #### 4.2.1.2. Aspect Leaders and Collaborators
 
 En el Sprint 1 el equipo organizó el trabajo en función de los productos y bounded contexts incluidos en el alcance: el **Landing Page** y la aplicación móvil del paciente, compuesta por **Identity & Access Management (IAM)**, **Appointments & Booking**, **Dynamic Waitlist & Reassignment**, **Arrival & QR Check-in** y **Hospital Operations & Configuration**, junto con los servicios web que los soportan. La siguiente matriz LACX (Leadership-and-Collaboration Matrix) indica, para cada aspecto, quién asume el rol de **líder (L)** y quién de **colaborador (C)**, como se detalla en la [Tabla 72](#tabla-72). Esta organización guarda relación con la posterior asignación de tasks en el Sprint Backlog.
+
+::::
 
 <a id="tabla-72"></a>
 
@@ -8187,11 +9310,17 @@ En el Sprint 1 el equipo organizó el trabajo en función de los productos y bou
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. L = Leader, C = Collaborator.*
 
+::::keep
+
 #### 4.2.1.3. Sprint Backlog 1
 
 El Sprint 1 tiene como objetivo habilitar el registro, la reserva y el seguimiento de las citas del paciente en la aplicación móvil, así como publicar el Landing Page con la propuesta de valor de SaludYa. Para su gestión, el equipo utilizó **Jira** como herramienta de control; el tablero del backlog del proyecto se puede revisar en el siguiente enlace y en la [Figura 177](#figura-177).
 
+::::
+
 - Link Jira: https://ruwalabs-salud-ya.atlassian.net/
+
+::::keep
 
 <a id="figura-177"></a>
 
@@ -8199,9 +9328,11 @@ El Sprint 1 tiene como objetivo habilitar el registro, la reserva y el seguimien
 
 *Backlog del proyecto SaludYa en Jira*
 
-<img src="assets/execution/sprint-1/jira-backlog.png" alt="Backlog del proyecto SaludYa en Jira" width="100%"/>
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/jira-backlog.png" alt="Backlog del proyecto SaludYa en Jira" width="100%"/></p>
 
 *Nota. Captura del tablero Backlog del proyecto SaludYa en Jira.*
+
+::::
 
 A partir de las user stories comprometidas, el equipo descompuso el trabajo en las siguientes tasks (work-items), con su estimación en horas, responsable y estado, como se detalla en la [Tabla 73](#tabla-73).
 
@@ -8272,9 +9403,13 @@ A partir de las user stories comprometidas, el equipo descompuso el trabajo en l
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. El estado de las tasks corresponde al avance real del Sprint 1.*
 
+::::keep
+
 #### 4.2.1.4. Development Evidence for Sprint Review
 
 Durante el Sprint 1 se avanzó en la implementación del backend, la aplicación móvil para pacientes y la landing page de SaludYa. El trabajo se distribuyó en ramas por funcionalidad, con commits que registran la construcción de los módulos y sus ajustes de integración.
+
+::::
 
 En el backend, desarrollado con Java y Spring Boot, se implementaron las API de identidad y acceso, las reservas y la configuración operativa. La rama `develop` incorpora la integración de IAM con el registro de llegada, los ajustes de reasignación según la tolerancia de check-in y la verificación por correo mediante SMTP. Este último cambio reemplaza el envío de códigos por SMS. También se registraron avances en la recuperación de cuenta y la configuración de despliegue en AWS EC2.
 
@@ -8288,39 +9423,47 @@ La landing page reúne la presentación del producto y recibió ajustes en la im
 
 *Commits de implementación de SaludYa para la revisión del Sprint 1*
 
+:::table{widths="14.375%,18.750%,10.000%,43.750%,13.125%"}
+
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 |:---|:---|:---|:---|:---|
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `iam` | [d6101f67c169deea633099c9c4995b2396e156aa](https://github.com/RuwaLabs/backend-saludya/commit/d6101f67c169deea633099c9c4995b2396e156aa) | feat(iam): expose authorized REST APIs and context facade | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `booking` | [f5823addf79daa1c7bbd51820a0052df428a21ed](https://github.com/RuwaLabs/backend-saludya/commit/f5823addf79daa1c7bbd51820a0052df428a21ed) | feat: Booking DDD Complete | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `reassignment` | [d4daffc364ace3799c677c91c16b51b61f29e8e4](https://github.com/RuwaLabs/backend-saludya/commit/d4daffc364ace3799c677c91c16b51b61f29e8e4) | feat: ddd without acl impl | 26/09/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `hospitalconfig` | [89934b6cd4f503e9b406cfc58ce2762f17f63d19](https://github.com/RuwaLabs/backend-saludya/commit/89934b6cd4f503e9b406cfc58ce2762f17f63d19) | feat(config): add configuration rest controller | 26/09/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [4fb041aac3b5912de3a32eac353fedc3b9947efe](https://github.com/RuwaLabs/backend-saludya/commit/4fb041aac3b5912de3a32eac353fedc3b9947efe) | feat: integrate IAM and Arrival with cross-context ACLs; complete patient/admin flows | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [89c4529678231739c7ec2f1e5199a7fc3c7d54ab](https://github.com/RuwaLabs/backend-saludya/commit/89c4529678231739c7ec2f1e5199a7fc3c7d54ab) | feat: reassignment arrival by slot check-in tolerance and fix chain candidate selection | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [8965e195d438b3c658b2ededa38bb76021b3e8ed](https://github.com/RuwaLabs/backend-saludya/commit/8965e195d438b3c658b2ededa38bb76021b3e8ed) | fix: auth smtp done, sms removed, flow reworked | 06/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [50e5453fe97c7f48229455812255f9ffed194bd4](https://github.com/RuwaLabs/backend-saludya/commit/50e5453fe97c7f48229455812255f9ffed194bd4) | feat: recovery account audition | 06/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [6a747f8b711abe3e697877f6ef362725e13de83f](https://github.com/RuwaLabs/backend-saludya/commit/6a747f8b711abe3e697877f6ef362725e13de83f) | chore: add Render deployment | 06/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [ca1cb00eceb91035cf759530d02c4d30b6ad8398](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/ca1cb00eceb91035cf759530d02c4d30b6ad8398) | feat(iam): add recovery screens and session confirmation flows | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [9c5a3199d760155e0f2bbb52588253cf49c38ae6](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/9c5a3199d760155e0f2bbb52588253cf49c38ae6) | feat(iam): validate recovery links and reset patient passwords | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [71074b8f6a4328ec18753c76f97beb2c2b1ec7ca](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/71074b8f6a4328ec18753c76f97beb2c2b1ec7ca) | feat(iam): register assisted account recovery requests | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-reservations` | [a91f61d5996836674e200ea6d181233f87bbd1de](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/a91f61d5996836674e200ea6d181233f87bbd1de) | feat(patient-reservations): add domain, use cases and REST infrastructure | 06/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-reservations` | [10161af7987f2c04f8879d5c9577e667575f4991](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/10161af7987f2c04f8879d5c9577e667575f4991) | feat(patient-reservations): alinear presentacion con patrones del proyecto | 09/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-check-in` | [a07e6693820126151bc35a96a0109aaecbbfb036](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/a07e6693820126151bc35a96a0109aaecbbfb036) | feat(CheckIn): add Reservation QR code Lookup, Digital Service Ticket Inquiry, Service Queue, Call to the Consulting Room | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-check-in` | [93f0b140cf2af30ef0257d7f58ba89620494a8e5](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/93f0b140cf2af30ef0257d7f58ba89620494a8e5) | fix(checkin): update us qr code, ticket, attention queue | 09/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [c52be13f80184c69761f8471499056cedd29997a](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/c52be13f80184c69761f8471499056cedd29997a) | feat(configuration): validate minor identity against admission records | 06/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [8cd77e9d6a86af270b1cf71945069eb2819ca412](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/8cd77e9d6a86af270b1cf71945069eb2819ca412) | feat(configuration): add confirm dialog and unlink flow to linked minor | 06/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-dashboard` | [b0a5ab82c4aae6a7ba8ce5a5e6730db90c72fd11](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b0a5ab82c4aae6a7ba8ce5a5e6730db90c72fd11) | feat(designsystem): add BottomNavigationBar and bottom nav icons | 04/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `notifications-reassignment` | [e4edf27e77712c18bb9a2c521764654ac9a172a4](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/e4edf27e77712c18bb9a2c521764654ac9a172a4) | feat: ui composables done, presentation almost done. Dashboard needs other bounded contexts | 09/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `develop` | [8b721c467ba0c0e0c854bf45210a16e465c93488](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/8b721c467ba0c0e0c854bf45210a16e465c93488) | feat(main): custom tab indicator covering icon and label | 09/10/2026 |
-| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | `main` | [28d248984503e0e8f18fa50ea1d00ea1bc05959b](https://github.com/RuwaLabs/saludya-landing/commit/28d248984503e0e8f18fa50ea1d00ea1bc05959b) | chore: initial commit - SaludYa landing page | 28/09/2026 |
-| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | `main` | [4c1a8378572855facb6d824d2755e21adceaa909](https://github.com/RuwaLabs/saludya-landing/commit/4c1a8378572855facb6d824d2755e21adceaa909) | feat(hero): update hero img with best practices | 28/09/2026 |
-| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | `main` | [e722cfdec71da9c8db4bee9d561988928ba72cce](https://github.com/RuwaLabs/saludya-landing/commit/e722cfdec71da9c8db4bee9d561988928ba72cce) | ci: add GitHub Pages deployment workflow | 03/10/2026 |
-| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | `main` | [d90b6f674b999ef94eba3b2b920cb9cf59622049](https://github.com/RuwaLabs/saludya-landing/commit/d90b6f674b999ef94eba3b2b920cb9cf59622049) | feat: default videos updated | 09/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | iam | [d6101f67c169deea633099c9c4995b2396e156aa](https://github.com/RuwaLabs/backend-saludya/commit/d6101f67c169deea633099c9c4995b2396e156aa) | feat(iam): expose authorized REST APIs and context facade | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | booking | [f5823addf79daa1c7bbd51820a0052df428a21ed](https://github.com/RuwaLabs/backend-saludya/commit/f5823addf79daa1c7bbd51820a0052df428a21ed) | feat: Booking DDD Complete | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | reassignment | [d4daffc364ace3799c677c91c16b51b61f29e8e4](https://github.com/RuwaLabs/backend-saludya/commit/d4daffc364ace3799c677c91c16b51b61f29e8e4) | feat: ddd without acl impl | 26/09/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | hospitalconfig | [89934b6cd4f503e9b406cfc58ce2762f17f63d19](https://github.com/RuwaLabs/backend-saludya/commit/89934b6cd4f503e9b406cfc58ce2762f17f63d19) | feat(config): add configuration rest controller | 26/09/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [4fb041aac3b5912de3a32eac353fedc3b9947efe](https://github.com/RuwaLabs/backend-saludya/commit/4fb041aac3b5912de3a32eac353fedc3b9947efe) | feat: integrate IAM and Arrival with cross-context ACLs; complete patient/admin flows | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [89c4529678231739c7ec2f1e5199a7fc3c7d54ab](https://github.com/RuwaLabs/backend-saludya/commit/89c4529678231739c7ec2f1e5199a7fc3c7d54ab) | feat: reassignment arrival by slot check-in tolerance and fix chain candidate selection | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [8965e195d438b3c658b2ededa38bb76021b3e8ed](https://github.com/RuwaLabs/backend-saludya/commit/8965e195d438b3c658b2ededa38bb76021b3e8ed) | fix: auth smtp done, sms removed, flow reworked | 06/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [50e5453fe97c7f48229455812255f9ffed194bd4](https://github.com/RuwaLabs/backend-saludya/commit/50e5453fe97c7f48229455812255f9ffed194bd4) | feat: recovery account audition | 06/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [6a747f8b711abe3e697877f6ef362725e13de83f](https://github.com/RuwaLabs/backend-saludya/commit/6a747f8b711abe3e697877f6ef362725e13de83f) | chore: add Render deployment | 06/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [ca1cb00eceb91035cf759530d02c4d30b6ad8398](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/ca1cb00eceb91035cf759530d02c4d30b6ad8398) | feat(iam): add recovery screens and session confirmation flows | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [9c5a3199d760155e0f2bbb52588253cf49c38ae6](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/9c5a3199d760155e0f2bbb52588253cf49c38ae6) | feat(iam): validate recovery links and reset patient passwords | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [71074b8f6a4328ec18753c76f97beb2c2b1ec7ca](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/71074b8f6a4328ec18753c76f97beb2c2b1ec7ca) | feat(iam): register assisted account recovery requests | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-reservations | [a91f61d5996836674e200ea6d181233f87bbd1de](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/a91f61d5996836674e200ea6d181233f87bbd1de) | feat(patient-reservations): add domain, use cases and REST infrastructure | 06/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-reservations | [10161af7987f2c04f8879d5c9577e667575f4991](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/10161af7987f2c04f8879d5c9577e667575f4991) | feat(patient-reservations): alinear presentacion con patrones del proyecto | 09/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-check-in | [a07e6693820126151bc35a96a0109aaecbbfb036](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/a07e6693820126151bc35a96a0109aaecbbfb036) | feat(CheckIn): add Reservation QR code Lookup, Digital Service Ticket Inquiry, Service Queue, Call to the Consulting Room | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-check-in | [93f0b140cf2af30ef0257d7f58ba89620494a8e5](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/93f0b140cf2af30ef0257d7f58ba89620494a8e5) | fix(checkin): update us qr code, ticket, attention queue | 09/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [c52be13f80184c69761f8471499056cedd29997a](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/c52be13f80184c69761f8471499056cedd29997a) | feat(configuration): validate minor identity against admission records | 06/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [8cd77e9d6a86af270b1cf71945069eb2819ca412](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/8cd77e9d6a86af270b1cf71945069eb2819ca412) | feat(configuration): add confirm dialog and unlink flow to linked minor | 06/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-dashboard | [b0a5ab82c4aae6a7ba8ce5a5e6730db90c72fd11](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b0a5ab82c4aae6a7ba8ce5a5e6730db90c72fd11) | feat(designsystem): add BottomNavigationBar and bottom nav icons | 04/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | notifications-reassignment | [e4edf27e77712c18bb9a2c521764654ac9a172a4](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/e4edf27e77712c18bb9a2c521764654ac9a172a4) | feat: ui composables done, presentation almost done. Dashboard needs other bounded contexts | 09/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | develop | [8b721c467ba0c0e0c854bf45210a16e465c93488](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/8b721c467ba0c0e0c854bf45210a16e465c93488) | feat(main): custom tab indicator covering icon and label | 09/10/2026 |
+| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | main | [28d248984503e0e8f18fa50ea1d00ea1bc05959b](https://github.com/RuwaLabs/saludya-landing/commit/28d248984503e0e8f18fa50ea1d00ea1bc05959b) | chore: initial commit - SaludYa landing page | 28/09/2026 |
+| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | main | [4c1a8378572855facb6d824d2755e21adceaa909](https://github.com/RuwaLabs/saludya-landing/commit/4c1a8378572855facb6d824d2755e21adceaa909) | feat(hero): update hero img with best practices | 28/09/2026 |
+| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | main | [e722cfdec71da9c8db4bee9d561988928ba72cce](https://github.com/RuwaLabs/saludya-landing/commit/e722cfdec71da9c8db4bee9d561988928ba72cce) | ci: add GitHub Pages deployment workflow | 03/10/2026 |
+| [RuwaLabs/saludya-landing](https://github.com/RuwaLabs/saludya-landing) | main | [d90b6f674b999ef94eba3b2b920cb9cf59622049](https://github.com/RuwaLabs/saludya-landing/commit/d90b6f674b999ef94eba3b2b920cb9cf59622049) | feat: default videos updated | 09/10/2026 |
+
+:::
 
 *Nota. Elaboración del equipo RuwaLabs a partir del historial de Git de los repositorios de SaludYa, consultado el 9 de octubre de 2026. Los mensajes se conservan tal como fueron registrados y las fechas corresponden a la fecha de commit. La columna Branch identifica una rama que contiene el commit; no atribuye su creación original a esa rama. Se presentan commits representativos de implementación, sin incluir los commits de edición del reporte.*
+
+::::keep
 
 #### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
 Las pruebas del Sprint 1 verifican las reglas de identidad y acceso, los servicios REST y la protección de los recursos del paciente. En el backend de SaludYa se utiliza JUnit Jupiter con AssertJ para comprobar los componentes de seguridad y validación. Las pruebas de integración emplean Spring Boot Test y MockMvc para ejecutar solicitudes a los endpoints, revisar sus respuestas y comprobar los cambios en la persistencia con el perfil `test`.
+
+::::
 
 La suite de IAM cubre el registro, la verificación por correo, el inicio de sesión, la recuperación de contraseña, el cierre y la expiración de sesión, y la vinculación de menores. Incluye casos de datos inválidos, correos duplicados, credenciales incorrectas, enlaces vencidos y acceso a información de otro paciente. La protección de recursos también se verifica para reservas, check-in y propuestas de reasignación.
 
@@ -8338,15 +9481,19 @@ Repositorio de pruebas Android: [RuwaLabs/frontend-kotlin-saludya](https://githu
 
 *Commits relacionados con la suite de pruebas del Sprint 1*
 
+:::table{widths="14.375%,18.750%,10.000%,43.750%,13.125%"}
+
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 |:---|:---|:---|:---|:---|
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `iam` | [38265f3ed2efd7b08c5dd8e28bfcd47b458a85e2](https://github.com/RuwaLabs/backend-saludya/commit/38265f3ed2efd7b08c5dd8e28bfcd47b458a85e2) | test(iam): cover report scenarios on H2 and PostgreSQL | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [4fb041aac3b5912de3a32eac353fedc3b9947efe](https://github.com/RuwaLabs/backend-saludya/commit/4fb041aac3b5912de3a32eac353fedc3b9947efe) | feat: integrate IAM and Arrival with cross-context ACLs; complete patient/admin flows | 03/10/2026 |
-| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | `develop` | [8965e195d438b3c658b2ededa38bb76021b3e8ed](https://github.com/RuwaLabs/backend-saludya/commit/8965e195d438b3c658b2ededa38bb76021b3e8ed) | fix: auth smtp done, sms removed, flow reworked | 06/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [0c6ffdd50e27eafe346187c75956185f9f49766d](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/0c6ffdd50e27eafe346187c75956185f9f49766d) | feat(iam): validate patient registration credentials | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [9c5a3199d760155e0f2bbb52588253cf49c38ae6](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/9c5a3199d760155e0f2bbb52588253cf49c38ae6) | feat(iam): validate recovery links and reset patient passwords | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [71074b8f6a4328ec18753c76f97beb2c2b1ec7ca](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/71074b8f6a4328ec18753c76f97beb2c2b1ec7ca) | feat(iam): register assisted account recovery requests | 07/10/2026 |
-| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `iam` | [ca1cb00eceb91035cf759530d02c4d30b6ad8398](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/ca1cb00eceb91035cf759530d02c4d30b6ad8398) | feat(iam): add recovery screens and session confirmation flows | 07/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | iam | [38265f3ed2efd7b08c5dd8e28bfcd47b458a85e2](https://github.com/RuwaLabs/backend-saludya/commit/38265f3ed2efd7b08c5dd8e28bfcd47b458a85e2) | test(iam): cover report scenarios on H2 and PostgreSQL | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [4fb041aac3b5912de3a32eac353fedc3b9947efe](https://github.com/RuwaLabs/backend-saludya/commit/4fb041aac3b5912de3a32eac353fedc3b9947efe) | feat: integrate IAM and Arrival with cross-context ACLs; complete patient/admin flows | 03/10/2026 |
+| [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya) | develop | [8965e195d438b3c658b2ededa38bb76021b3e8ed](https://github.com/RuwaLabs/backend-saludya/commit/8965e195d438b3c658b2ededa38bb76021b3e8ed) | fix: auth smtp done, sms removed, flow reworked | 06/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [0c6ffdd50e27eafe346187c75956185f9f49766d](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/0c6ffdd50e27eafe346187c75956185f9f49766d) | feat(iam): validate patient registration credentials | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [9c5a3199d760155e0f2bbb52588253cf49c38ae6](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/9c5a3199d760155e0f2bbb52588253cf49c38ae6) | feat(iam): validate recovery links and reset patient passwords | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [71074b8f6a4328ec18753c76f97beb2c2b1ec7ca](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/71074b8f6a4328ec18753c76f97beb2c2b1ec7ca) | feat(iam): register assisted account recovery requests | 07/10/2026 |
+| [RuwaLabs/frontend-kotlin-saludya](https://github.com/RuwaLabs/frontend-kotlin-saludya) | iam | [ca1cb00eceb91035cf759530d02c4d30b6ad8398](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/ca1cb00eceb91035cf759530d02c4d30b6ad8398) | feat(iam): add recovery screens and session confirmation flows | 07/10/2026 |
+
+:::
 
 *Nota. Elaboración del equipo RuwaLabs a partir del historial de Git, consultado el 9 de octubre de 2026. Se verificaron los archivos de prueba modificados por cada commit. Los mensajes y fechas se conservan del repositorio; la rama indicada contiene el commit. Esta sección presenta la suite implementada; las capturas de los componentes publicados y las referencias visuales de la aplicación se presentan en el apartado 4.2.1.6.*
 
@@ -8364,29 +9511,43 @@ Los archivos de prueba y su alcance se organizan por componente y tipo de testin
 | Backend IAM | Integración REST y persistencia | [IamIntegrationTests.java](https://github.com/RuwaLabs/backend-saludya/blob/develop/saludya/src/test/java/com/ruwalabs/saludya/iam/IamIntegrationTests.java) | Registro y acceso (US-01 a US-04), menores (US-15 y US-17 a US-19), contacto (US-27), recuperación (US-23 a US-25) y sesión (US-28 y US-29). |
 | Backend, recursos del paciente | Integración y autorización | [ResourceOwnershipSecurityTests.java](https://github.com/RuwaLabs/backend-saludya/blob/develop/saludya/src/test/java/com/ruwalabs/saludya/security/ResourceOwnershipSecurityTests.java) | Impedir consultas o acciones sobre reservas, check-in y ofertas de reasignación de otro paciente; rechazo de QR sin reserva válida. |
 | Backend IAM | Especificación de aceptación en Gherkin | [iam.feature](https://github.com/RuwaLabs/backend-saludya/blob/develop/saludya/src/test/resources/features/iam.feature) | Escenarios Given/When/Then de registro, menores, recuperación y permisos; cobertura ejecutable en JUnit. |
-| Android IAM | Unitarias de validación y estado | [Pruebas JVM de IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/test/java/pe/edu/upc/saludya/iam) | `IdentityValidatorTest`, `CredentialsValidatorTest`, `IdentityViewModelTest` y `RegistrationViewModelTest`: datos de identidad y credenciales (US-01 y US-02). |
-| Android IAM | Repositorios HTTP, acceso y recuperación | [Pruebas JVM de IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/test/java/pe/edu/upc/saludya/iam) | Repositorios remotos, `AccessViewModelsTest`, `PasswordResetLinkTest`, `RecoveryActionsRepositoryTest` y `RecoveryAndSessionViewModelsTest`: verificación por correo, acceso, recuperación y sesión. |
-| Android IAM | Interfaz instrumentada | [Pruebas de pantallas IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/androidTest/java/pe/edu/upc/saludya/iam) | `IdentityScreenTest`, `RegistrationScreenTest`, `AccessScreensTest` y `RecoveryAndSessionScreensTest`: formularios, mensajes y navegación de los recorridos de IAM. |
+| Android IAM | Unitarias de validación y estado | [Pruebas JVM de IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/test/java/pe/edu/upc/saludya/iam) | IdentityValidatorTest, CredentialsValidatorTest, IdentityViewModelTest y RegistrationViewModelTest: datos de identidad y credenciales (US-01 y US-02). |
+| Android IAM | Repositorios HTTP, acceso y recuperación | [Pruebas JVM de IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/test/java/pe/edu/upc/saludya/iam) | Repositorios remotos, AccessViewModelsTest, PasswordResetLinkTest, RecoveryActionsRepositoryTest y RecoveryAndSessionViewModelsTest: verificación por correo, acceso, recuperación y sesión. |
+| Android IAM | Interfaz instrumentada | [Pruebas de pantallas IAM](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/iam/app/src/androidTest/java/pe/edu/upc/saludya/iam) | IdentityScreenTest, RegistrationScreenTest, AccessScreensTest y RecoveryAndSessionScreensTest: formularios, mensajes y navegación de los recorridos de IAM. |
 
 *Nota. Elaboración del equipo RuwaLabs a partir de los archivos de prueba del backend y la aplicación Android. La verificación de registro y acceso se realiza por correo, de acuerdo con el cambio implementado en IAM.*
+
+::::keep
 
 #### 4.2.1.6. Execution Evidence for Sprint Review
 
 En esta sección se presentan las vistas publicadas de la Landing Page y la documentación del backend de SaludYa, junto con las pantallas del paciente diseñadas para la aplicación Android. Las capturas permiten revisar la presentación de la solución, los contratos disponibles en Swagger y los recorridos previstos para el paciente durante el Sprint 1.
 
+::::
+
 Asimismo, durante el Sprint 1 se desarrollaron y presentaron los principales componentes de la solución SaludYa: la Landing Page institucional, las interfaces de las aplicaciones móviles para pacientes y la documentación de los servicios del backend. Las evidencias siguientes permiten revisar el avance visual y técnico alcanzado, así como los recursos disponibles para demostrar su funcionamiento y navegación.
+
+::::keep
 
 ##### Landing Page
 
 La Landing Page se encuentra publicada en GitHub Pages y presenta el problema, la propuesta de SaludYa y la información del equipo RuwaLabs. Las siguientes capturas corresponden a su visualización en un navegador de escritorio.
 
+::::
+
 Enlace de despliegue: [Landing Page de SaludYa](https://ruwalabs.github.io/saludya-landing/).
+
+::::keep
 
 ###### Inicio de la Landing Page
 
 La vista inicial presenta el mensaje «Citas médicas sin colas, sin madrugar, sin incertidumbre», la imagen principal y los accesos para conocer el producto y consultar su disponibilidad, como se observa en la [Figura 178](#figura-178).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-178"></a>
 
@@ -8394,15 +9555,23 @@ La vista inicial presenta el mensaje «Citas médicas sin colas, sin madrugar, s
 
 *Inicio de la Landing Page — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-home.jpg" alt="Inicio de la Landing Page de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-home.jpg" alt="Inicio de la Landing Page de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Problema identificado
 
 La sección describe la incertidumbre al buscar una cita y la pérdida de cupos por cancelaciones e inasistencias, como se observa en la [Figura 179](#figura-179).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-179"></a>
 
@@ -8410,15 +9579,23 @@ La sección describe la incertidumbre al buscar una cita y la pérdida de cupos 
 
 *Problema identificado — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-problem.jpg" alt="Problema identificado de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-problem.jpg" alt="Problema identificado de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Propuesta de solución
 
 La sección reúne las funciones propuestas para el paciente, entre ellas la reserva de citas, la lista de espera, las notificaciones y el registro de llegada mediante QR; también presenta la aplicación para el personal de salud, como se observa en la [Figura 180](#figura-180).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-180"></a>
 
@@ -8426,15 +9603,23 @@ La sección reúne las funciones propuestas para el paciente, entre ellas la res
 
 *Propuesta de solución — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-solution.jpg" alt="Propuesta de solución de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-solution.jpg" alt="Propuesta de solución de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Modelo de negocio
 
 La página presenta el modelo propuesto de implementación institucional, convenios con redes de salud y soporte. Estos contenidos describen la propuesta comercial del proyecto, como se observa en la [Figura 181](#figura-181).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-181"></a>
 
@@ -8442,15 +9627,23 @@ La página presenta el modelo propuesto de implementación institucional, conven
 
 *Modelo de negocio — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-business.jpg" alt="Modelo de negocio de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-business.jpg" alt="Modelo de negocio de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Testimonios
 
 Los testimonios publicados recogen opiniones sobre la disponibilidad de citas y la digitalización del registro, obtenidas durante las entrevistas de validación, como se observa en la [Figura 182](#figura-182).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-182"></a>
 
@@ -8458,15 +9651,23 @@ Los testimonios publicados recogen opiniones sobre la disponibilidad de citas y 
 
 *Testimonios — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-testimonials.jpg" alt="Testimonios de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-testimonials.jpg" alt="Testimonios de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Presentación de RuwaLabs
 
 La sección explica el propósito del equipo y presenta la misión y visión de SaludYa, como se observa en la [Figura 183](#figura-183).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-183"></a>
 
@@ -8474,15 +9675,23 @@ La sección explica el propósito del equipo y presenta la misión y visión de 
 
 *Presentación de RuwaLabs — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-about.jpg" alt="Presentación de RuwaLabs de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-about.jpg" alt="Presentación de RuwaLabs de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Disponibilidad de la aplicación
 
 La sección anuncia la próxima disponibilidad para Android e iOS y muestra los botones de las tiendas. En esta captura, estos accesos todavía corresponden al anuncio de disponibilidad futura, como se observa en la [Figura 184](#figura-184).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-184"></a>
 
@@ -8490,20 +9699,30 @@ La sección anuncia la próxima disponibilidad para Android e iOS y muestra los 
 
 *Disponibilidad de la aplicación — SaludYa*
 
-<img src="assets/execution/sprint-1/landing-download.jpg" alt="Disponibilidad de la aplicación de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/landing-download.jpg" alt="Disponibilidad de la aplicación de SaludYa" width="1000"></p>
 
 *Nota. Captura de la Landing Page publicada en GitHub Pages, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Demostración de la Landing Page
 
 Como complemento de las capturas presentadas, se incluye un video que muestra la Landing Page publicada, sus principales secciones y la navegación entre ellas.
 
+::::
+
 - **Video:** [Ver demostración de la Landing Page](https://youtu.be/fShpjzEHaRk)
 
+
+::::keep
 
 ##### Aplicación Android
 
 La aplicación Android de SaludYa se distribuye mediante un APK de prueba generado a partir de la rama `develop` del repositorio Kotlin, commit `74a4b7f`. La compilación finalizó correctamente y se verificó la firma del paquete. Esta versión requiere Android 7.0 o superior y utiliza el backend publicado en `http://3.129.217.49:8080/`.
+
+::::
 
 Enlace de despliegue: [Descargar APK de SaludYa para Android](https://github.com/RuwaLabs/upc-pre-202620-1acc0238-4945-RuwaLabs-report/raw/refs/heads/develop/assets/downloads/SaludYa-develop-debug.apk).
 
@@ -8511,11 +9730,17 @@ Las imágenes siguientes presentan las pantallas del paciente. Las notas de cada
 
 Archivo de interfaz: [SaludYa en Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=2-2).
 
+::::keep
+
 ###### Bienvenida
 
 La pantalla presenta la identidad visual de SaludYa y los accesos para iniciar sesión o crear una cuenta, como se observa en la [Figura 185](#figura-185).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-185"></a>
 
@@ -8523,15 +9748,23 @@ La pantalla presenta la identidad visual de SaludYa y los accesos para iniciar s
 
 *Bienvenida — SaludYa*
 
-<img src="assets/execution/sprint-1/android-bienvenida.png" alt="Bienvenida de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-bienvenida.png" alt="Bienvenida de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Verificación de identidad
 
 El formulario solicita los datos de identidad del paciente antes de continuar con la creación de su cuenta, como se observa en la [Figura 186](#figura-186).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-186"></a>
 
@@ -8539,15 +9772,23 @@ El formulario solicita los datos de identidad del paciente antes de continuar co
 
 *Verificación de identidad — SaludYa*
 
-<img src="assets/execution/sprint-1/android-identidad.png" alt="Verificación de identidad de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-identidad.png" alt="Verificación de identidad de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Registro de credenciales
 
 El paciente registra su correo, contraseña y datos de contacto después de verificar su identidad, como se observa en la [Figura 187](#figura-187).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-187"></a>
 
@@ -8555,15 +9796,23 @@ El paciente registra su correo, contraseña y datos de contacto después de veri
 
 *Registro de credenciales — SaludYa*
 
-<img src="assets/execution/sprint-1/android-credenciales.png" alt="Registro de credenciales de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-credenciales.png" alt="Registro de credenciales de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Verificación por correo
 
 La pantalla solicita el código de verificación enviado al correo del paciente y permite reenviarlo, como se observa en la [Figura 188](#figura-188).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-188"></a>
 
@@ -8571,15 +9820,23 @@ La pantalla solicita el código de verificación enviado al correo del paciente 
 
 *Verificación por correo — SaludYa*
 
-<img src="assets/execution/sprint-1/android-verificar-correo.png" alt="Verificación por correo de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-verificar-correo.png" alt="Verificación por correo de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Inicio de sesión
 
 El paciente ingresa su correo y contraseña para acceder a su cuenta, como se observa en la [Figura 189](#figura-189).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-189"></a>
 
@@ -8587,15 +9844,23 @@ El paciente ingresa su correo y contraseña para acceder a su cuenta, como se ob
 
 *Inicio de sesión — SaludYa*
 
-<img src="assets/execution/sprint-1/android-login.png" alt="Inicio de sesión de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-login.png" alt="Inicio de sesión de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Recuperación de acceso
 
 El formulario permite solicitar un enlace de recuperación al correo registrado, como se observa en la [Figura 190](#figura-190).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-190"></a>
 
@@ -8603,15 +9868,23 @@ El formulario permite solicitar un enlace de recuperación al correo registrado,
 
 *Recuperación de acceso — SaludYa*
 
-<img src="assets/execution/sprint-1/android-recuperacion.png" alt="Recuperación de acceso de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-recuperacion.png" alt="Recuperación de acceso de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Restablecimiento de contraseña
 
 El paciente define y confirma una nueva contraseña mediante el recorrido de recuperación, como se observa en la [Figura 191](#figura-191).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-191"></a>
 
@@ -8619,15 +9892,23 @@ El paciente define y confirma una nueva contraseña mediante el recorrido de rec
 
 *Restablecimiento de contraseña — SaludYa*
 
-<img src="assets/execution/sprint-1/android-nueva-contrasena.png" alt="Restablecimiento de contraseña de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-nueva-contrasena.png" alt="Restablecimiento de contraseña de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Inicio del paciente
 
 La vista principal reúne las citas pendientes y los accesos al historial y a la reserva de una nueva cita, como se observa en la [Figura 192](#figura-192).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-192"></a>
 
@@ -8635,15 +9916,23 @@ La vista principal reúne las citas pendientes y los accesos al historial y a la
 
 *Inicio del paciente — SaludYa*
 
-<img src="assets/execution/sprint-1/android-inicio.png" alt="Inicio del paciente de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-inicio.png" alt="Inicio del paciente de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Reserva de cita
 
 El recorrido de reserva presenta las opciones necesarias para elegir una cita según la disponibilidad del establecimiento, como se observa en la [Figura 193](#figura-193).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-193"></a>
 
@@ -8651,15 +9940,23 @@ El recorrido de reserva presenta las opciones necesarias para elegir una cita se
 
 *Reserva de cita — SaludYa*
 
-<img src="assets/execution/sprint-1/android-reserva.png" alt="Reserva de cita de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-reserva.png" alt="Reserva de cita de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Confirmación de reserva
 
 La pantalla presenta la confirmación y los datos de la cita seleccionada, como se observa en la [Figura 194](#figura-194).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-194"></a>
 
@@ -8667,15 +9964,23 @@ La pantalla presenta la confirmación y los datos de la cita seleccionada, como 
 
 *Confirmación de reserva — SaludYa*
 
-<img src="assets/execution/sprint-1/android-confirmacion.png" alt="Confirmación de reserva de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-confirmacion.png" alt="Confirmación de reserva de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Registro de llegada
 
 La interfaz histórica de Figma representa al paciente escaneando el QR del establecimiento para registrar su llegada, como se observa en la [Figura 195](#figura-195). Esta ilustración no documenta el comportamiento de las aplicaciones integradas: en el código vigente, Kotlin presenta el QR de la reserva y Flutter permite al personal escanearlo o ingresar el código manualmente.
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-195"></a>
 
@@ -8683,15 +9988,23 @@ La interfaz histórica de Figma representa al paciente escaneando el QR del esta
 
 *Registro de llegada — SaludYa*
 
-<img src="assets/execution/sprint-1/android-llegada.png" alt="Registro de llegada de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-llegada.png" alt="Registro de llegada de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Ticket de atención
 
 La pantalla presenta el ticket del paciente como parte del seguimiento de su turno de atención, como se observa en la [Figura 196](#figura-196).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-196"></a>
 
@@ -8699,15 +10012,23 @@ La pantalla presenta el ticket del paciente como parte del seguimiento de su tur
 
 *Ticket de atención — SaludYa*
 
-<img src="assets/execution/sprint-1/android-ticket.png" alt="Ticket de atención de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-ticket.png" alt="Ticket de atención de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Perfil del paciente
 
 El perfil reúne los datos personales y de contacto, junto con las acciones disponibles para la cuenta, como se observa en la [Figura 197](#figura-197).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-197"></a>
 
@@ -8715,15 +10036,23 @@ El perfil reúne los datos personales y de contacto, junto con las acciones disp
 
 *Perfil del paciente — SaludYa*
 
-<img src="assets/execution/sprint-1/android-perfil.png" alt="Perfil del paciente de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-perfil.png" alt="Perfil del paciente de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Menores vinculados
 
 La vista permite consultar los menores vinculados al paciente y acceder a las acciones de gestión del vínculo, como se observa en la [Figura 198](#figura-198).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-198"></a>
 
@@ -8731,15 +10060,23 @@ La vista permite consultar los menores vinculados al paciente y acceder a las ac
 
 *Menores vinculados — SaludYa*
 
-<img src="assets/execution/sprint-1/android-menores.png" alt="Menores vinculados de SaludYa" width="320">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/android-menores.png" alt="Menores vinculados de SaludYa" width="320"></p>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
+
+::::
+
+::::keep
 
 ###### Notificaciones del paciente
 
 La pantalla reúne los avisos dirigidos al paciente para consultar los cambios y novedades relacionados con sus citas, como se observa en la [Figura 199](#figura-199).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-199"></a>
 
@@ -8747,38 +10084,58 @@ La pantalla reúne los avisos dirigidos al paciente para consultar los cambios y
 
 *Notificaciones del paciente — SaludYa*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img src="assets/execution/sprint-1/android-notificaciones.png" alt="Notificaciones del paciente de SaludYa" width="50%">
 </div>
 
 *Nota. Interfaz del paciente exportada de Figma; referencia visual, no captura de ejecución del APK.*
 
+::::
+
+
+::::keep
 
 ###### Demostración de la aplicación Android - Kotlin
 
 Se incluye un video de demostración de la aplicación móvil desarrollada con Kotlin y Jetpack Compose, en el que se muestra su ejecución y navegación por las principales interfaces implementadas.
 
+::::
+
 - **Video:** [Ver demostración de la aplicación Kotlin](https://youtu.be/t1hfjFFygcA)
 
+
+::::keep
 
 ###### Demostración de la aplicación móvil - Flutter
 
 Se incluye un video de demostración de la aplicación móvil desarrollada con Flutter y Dart, en el que se presentan sus principales interfaces y navegación.
 
+::::
+
 - **Video:** [Ver demostración de la aplicación Flutter](https://youtu.be/NRcc7F5pXx4)
 
+
+::::keep
 
 ##### Backend: documentación publicada en Swagger
 
 El backend dispone de una interfaz Swagger UI que presenta los endpoints y sus contratos HTTP. Las capturas muestran la documentación accesible del servicio desplegado; no constituyen resultados de pruebas ni acreditan por sí solas la ejecución exitosa de las operaciones de negocio.
 
+::::
+
 Enlace de despliegue: [Swagger UI de SaludYa](http://3.129.217.49:8080/swagger-ui/index.html#/).
+
+::::keep
 
 ###### Vista general de Swagger
 
 La interfaz identifica el servicio como SaludYa API y presenta el servidor y los grupos de endpoints publicados, como se observa en la [Figura 200](#figura-200).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-200"></a>
 
@@ -8786,15 +10143,23 @@ La interfaz identifica el servicio como SaludYa API y presenta el servidor y los
 
 *Vista general de Swagger — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-overview.jpg" alt="Vista general de Swagger de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-overview.jpg" alt="Vista general de Swagger de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Verificación de identidad en el backend
 
 El grupo IAM - Identity verification documenta las operaciones para verificar la identidad y consultar la existencia de un DNI, como se observa en la [Figura 201](#figura-201).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-201"></a>
 
@@ -8802,15 +10167,23 @@ El grupo IAM - Identity verification documenta las operaciones para verificar la
 
 *Verificación de identidad en el backend — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-identity.jpg" alt="Verificación de identidad en el backend de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-identity.jpg" alt="Verificación de identidad en el backend de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Cuentas y credenciales
 
 El grupo IAM - User accounts presenta los contratos de cuentas, registro y recuperación de acceso, como se observa en la [Figura 202](#figura-202).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-202"></a>
 
@@ -8818,15 +10191,23 @@ El grupo IAM - User accounts presenta los contratos de cuentas, registro y recup
 
 *Cuentas y credenciales — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-accounts.jpg" alt="Cuentas y credenciales de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-accounts.jpg" alt="Cuentas y credenciales de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Perfil del paciente
 
 El grupo IAM - Patients documenta la consulta y actualización del perfil y la consulta de menores vinculados, como se observa en la [Figura 203](#figura-203).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-203"></a>
 
@@ -8834,15 +10215,23 @@ El grupo IAM - Patients documenta la consulta y actualización del perfil y la c
 
 *Perfil del paciente — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-patients.jpg" alt="Perfil del paciente de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-patients.jpg" alt="Perfil del paciente de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Vinculación de menores
 
 El grupo IAM - Linked minors presenta los contratos para crear, consultar y eliminar el vínculo con un menor, como se observa en la [Figura 204](#figura-204).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-204"></a>
 
@@ -8850,15 +10239,23 @@ El grupo IAM - Linked minors presenta los contratos para crear, consultar y elim
 
 *Vinculación de menores — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-minors.jpg" alt="Vinculación de menores de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-minors.jpg" alt="Vinculación de menores de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Reservas de citas
 
 El grupo Appointments presenta las operaciones para registrar y consultar reservas, cancelarlas y consultar las citas de un paciente, como se observa en la [Figura 205](#figura-205).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-205"></a>
 
@@ -8866,15 +10263,23 @@ El grupo Appointments presenta las operaciones para registrar y consultar reserv
 
 *Reservas de citas — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-appointments.jpg" alt="Reservas de citas de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-appointments.jpg" alt="Reservas de citas de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Disponibilidad de horarios
 
 El grupo Time Slots documenta la consulta de intervalos y disponibilidad para la reserva de citas, como se observa en la [Figura 206](#figura-206).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-206"></a>
 
@@ -8882,15 +10287,23 @@ El grupo Time Slots documenta la consulta de intervalos y disponibilidad para la
 
 *Disponibilidad de horarios — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-time-slots.jpg" alt="Disponibilidad de horarios de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-time-slots.jpg" alt="Disponibilidad de horarios de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Registro de asistencia
 
 El grupo Check-ins presenta los contratos de registro de llegada por QR o código y las consultas relacionadas con el estado de asistencia, como se observa en la [Figura 207](#figura-207).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-207"></a>
 
@@ -8898,15 +10311,23 @@ El grupo Check-ins presenta los contratos de registro de llegada por QR o códig
 
 *Registro de asistencia — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-check-in.jpg" alt="Registro de asistencia de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-check-in.jpg" alt="Registro de asistencia de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Cola de atención
 
 El grupo Attendance Queues documenta las consultas de cola, posición y pacientes en espera, junto con la operación de llamado, como se observa en la [Figura 208](#figura-208).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-208"></a>
 
@@ -8914,15 +10335,23 @@ El grupo Attendance Queues documenta las consultas de cola, posición y paciente
 
 *Cola de atención — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-queue.jpg" alt="Cola de atención de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-queue.jpg" alt="Cola de atención de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 ###### Ofertas de reasignación
 
 El grupo reassignment-offers-controller documenta la consulta de ofertas pendientes y las acciones para aceptar o rechazar una oferta, como se observa en la [Figura 209](#figura-209).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-209"></a>
 
@@ -8930,13 +10359,19 @@ El grupo reassignment-offers-controller documenta la consulta de ofertas pendien
 
 *Ofertas de reasignación — SaludYa*
 
-<img src="assets/execution/sprint-1/swagger-reassignment.jpg" alt="Ofertas de reasignación de SaludYa" width="1000">
+<p align="center" style="text-align:center"><img src="assets/execution/sprint-1/swagger-reassignment.jpg" alt="Ofertas de reasignación de SaludYa" width="1000"></p>
 
 *Nota. Captura de Swagger UI del backend desplegado de SaludYa, tomada el 9 de octubre de 2026.*
+
+::::
+
+::::keep
 
 #### 4.2.1.7. Services Documentation Evidence for Sprint Review
 
 En esta sección se presenta la evidencia de la documentación de los Web Services del backend de SaludYa correspondiente a este Sprint. La documentación se generó con springdoc-openapi (OpenAPI 3) a partir de las anotaciones del código y se encuentra desplegada y navegable en Swagger UI, lo que permite consultar cada operación y ejecutarla con datos de muestra mediante la opción *Try it out*. Se documentaron los servicios de los cinco *bounded contexts* del sistema Identity & Access Management, Appointments & Booking, Arrival & QR Check-in, Reassignment y Hospital Operations & Configuration, alcanzando 62 operaciones distribuidas en 53 rutas.
+
+::::
 
 La especificación OpenAPI se publica en `/v3/api-docs` y se exportó al repositorio de Web Services (`docs/api/openapi.json`) para su versionado. La API utiliza autenticación HTTP Bearer con JWT (esquema `bearerAuth`); los endpoints públicos (registro, inicio de sesión, verificación de identidad y recuperación de cuenta) están marcados con `@SecurityRequirements` y no requieren token, mientras que el resto exige un token vigente obtenido tras el inicio de sesión.
 
@@ -8948,15 +10383,19 @@ La especificación OpenAPI se publica en `/v3/api-docs` y se exportó al reposit
 
 | Commit | Mensaje | Relación |
 |:--|:--|:--|
-| [`a592333`](https://github.com/RuwaLabs/backend-saludya/commit/a592333) | `docs(api): add OpenAPI spec export and Web Services endpoint documentation` | Exportación del documento OpenAPI (`docs/api/openapi.json`) y documentación de endpoints del Sprint |
-| [`fdf27c4`](https://github.com/RuwaLabs/backend-saludya/commit/fdf27c4) | `chore: drop hardcoded OpenAPI server so Swagger targets the current host` | Ajuste para que Swagger UI resuelva las peticiones contra el host desplegado |
-| [`a870d04`](https://github.com/RuwaLabs/backend-saludya/commit/a870d04) | `docs(iam): add setup guide and API request examples` | Guía de configuración y ejemplos de peticiones de IAM |
-| [`acb79f5`](https://github.com/RuwaLabs/backend-saludya/commit/acb79f5) | `fix(openapi): remove legacy ACME configuration` | Corrección de la configuración OpenAPI |
-| [`955abb6`](https://github.com/RuwaLabs/backend-saludya/commit/955abb6) | `feat: initializing project` | Configuración base de la documentación OpenAPI del proyecto |
+| [a592333](https://github.com/RuwaLabs/backend-saludya/commit/a592333) | docs(api): add OpenAPI spec export and Web Services endpoint documentation | Exportación del documento OpenAPI (docs/api/openapi.json) y documentación de endpoints del Sprint |
+| [fdf27c4](https://github.com/RuwaLabs/backend-saludya/commit/fdf27c4) | chore: drop hardcoded OpenAPI server so Swagger targets the current host | Ajuste para que Swagger UI resuelva las peticiones contra el host desplegado |
+| [a870d04](https://github.com/RuwaLabs/backend-saludya/commit/a870d04) | docs(iam): add setup guide and API request examples | Guía de configuración y ejemplos de peticiones de IAM |
+| [acb79f5](https://github.com/RuwaLabs/backend-saludya/commit/acb79f5) | fix(openapi): remove legacy ACME configuration | Corrección de la configuración OpenAPI |
+| [955abb6](https://github.com/RuwaLabs/backend-saludya/commit/955abb6) | feat: initializing project | Configuración base de la documentación OpenAPI del proyecto |
+
+::::keep
 
 ##### Tabla de endpoints documentados
 
 A continuación se detalla, para cada endpoint, la acción implementada, el verbo HTTP y la sintaxis de llamada, los parámetros admitidos, un ejemplo de petición y de respuesta con datos de muestra, la explicación de la respuesta y el enlace a su documentación desplegada. La URL base es `http://3.129.217.49:8080`.
+
+::::
 
 ###### IAM — Identity & Access Management
 
@@ -9045,9 +10484,13 @@ A continuación se detalla, para cada endpoint, la acción implementada, el verb
 | 61 | Obtener el panel de métricas del día | GET | /api/v1/config/dashboard | query: date (opcional) | /api/v1/config/dashboard?date=2026-10-15 | 200 {"configurationId":1,"metrics":[{"name":"appointmentsToday","value":24},{"name":"inQueue","value":8}],"externalDataAvailable":true,...} | Devuelve las métricas operativas del día | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getDashboard) |
 | 62 | Generar un reporte por rango de fechas | GET | /api/v1/config/reports | query: from, to, format (obligatorios; format por defecto JSON) | /api/v1/config/reports?from=2026-10-01&to=2026-10-07&format=JSON | 200 {"format":"JSON","generatedAt":"2026-10-09T12:00:00Z","content":"{...}"} | Genera el reporte del rango indicado en el formato solicitado | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/generateReport) |
 
+::::keep
+
 ##### Evidencias de interacción
 
 A continuación se presenta una muestra del modelo de evidencia de la interacción con la documentación desplegada (Swagger UI). Para cada endpoint se incluye el JSON de envío, la captura y una descripción. Los endpoints elegidos son públicos.
+
+::::
 
 ###### 1. `POST /api/v1/identity-verifications` -  Verificar identidad por DNI
 
@@ -9056,15 +10499,19 @@ A continuación se presenta una muestra del modelo de evidencia de la interacci�
 { "dni": "74500834", "name": "Neo Daniel", "lastname": "Ramos Mera" }
 ```
 
+::::keep
+
 <a id="figura-210"></a>
 
 **Figura 210**
 
 *Ejecución de `POST /api/v1/identity-verifications` en Swagger UI con datos de muestra; respuesta `200` con `{"verified": true}`*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Services%20Deployment/identity_verifications.jpeg" alt="Swagger UI - POST /api/v1/identity-verifications" width="100%"/>
 </p>
+
+::::
 
 ###### 2. `POST /api/v1/identity-verifications/exists` -  Comprobar si un DNI es conocido
 
@@ -9073,15 +10520,19 @@ A continuación se presenta una muestra del modelo de evidencia de la interacci�
 { "dni": "74500834" }
 ```
 
+::::keep
+
 <a id="figura-211"></a>
 
 **Figura 211**
 
 *Ejecución de `POST /api/v1/identity-verifications/exists`; respuesta `200` con `{"exists": true}`*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Services%20Deployment/identity_verifications_exists.jpeg" alt="Swagger UI - POST /api/v1/identity-verifications/exists" width="100%"/>
 </p>
+
+::::
 
 ###### 3. `POST /api/v1/user-accounts/send-verification-code` -  Enviar código de verificación
 
@@ -9090,15 +10541,19 @@ A continuación se presenta una muestra del modelo de evidencia de la interacci�
 { "email": "doriangray292929@gmail.com" }
 ```
 
+::::keep
+
 <a id="figura-212"></a>
 
 **Figura 212**
 
 *Ejecución de `POST /api/v1/user-accounts/send-verification-code`; respuesta `202` (sin cuerpo)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Services%20Deployment/useraccounts_sendverificationcode.jpeg" alt="Swagger UI - POST /api/v1/user-accounts/send-verification-code" width="100%"/>
 </p>
+
+::::
 
 ###### 4. `POST /api/v1/user-accounts/recover-password` -  Solicitar recuperación de contraseña
 
@@ -9107,19 +10562,27 @@ A continuación se presenta una muestra del modelo de evidencia de la interacci�
 { "email": "doriangray292929@gmail.com" }
 ```
 
+::::keep
+
 <a id="figura-213"></a>
 
 **Figura 213**
 
 *Ejecución de `POST /api/v1/user-accounts/recover-password`; respuesta `202` con un mensaje genérico*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Services%20Deployment/useraccounts_recoverpassword.jpeg" alt="Swagger UI - POST /api/v1/user-accounts/recover-password" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 #### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
 En esta sección se presenta la evidencia de las actividades de despliegue (Deployment) realizadas durante este Sprint. El despliegue se enfocó en los Web Services de SaludYa: el backend (Spring Boot) se desplegó en una instancia AWS EC2 con Ubuntu, Java 25 (Temurin) y PostgreSQL, publicándose el servicio mediante un systemd unit y automatizando el proceso con scripts de Bash. Los productos digitales del alcance Landing Page, Web Services y aplicaciones móviles cuentan con su respectiva estrategia de despliegue; en esta entrega, la evidencia corresponde a los Web Services.
+
+::::
 
 Las actividades realizadas durante el Sprint fueron:
 
@@ -9129,13 +10592,21 @@ Las actividades realizadas durante el Sprint fueron:
 - **Automatización del despliegue:** tres scripts de Bash (`setup-server.sh`, `setup-env.sh` y `deploy.sh`) y un servicio `systemd` (`saludya.service`) que recompila el JAR y reinicia el backend.
 - **Verificación:** el backend queda disponible y se comprueba consultando el endpoint `/v3/api-docs`.
 
+::::keep
+
 ##### Scripts de despliegue
 
 Para automatizar el aprovisionamiento y el despliegue del backend se utilizaron tres scripts de Bash.
 
+::::
+
+::::keep
+
 ###### `setup-server.sh`
 
 Instala el entorno base del servidor (Java 25 con Temurin, PostgreSQL y Git) y crea el rol y la base de datos del backend.
+
+::::
 
 ```bash
 #!/usr/bin/env bash
@@ -9198,9 +10669,13 @@ echo "========================================="
 echo "Siguiente paso ->  sudo bash setup-env.sh"
 ```
 
+::::keep
+
 ###### `setup-env.sh`
 
 Genera el archivo `/etc/saludya/saludya.env` con todas las variables del backend (base de datos, secretos JWT/QR/cifrado, verificación de identidad, correo y bootstrap), con permisos `600` para mantener los secretos protegidos.
+
+::::
 
 ```bash
 #!/usr/bin/env bash
@@ -9271,9 +10746,13 @@ echo "Editar   ->  sudo nano /etc/saludya/saludya.env"
 echo "Aplicar  ->  sudo systemctl restart saludya"
 ```
 
+::::keep
+
 ###### `deploy.sh`
 
 Despliega o actualiza el backend en la EC2: obtiene el código (`git clone` la primera vez o `git pull` después), compila el JAR con Maven (`./mvnw`), (re)genera el servicio `systemd`, lo reinicia y verifica que el backend responda.
+
+::::
 
 ```bash
 #!/usr/bin/env bash
@@ -9354,9 +10833,15 @@ echo
 echo "Logs en vivo ->  journalctl -u $SERVICE -f"
 ```
 
+::::keep
+
 ##### Evidencias de despliegue
 
 A continuación se presentan las capturas del proceso de despliegue en AWS.
+
+::::
+
+::::keep
 
 ###### Creación del key pair (acceso SSH)
 
@@ -9366,9 +10851,13 @@ A continuación se presentan las capturas del proceso de despliegue en AWS.
 
 *Creación del key pair en AWS, necesario para acceder por SSH a la instancia*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend%20Deployment%20Evidence/key%20pari%20(login).jpeg" alt="Creación del key pair en AWS" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### Instancia EC2 (resumen)
 
@@ -9378,9 +10867,13 @@ A continuación se presentan las capturas del proceso de despliegue en AWS.
 
 *Resumen de la instancia EC2 donde se desplegó el backend (Web Services)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend%20Deployment%20Evidence/instance%20summary.jpeg" alt="Resumen de la instancia EC2" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### Configuración de red (security group)
 
@@ -9390,9 +10883,13 @@ A continuación se presentan las capturas del proceso de despliegue en AWS.
 
 *Configuración de red de la instancia, con los puertos habilitados para el acceso al backend*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend%20Deployment%20Evidence/network%20settings.jpeg" alt="Configuración de red de la instancia" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### Acceso SSH a la instancia
 
@@ -9402,9 +10899,13 @@ A continuación se presentan las capturas del proceso de despliegue en AWS.
 
 *Acceso por SSH a la instancia EC2 del backend*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend%20Deployment%20Evidence/ssh%20terminal%20login.jpeg" alt="Acceso SSH a la instancia EC2" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### Scripts de despliegue en el servidor
 
@@ -9414,14 +10915,20 @@ A continuación se presentan las capturas del proceso de despliegue en AWS.
 
 *Listado del directorio del servidor donde se observan los scripts de despliegue (`setup-server.sh`, `setup-env.sh` y `deploy.sh`)*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend%20Deployment%20Evidence/ls%20to%20see%20server-setup%20server-env%20and%20delploy%20sh%20files.jpeg" alt="Listado de los scripts de despliegue en el servidor" width="100%"/>
 </p>
 
+::::
+
+
+::::keep
 
 ##### Landing Page
 
 El Landing Page de SaludYa se desplegó como un sitio estático utilizando **GitHub Pages**, aprovechando la integración nativa con el repositorio del proyecto y la ausencia de costos asociados para proyectos académicos. El despliegue se realizó sobre la rama `main` del repositorio [`RuwaLabs/saludya-landing`](https://github.com/RuwaLabs/saludya-landing), y el sitio quedó publicado de forma automática en la URL:
+
+::::
 
 **URL de despliegue:** https://ruwalabs.github.io/saludya-landing/
 
@@ -9434,9 +10941,15 @@ Las actividades realizadas durante el Sprint para el despliegue del Landing Page
 
 A continuación se presentan las capturas de las actividades realizadas.
 
+::::keep
+
 ###### Configuración de GitHub Pages
 
 En la configuración del repositorio se habilitó GitHub Pages como fuente de publicación, seleccionando la rama `main` y la carpeta `/ (root)`. La plataforma genera automáticamente la URL pública del sitio a partir del nombre de la organización y del repositorio.
+
+::::
+
+::::keep
 
 <a id="figura-219"></a>
 
@@ -9444,15 +10957,23 @@ En la configuración del repositorio se habilitó GitHub Pages como fuente de pu
 
 *Configuración de GitHub Pages en el repositorio del Landing Page*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Landing-page%20Deployment%20Evidence/landing-github-pages-settings.png" alt="Configuración de GitHub Pages en el repositorio del Landing Page" width="100%"/>
 </p>
 
 *Nota. Captura de la sección Settings → Pages del repositorio `saludya-landing` en GitHub.*
 
+::::
+
+::::keep
+
 ###### Flujo de trabajo de GitHub Actions
 
 Para automatizar la publicación del Landing Page, se incorporó un workflow de GitHub Actions (`.github/workflows/deploy.yml`) que se ejecuta en cada `push` a la rama `main`. El workflow instala las dependencias necesarias, prepara el sitio estático y lo publica en GitHub Pages.
+
+::::
+
+::::keep
 
 <a id="figura-220"></a>
 
@@ -9460,15 +10981,23 @@ Para automatizar la publicación del Landing Page, se incorporó un workflow de 
 
 *Ejecución exitosa del workflow de despliegue*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Landing-page%20Deployment%20Evidence/landing-github-actions.png" alt="Ejecución exitosa del workflow de despliegue" width="100%"/>
 </p>
 
 *Nota. Captura de la pestaña Actions del repositorio `saludya-landing`, donde se observa la ejecución exitosa del workflow `Deploy to GitHub Pages`.*
 
+::::
+
+::::keep
+
 ###### Verificación del despliegue
 
 Finalmente, se verificó el acceso público al Landing Page mediante la URL generada por GitHub Pages, comprobando la correcta carga de la página principal, los estilos, los scripts de internacionalización y las imágenes del Hero.
+
+::::
+
+::::keep
 
 <a id="figura-221"></a>
 
@@ -9476,21 +11005,29 @@ Finalmente, se verificó el acceso público al Landing Page mediante la URL gene
 
 *Landing Page de SaludYa publicado en GitHub Pages*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Landing-page%20Deployment%20Evidence/landing-deployed.png" alt="Landing Page de SaludYa publicado en GitHub Pages" width="100%"/>
 </p>
 
 *Nota. Captura del Landing Page accesible en `https://ruwalabs.github.io/saludya-landing/`.*
 
+::::
+
 Con estas actividades, el Landing Page quedó publicado, disponible para su consulta pública y con despliegue automatizado ante cada cambio en la rama `main`, cumpliendo con el objetivo del Sprint 1 de presentar la propuesta de valor de SaludYa.
 
+
+::::keep
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 1, el equipo **RuwaLabs** implementó el **Landing Page**, los **Web Services** (backend) y la **aplicación móvil para pacientes** (frontend). Todos los integrantes participaron en la implementación de los productos del alcance, distribuidos por producto y por bounded context, según lo definido en la matriz LACX del apartado 4.2.1.2.
 
+::::
+
 La colaboración se registra en GitHub a través de los commits y *pull requests* de cada repositorio. El analítico de actividad del periodo del Sprint evidencia la participación de los cinco integrantes —con **11 pull requests** integrados y **50 commits** en `develop` realizados por **5 autores**—, como se observa en la [Figura 222](#figura-222) y la [Figura 223](#figura-223).
 <!-- pdf-pagebreak -->
+::::keep
+
 <a id="figura-222"></a>
 
 
@@ -9499,11 +11036,15 @@ La colaboración se registra en GitHub a través de los commits y *pull requests
 
 *Actividad del equipo durante el Sprint 1*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img src="assets/insight_tb1_overview.png" alt="Actividad del equipo durante el Sprint 1 de SaludYa" width="75%"/>
 </div>
 
 *Nota. Captura del panel Overview de GitHub correspondiente al periodo del Sprint 1.*
+
+::::
+
+::::keep
 
 <a id="figura-223"></a>
 
@@ -9511,11 +11052,13 @@ La colaboración se registra en GitHub a través de los commits y *pull requests
 
 *Contribuciones por integrante durante el Sprint 1*
 
-<div align="left">
+<div style="text-align:center" align="center">
 <img src="assets/insight_tb1_contributors.png" alt="Contribuciones por integrante durante el Sprint 1 de SaludYa" width="50%"/>
 </div>
 
 *Nota. Captura del panel Contributors de GitHub correspondiente al periodo del Sprint 1.*
+
+::::
 
 La implementación se distribuyó de la siguiente manera:
 
@@ -9611,13 +11154,19 @@ En el Sprint 2 el equipo organizó el trabajo en función de los módulos funcio
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. L = Leader, C = Collaborator.*
 
+::::keep
+
 #### 4.2.2.3. Sprint Backlog 2
 
 El Sprint 2 tiene como objetivo habilitar la gestión diaria de la atención para el personal administrativo desde la aplicación móvil Flutter/Dart. Para su gestión, el equipo utiliza **Jira** como herramienta de control; el tablero del proyecto se puede revisar en el siguiente enlace y en la [Figura 224](#figura-224).
 
+::::
+
 - Link Jira: https://ruwalabs-salud-ya.atlassian.net/
 <!-- pdf-pagebreak -->
 
+
+::::keep
 
 <a id="figura-224"></a>
 
@@ -9625,9 +11174,11 @@ El Sprint 2 tiene como objetivo habilitar la gestión diaria de la atención par
 
 *Tablero de Jira del Sprint 2*
 
-<img src="chapter-04/assets/sprint-2/jira-board-sprint-2-finalizadas.png" alt="Tablero de Jira del Sprint 2 con las historias finalizadas" width="100%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/sprint-2/jira-board-sprint-2-finalizadas.png" alt="Tablero de Jira del Sprint 2 con las historias finalizadas" width="100%"/></p>
 
 *Nota. Captura del tablero SCRUM del Sprint 2 en Jira al 01-12-2026. Las 22 historias del alcance administrativo quedaron finalizadas en el Sprint 2; US-43 y US-44 aparecen finalizadas porque se cerraron en el Sprint 3.*
+
+::::
 
 A partir de las user stories comprometidas, el equipo descompuso el trabajo en las siguientes tasks (work-items), con su estimación en horas, responsable y estado, como se detalla en la [Tabla 82](#tabla-82).
 
@@ -9700,9 +11251,13 @@ A partir de las user stories comprometidas, el equipo descompuso el trabajo en l
 
 Al **01 de diciembre de 2026**, el Sprint Backlog registraba **22 historias con sus work-items en estado `Done`** y dos historias trasladadas al Sprint 3: US-43 y US-44, que representaban **11 story points** y correspondían al lector QR con cámara y a la validación end-to-end del flujo de llegada. El Sprint 2 cerró con **73 de 84 story points** y el Sprint 3 completó los 11 restantes.
 
+::::keep
+
 #### 4.2.2.4. Development Evidence for Sprint Review
 
 El desarrollo del Sprint 2 se concentró en la aplicación Flutter/Dart para el personal de admisión y el Super Admin. Los avances se distribuyeron en ramas por módulo.
+
+::::
 
 - **Acceso administrativo (`login`).** Inicio de sesión con verificación por correo, recuperación de acceso y validación del rol de admisión o Super Admin (US-30 y US-32).
 - **Inicio del personal (`home`).** Resumen de reservas y cancelaciones del día, listado de pacientes por bloque y estado de llegada o atención (US-41 y US-50). El módulo utiliza la sesión del personal para consultar el backend y reutiliza los accesos de registro de llegada y cola.
@@ -9724,45 +11279,53 @@ La [Tabla 83](#tabla-83) reúne los commits que respaldan estos avances, con el 
 
 *Commits de implementación de SaludYa para la revisión del Sprint 2*
 
+:::table{widths="14.375%,18.750%,10.000%,43.750%,13.125%"}
+
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 | :--- | :--- | :--- | :--- | :--- |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [5a7044a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/5a7044a52569acb5298b85571e3e33819210f1b1) | feat: Inicicializando proyecto con Flutter | 30/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [05b4457](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [13e53e8](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/13e53e875a6ec09612b86a5cc48441b54ce9504a) | fix(auth): point Flutter API to deployed backend | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [f541000](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f54100022b0e10daa85c8e313a964334ae0c1ac3) | feat(home): load staff dashboard and reservation data from backend | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [fbcac20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/fbcac20dc85553635abe22daeee121b1ee5b5734) | feat(home): add staff overview and reservation detail screens | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [10adb15](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/10adb156d630baec97a1f8d34724bec3b963843b) | feat(home): open staff dashboard after authentication | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [7836504](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/783650498032adb4f5029d4d72eb4c8bf93bdd1c) | feat(home): connect arrival and queue shortcuts to existing QR module | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [893db0f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/893db0f707d0f8cca3b0b47f8dc06fe0265c7b8f) | fix(home): resolve staff identity and handle queue lifecycle states | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [820f2f2](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/820f2f2d50af9d8423578b9d1329a0e87be76932) | chore(home): lock scanner dependency and align analyzer style | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [cc15285](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc152859ef4388321027f6d9d7822022436e2115) | Domain, Application terminados | 30/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [d689c20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [72862e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/72862e156c8589518277be06b11a183b8a6ad409) | feat(qr): implement arrival check-in and attendance qr | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [cc0e20c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc0e20c1199b59d4e721ccb8a8354cc48a931765) | feat(settings): implement configuration API integration | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [b5966b6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b5966b61d604d1606282b050eadfb9f4b1d78039) | feat(settings): implement general settings screen | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0cad45c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0cad45c182e13a2eef8e1dada66024ff8f6a6761) | feat(settings): implement additional rules screen | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [83ca3e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/83ca3e19eee6ba8262790f8137f9e8c37b912279) | feat(settings): implement capacity editing screen | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [27ac509](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/27ac50911e64ca26178edb96ca321a5de6235cb9) | feat(settings): implement attention intervals screen | 31/10/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `settings` | [0ce4c7d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0ce4c7d61eb05b4266638800eb859f61f1443c1d) | fix(settings): improve capacity validation feedback | 31/10/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3d34488](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3d3448871ed1d9ae9e7c201234584b2896b4e2fb) | chore: configure backend API connection | 11/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [3cb21d2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3cb21d274752fd1924b4aae68f14c02e29626b67) | feat: define patient profile API endpoints | 11/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [749a726](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/749a7261c054377af82df9cedc7fa58cc94b2925) | feat: provide PatientApi through Hilt | 11/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [4079dc2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/4079dc2f376ec5b613fbd0d4e800acb2e9a33afc) | feat: implement authenticated patient profile repository | 11/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [7796166](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/77961665061a9accb0b1884a46a6ab09951535a9) | feat: display authenticated patient profile in configuration | 11/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `patient-configuration` | [b93f2b9](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b93f2b93af9f51406cdcebbb935cd9b7fa4bc7ac) | fix: handle coroutine cancellation in patient profile viewmodels | 11/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [55f1882](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/55f188213a7080573f8632e5b332666cc5d970b8) | fix: integrate Flutter app flows and align API usage | 12/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [b4789a5](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [492b51e](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/492b51e295ebb75cb843238e56631e074c362755) | style: align staff screens with SaludYa mockups | 13/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [991d3f6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/991d3f6a8d08dfc8f8e707af163311a1523d3e32) | chore(android): prepare SaludYa internal APK release | 13/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [aed625c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/aed625cb1624f8462f5121120e4b9ea997e90669) | chore(qr): align reader branch with integrated staff app | 27/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [48fe27a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a620c2092cfb837b777554b3eb8a8e3e96) | feat(qr): validate appointment scans and register arrivals | 27/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [545fd65](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd651f05972f3464cee3097f6cf73281f2e08) | feat(qr): add camera scanning and manual attendance fallback | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [5a7044a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/5a7044a52569acb5298b85571e3e33819210f1b1) | feat: Inicicializando proyecto con Flutter | 30/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | login | [05b4457](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | login | [13e53e8](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/13e53e875a6ec09612b86a5cc48441b54ce9504a) | fix(auth): point Flutter API to deployed backend | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [f541000](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f54100022b0e10daa85c8e313a964334ae0c1ac3) | feat(home): load staff dashboard and reservation data from backend | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [fbcac20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/fbcac20dc85553635abe22daeee121b1ee5b5734) | feat(home): add staff overview and reservation detail screens | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [10adb15](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/10adb156d630baec97a1f8d34724bec3b963843b) | feat(home): open staff dashboard after authentication | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [7836504](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/783650498032adb4f5029d4d72eb4c8bf93bdd1c) | feat(home): connect arrival and queue shortcuts to existing QR module | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [893db0f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/893db0f707d0f8cca3b0b47f8dc06fe0265c7b8f) | fix(home): resolve staff identity and handle queue lifecycle states | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [820f2f2](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/820f2f2d50af9d8423578b9d1329a0e87be76932) | chore(home): lock scanner dependency and align analyzer style | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | schedule | [cc15285](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc152859ef4388321027f6d9d7822022436e2115) | Domain, Application terminados | 30/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | schedule | [d689c20](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [72862e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/72862e156c8589518277be06b11a183b8a6ad409) | feat(qr): implement arrival check-in and attendance qr | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [cc0e20c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/cc0e20c1199b59d4e721ccb8a8354cc48a931765) | feat(settings): implement configuration API integration | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [b5966b6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b5966b61d604d1606282b050eadfb9f4b1d78039) | feat(settings): implement general settings screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [0cad45c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0cad45c182e13a2eef8e1dada66024ff8f6a6761) | feat(settings): implement additional rules screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [83ca3e1](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/83ca3e19eee6ba8262790f8137f9e8c37b912279) | feat(settings): implement capacity editing screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [27ac509](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/27ac50911e64ca26178edb96ca321a5de6235cb9) | feat(settings): implement attention intervals screen | 31/10/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | settings | [0ce4c7d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/0ce4c7d61eb05b4266638800eb859f61f1443c1d) | fix(settings): improve capacity validation feedback | 31/10/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [3d34488](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3d3448871ed1d9ae9e7c201234584b2896b4e2fb) | chore: configure backend API connection | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [3cb21d2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/3cb21d274752fd1924b4aae68f14c02e29626b67) | feat: define patient profile API endpoints | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [749a726](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/749a7261c054377af82df9cedc7fa58cc94b2925) | feat: provide PatientApi through Hilt | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [4079dc2](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/4079dc2f376ec5b613fbd0d4e800acb2e9a33afc) | feat: implement authenticated patient profile repository | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [7796166](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/77961665061a9accb0b1884a46a6ab09951535a9) | feat: display authenticated patient profile in configuration | 11/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | patient-configuration | [b93f2b9](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/b93f2b93af9f51406cdcebbb935cd9b7fa4bc7ac) | fix: handle coroutine cancellation in patient profile viewmodels | 11/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [55f1882](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/55f188213a7080573f8632e5b332666cc5d970b8) | fix: integrate Flutter app flows and align API usage | 12/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [b4789a5](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [492b51e](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/492b51e295ebb75cb843238e56631e074c362755) | style: align staff screens with SaludYa mockups | 13/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [991d3f6](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/991d3f6a8d08dfc8f8e707af163311a1523d3e32) | chore(android): prepare SaludYa internal APK release | 13/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [aed625c](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/aed625cb1624f8462f5121120e4b9ea997e90669) | chore(qr): align reader branch with integrated staff app | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [48fe27a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a620c2092cfb837b777554b3eb8a8e3e96) | feat(qr): validate appointment scans and register arrivals | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [545fd65](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd651f05972f3464cee3097f6cf73281f2e08) | feat(qr): add camera scanning and manual attendance fallback | 27/11/2026 |
+
+:::
 
 *Nota. Elaboración del equipo RuwaLabs a partir del historial de Git, consultado el 28 de noviembre de 2026. La rama indicada contiene el commit y no implica que el cambio ya se haya integrado a develop.*
+
+::::keep
 
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
 Las pruebas automatizadas identificadas para el Sprint 2 se concentran en la aplicación administrativa de Flutter. Con `flutter_test` se comprueban pantallas y cambios de estado; las pruebas de repositorios y del cliente HTTP usan respuestas simuladas para verificar rutas, parámetros y manejo de errores sin depender del servidor publicado.
+
+::::
 
 La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de prueba. Los commits de Agenda y de los flujos administrativos incluyen tanto la implementación como sus pruebas. La actualización del lector QR incorpora pruebas de validación, contratos HTTP y navegación de llegada.
 
@@ -9772,13 +11335,17 @@ La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de pru
 
 *Commits de la suite de pruebas del Sprint 2*
 
+:::table{widths="14.375%,18.750%,10.000%,43.750%,13.125%"}
+
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 | :--- | :--- | :--- | :--- | :--- |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `login` | [05b445712c8231e600abe7e3f17d8b123228033f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `home` | [a9d67c53661b5089dd3b38ad56660b3a4fe55c73](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/a9d67c53661b5089dd3b38ad56660b3a4fe55c73) | test(home): cover dashboard data navigation and recovery states | 31/10/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `schedule` | [d689c208bc2a7b65bf06bc3da044a72c75cfa6cc](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `develop` | [b4789a5249e2ac5f696e986301c6144d7d90142b](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
-| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [df123a307723653c1f3da476ffdd4047dc3f1c2d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/df123a307723653c1f3da476ffdd4047dc3f1c2d) | test(qr): cover scan validation and attendance refresh flows | 27/11/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | login | [05b445712c8231e600abe7e3f17d8b123228033f](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/05b445712c8231e600abe7e3f17d8b123228033f) | feat(auth): implement staff login and password recovery | 31/10/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | home | [a9d67c53661b5089dd3b38ad56660b3a4fe55c73](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/a9d67c53661b5089dd3b38ad56660b3a4fe55c73) | test(home): cover dashboard data navigation and recovery states | 31/10/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | schedule | [d689c208bc2a7b65bf06bc3da044a72c75cfa6cc](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/d689c208bc2a7b65bf06bc3da044a72c75cfa6cc) | Pantallas avanzadas | 01/11/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | develop | [b4789a5249e2ac5f696e986301c6144d7d90142b](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/b4789a5249e2ac5f696e986301c6144d7d90142b) | feat: implement staff calendar and attendance flows | 12/11/2026 |
+| [RuwaLabs/frontend-flutter-saludya](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [df123a307723653c1f3da476ffdd4047dc3f1c2d](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/df123a307723653c1f3da476ffdd4047dc3f1c2d) | test(qr): cover scan validation and attendance refresh flows | 27/11/2026 |
+
+:::
 
 *Nota. Se verificaron los archivos de prueba modificados por los commits. Los mensajes y fechas se conservan del historial de Git.*
 
@@ -9790,19 +11357,23 @@ La [Tabla 85](#tabla-85) detalla qué comportamiento verifica cada grupo de prue
 
 *Inventario de pruebas automatizadas del Sprint 2*
 
+:::table{widths="15.000%,9.375%,27.500%,48.125%"}
+
 | Componente | Rama | Archivo | Comportamiento verificado |
 | :--- | :--- | :--- | :--- |
-| Acceso | `login` | [auth_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/login/saludya/test/auth_page_test.dart) | Pantalla de inicio de sesión sin registro público y navegación a la solicitud de recuperación por correo. |
-| Inicio: repositorio HTTP | `home` | [home_repository_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_repository_test.dart) | Consultas autenticadas y filtros por fecha y bloque, datos vacíos, errores HTTP, y estados de llegada y atención (US-41 y US-50). |
-| Inicio: controlador | `home` | [home_controller_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_controller_test.dart) | Prevalencia de la respuesta más reciente, finalización segura al desmontar y limpieza de datos al fallar la sesión. |
-| Inicio: pantallas | `home` | [home_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_page_test.dart) | Totales, navegación a cancelaciones y pacientes, reintento, accesos a calendario y QR, y desplazamiento con texto ampliado. |
-| Agenda: navegación | `schedule` | [main_schedule_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/main_schedule_test.dart) | Entrada a Agenda y navegación al calendario. |
-| Agenda: cliente HTTP | `schedule` | [saludya_api_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/saludya_api_test.dart) | Consulta de profesionales y bloques filtrados, y actualización del estado del bloque sin enviar el consultorio como campo editable. |
-| Agenda: ViewModels | `schedule` | [schedule_view_models_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/schedule_view_models_test.dart) | Filtrado de especialidades y de bloques por especialidad y fecha. |
-| Operaciones: repositorio HTTP | `qr` | [operations_repository_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/operations_repository_test.dart) | Consultas y operaciones administrativas del calendario y de la cola de atención mediante respuestas HTTP simuladas. |
-| QR: formato, estado y contratos HTTP | `qr` | [arrival_scan_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scan_test.dart) | Códigos de reserva y tokens firmados, rechazo de formatos ajenos, una sola solicitud por lectura, reintento explícito, errores HTTP, respuestas incompletas y consulta del bloque real de la cita. |
-| QR: pantalla del lector | `qr` | [arrival_scanner_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scanner_page_test.dart) | Confirmación después de la respuesta del servidor, alternativa manual, QR inválido, sesión vencida, cancelación sin registro y bloqueo de la salida mientras se valida la llegada. La cámara se sustituye por un lector simulado en estas pruebas. |
-| Asistencia: recorrido de pantallas | `qr` | [administrative_flow_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/administrative_flow_test.dart) | Flujo administrativo, actualización de la cola del bloque escaneado y aviso ante un fallo de actualización sin volver a registrar la llegada. |
+| Acceso | login | [auth_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/login/saludya/test/auth_page_test.dart) | Pantalla de inicio de sesión sin registro público y navegación a la solicitud de recuperación por correo. |
+| Inicio: repositorio HTTP | home | [home_repository_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_repository_test.dart) | Consultas autenticadas y filtros por fecha y bloque, datos vacíos, errores HTTP, y estados de llegada y atención (US-41 y US-50). |
+| Inicio: controlador | home | [home_controller_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_controller_test.dart) | Prevalencia de la respuesta más reciente, finalización segura al desmontar y limpieza de datos al fallar la sesión. |
+| Inicio: pantallas | home | [home_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/home/saludya/test/home/home_page_test.dart) | Totales, navegación a cancelaciones y pacientes, reintento, accesos a calendario y QR, y desplazamiento con texto ampliado. |
+| Agenda: navegación | schedule | [main_schedule_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/main_schedule_test.dart) | Entrada a Agenda y navegación al calendario. |
+| Agenda: cliente HTTP | schedule | [saludya_api_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/saludya_api_test.dart) | Consulta de profesionales y bloques filtrados, y actualización del estado del bloque sin enviar el consultorio como campo editable. |
+| Agenda: ViewModels | schedule | [schedule_view_models_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/schedule/saludya/test/features/schedule/presentation/schedule_view_models_test.dart) | Filtrado de especialidades y de bloques por especialidad y fecha. |
+| Operaciones: repositorio HTTP | qr | [operations_repository_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/operations_repository_test.dart) | Consultas y operaciones administrativas del calendario y de la cola de atención mediante respuestas HTTP simuladas. |
+| QR: formato, estado y contratos HTTP | qr | [arrival_scan_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scan_test.dart) | Códigos de reserva y tokens firmados, rechazo de formatos ajenos, una sola solicitud por lectura, reintento explícito, errores HTTP, respuestas incompletas y consulta del bloque real de la cita. |
+| QR: pantalla del lector | qr | [arrival_scanner_page_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/attendance/arrival_scanner_page_test.dart) | Confirmación después de la respuesta del servidor, alternativa manual, QR inválido, sesión vencida, cancelación sin registro y bloqueo de la salida mientras se valida la llegada. La cámara se sustituye por un lector simulado en estas pruebas. |
+| Asistencia: recorrido de pantallas | qr | [administrative_flow_test.dart](https://github.com/RuwaLabs/frontend-flutter-saludya/blob/df123a307723653c1f3da476ffdd4047dc3f1c2d/saludya/test/administrative_flow_test.dart) | Flujo administrativo, actualización de la cola del bloque escaneado y aviso ante un fallo de actualización sin volver a registrar la llegada. |
+
+:::
 
 El 12 de noviembre de 2026 se ejecutó `flutter test` por separado en los commits `820f2f2` de `home` y `d689c20` de `schedule`. Pasaron 21 pruebas en `home` (19 de Inicio y 2 de acceso heredadas de `login`) y 5 en `schedule`: 26 en total, sin duplicar las pruebas de acceso.
 
@@ -9810,15 +11381,25 @@ El 27 de noviembre de 2026 se ejecutó la suite de la rama `qr`, en el commit `d
 
 Las pruebas del lector utilizan repositorios, respuestas HTTP y lecturas de cámara simuladas. El flujo de escaneo y registro de llegada se abordó en el Sprint 3 y se documenta en la sección 4.2.3.6. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
 
+::::keep
+
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de ejecución de la aplicación Flutter/Dart para el personal de admisión y el Super Admin. Las capturas corresponden a las pantallas principales de la aplicación administrativa implementada en el Sprint 2 y se organizan por recorrido: inicio y agenda, gestión de bloques, cola de atención y configuración. La evaluación heurística de estas mismas pantallas se detalla en la sección 4.3.3.
+
+::::
+
+::::keep
 
 ##### Inicio y agenda del personal
 
 El inicio del personal resume las citas pendientes y canceladas del día y ofrece accesos directos a la agenda y a la cola de atención, como se observa en la [Figura 225](#figura-225).
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-225"></a>
 
@@ -9826,13 +11407,17 @@ El inicio del personal resume las citas pendientes y canceladas del día y ofrec
 
 *Inicio del personal*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P01-inicio-del-personal.png" alt="Inicio del personal en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P01-inicio-del-personal.png" alt="Inicio del personal en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de inicio del personal de admisión, con las citas pendientes y canceladas del día.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-226"></a>
 
@@ -9840,13 +11425,17 @@ El inicio del personal resume las citas pendientes y canceladas del día y ofrec
 
 *Selección de especialidad*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P02-elegir-especialidad.png" alt="Selección de especialidad en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P02-elegir-especialidad.png" alt="Selección de especialidad en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de selección de especialidad para consultar la agenda del establecimiento.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-227"></a>
 
@@ -9854,17 +11443,25 @@ El inicio del personal resume las citas pendientes y canceladas del día y ofrec
 
 *Calendario operativo*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P03-calendario-operativo.png" alt="Calendario operativo en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P03-calendario-operativo.png" alt="Calendario operativo en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla del calendario operativo con la fecha seleccionada.*
+
+::::
+
+::::keep
 
 ##### Gestión de bloques y cola de atención
 
 La agenda permite consultar los bloques del día, abrir su detalle y editar el profesional, el horario y el estado. La cola presencial y las citas canceladas complementan el control operativo de la jornada.
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-228"></a>
 
@@ -9872,13 +11469,17 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Bloques del día*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P04-bloques-de-hoy.png" alt="Bloques del día en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P04-bloques-de-hoy.png" alt="Bloques del día en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de los bloques del día con sus estados y cupos disponibles.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-229"></a>
 
@@ -9886,13 +11487,17 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Detalle de un bloque*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P05-detalle-de-bloque.png" alt="Detalle de un bloque en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P05-detalle-de-bloque.png" alt="Detalle de un bloque en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla del detalle de un bloque con sus reservas y acciones disponibles.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-230"></a>
 
@@ -9900,13 +11505,17 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Edición de un bloque*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P07-editar-bloque.png" alt="Edición de un bloque en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P07-editar-bloque.png" alt="Edición de un bloque en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de edición de un bloque: profesional, horario y estado.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-231"></a>
 
@@ -9914,13 +11523,17 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Cola presencial*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="Cola presencial en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="Cola presencial en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de la cola presencial con los turnos en espera y en atención.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-232"></a>
 
@@ -9928,13 +11541,17 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Citas canceladas del día*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P19-citas-canceladas.png" alt="Citas canceladas del día en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P19-citas-canceladas.png" alt="Citas canceladas del día en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de las citas canceladas de la jornada.*
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-233"></a>
 
@@ -9942,17 +11559,25 @@ La agenda permite consultar los bloques del día, abrir su detalle y editar el p
 
 *Pacientes con reserva*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P20-pacientes-con-reserva.png" alt="Pacientes con reserva en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/P20-pacientes-con-reserva.png" alt="Pacientes con reserva en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de los pacientes con reserva y su estado de llegada.*
+
+::::
+
+::::keep
 
 ##### Configuración operativa
 
 La configuración operativa cierra el recorrido de reglas del establecimiento en la aplicación administrativa.
 
+::::
+
 <!-- pdf-pagebreak -->
+
+::::keep
 
 <a id="figura-234"></a>
 
@@ -9960,15 +11585,21 @@ La configuración operativa cierra el recorrido de reglas del establecimiento en
 
 *Configuración general*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/H01-configuracion-general.png" alt="Configuración general en la aplicación administrativa" width="50%"/>
+<p style="text-align:center" align="center">
+  <img src="chapter-04/assets/heuristicas/H01-configuracion-general.png" alt="Configuración general en la aplicación administrativa" width="50%" height="160mm"/>
 </p>
 
 *Nota. Captura de la pantalla de configuración general del establecimiento.*
 
+::::
+
+::::keep
+
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
 En este Sprint se continuó el trabajo sobre los servicios web de SaludYa. La documentación OpenAPI ya implementada se mantiene publicada junto con el backend desplegado en AWS EC2; el alcance del Sprint 2 no incorporó nuevos controladores, sino que la aplicación móvil administrativa consume las operaciones existentes de Identity & Access Management, Appointments & Booking, Arrival & QR Check-in y Hospital Operations & Configuration. La documentación comprende 62 operaciones distribuidas en 53 rutas.
+
+::::
 
 La especificación OpenAPI se publica en `/v3/api-docs` y se mantiene exportada en el repositorio de Web Services (`docs/api/openapi.json`) para su versionado. La API utiliza autenticación HTTP Bearer con JWT (esquema `bearerAuth`); los endpoints públicos (registro, inicio de sesión, verificación de identidad y recuperación de cuenta) están marcados con `@SecurityRequirements` y no requieren token, mientras que el resto exige un token vigente obtenido tras el inicio de sesión. En este Sprint se incorporaron ajustes en el flujo de creación de cuentas de personal de admisión y en la recuperación de acceso mediante código enviado por correo, reflejados en la especificación publicada.
 
@@ -9980,23 +11611,27 @@ La especificación OpenAPI se publica en `/v3/api-docs` y se mantiene exportada 
 
 | Commit | Mensaje | Relación |
 |:--|:--|:--|
-| [`4a8038a`](https://github.com/RuwaLabs/backend-saludya/commit/4a8038a) | `feat(iam): add email-code password recovery and staff seed` | Creación de cuentas de personal de admisión y recuperación por código de correo usada por el acceso administrativo |
-| [`40f9623`](https://github.com/RuwaLabs/backend-saludya/commit/40f9623) | `fix(iam): use Jackson 3 for staff seed` | Ajuste de serialización del personal de admisión para la respuesta documentada del endpoint |
-| [`a592333`](https://github.com/RuwaLabs/backend-saludya/commit/a592333) | `docs(api): add OpenAPI spec export and Web Services endpoint documentation` | Exportación del documento OpenAPI (`docs/api/openapi.json`) que se mantiene publicado |
+| [4a8038a](https://github.com/RuwaLabs/backend-saludya/commit/4a8038a) | feat(iam): add email-code password recovery and staff seed | Creación de cuentas de personal de admisión y recuperación por código de correo usada por el acceso administrativo |
+| [40f9623](https://github.com/RuwaLabs/backend-saludya/commit/40f9623) | fix(iam): use Jackson 3 for staff seed | Ajuste de serialización del personal de admisión para la respuesta documentada del endpoint |
+| [a592333](https://github.com/RuwaLabs/backend-saludya/commit/a592333) | docs(api): add OpenAPI spec export and Web Services endpoint documentation | Exportación del documento OpenAPI (docs/api/openapi.json) que se mantiene publicado |
+
+::::keep
 
 ##### Tabla de endpoints documentados
 
 A continuación se detalla, para cada endpoint, la acción implementada, el verbo HTTP y la sintaxis de llamada, los parámetros admitidos, un ejemplo de petición y de respuesta con datos de muestra, la explicación de la respuesta y el enlace a su documentación desplegada. La URL base es `http://3.129.217.49:8080`. Las operaciones corresponden a las user stories US-30 a US-53 del Sprint 2: IAM (US-30 a US-32), Appointments & Booking (US-36 a US-42 y US-50), Arrival & QR Check-in (US-43 a US-49) y Hospital Operations & Configuration (US-33 a US-35, US-51 a US-53).
 
+::::
+
 ###### IAM — Identity & Access Management
 
 | # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
 | :-: | :-- | :--: | :-- | :-- | :-- | :-- |
-| 1 | Iniciar sesión del personal y del Super Admin | POST | `/api/v1/user-accounts/login` | body: email, password | Valida las credenciales y envía un código de verificación al correo; no revela si el correo existe. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/login) |
-| 2 | Completar inicio de sesión con el código | POST | `/api/v1/user-accounts/login/verify` | body: challengeId, code | Devuelve el token de acceso (JWT) y el rol del usuario. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/verifyLogin) |
-| 3 | Reenviar el código del desafío de login | POST | `/api/v1/user-accounts/login/resend` | body: challengeId | Genera y reenvía un nuevo código para el mismo desafío. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/resendLoginCode) |
-| 4 | Cerrar sesión | POST | `/api/v1/user-accounts/logout` | header: Authorization: Bearer token | Revoca la sesión vigente. Responde sin contenido. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/logout) |
-| 5 | Crear cuenta de personal de admisión | POST | `/api/v1/user-accounts/staff` | header: Authorization (SUPER_ADMIN); body: dni, name, lastname, birthDate, phone, email | Crea la cuenta del personal y envía una invitación para definir contraseña. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/staff) |
+| 1 | Iniciar sesión del personal y del Super Admin | POST | /api/v1/user-accounts/login | body: email, password | Valida las credenciales y envía un código de verificación al correo; no revela si el correo existe. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/login) |
+| 2 | Completar inicio de sesión con el código | POST | /api/v1/user-accounts/login/verify | body: challengeId, code | Devuelve el token de acceso (JWT) y el rol del usuario. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/verifyLogin) |
+| 3 | Reenviar el código del desafío de login | POST | /api/v1/user-accounts/login/resend | body: challengeId | Genera y reenvía un nuevo código para el mismo desafío. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/resendLoginCode) |
+| 4 | Cerrar sesión | POST | /api/v1/user-accounts/logout | header: Authorization: Bearer token | Revoca la sesión vigente. Responde sin contenido. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/logout) |
+| 5 | Crear cuenta de personal de admisión | POST | /api/v1/user-accounts/staff | header: Authorization (SUPER_ADMIN); body: dni, name, lastname, birthDate, phone, email | Crea la cuenta del personal y envía una invitación para definir contraseña. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/IAM%20-%20User%20accounts/staff) |
 
 
 #### Ejemplos de peticiones y respuestas — IAM
@@ -10103,14 +11738,14 @@ Response (200 OK):
 
 | # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
 | :-: | :-- | :--: | :-- | :-- | :-- | :-- |
-| 6 | Listar especialidades | GET | `/api/v1/specialties` | — | Devuelve el catálogo de especialidades. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Specialties/getAllSpecialties) |
-| 7 | Listar doctores por especialidad | GET | `/api/v1/doctors` | query: specialtyId (obligatorio) | Devuelve los doctores de la especialidad indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Doctors/getDoctorsBySpecialty) |
-| 8 | Slots de un doctor en una fecha | GET | `/api/v1/time-slots` | query: doctorId, date (obligatorios) | Devuelve los slots del doctor en la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotsByDoctorAndDate) |
-| 9 | Obtener un slot por id | GET | `/api/v1/time-slots/{id}` | path: id | Devuelve el slot solicitado con su disponibilidad. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotById) |
-| 10 | Editar un slot (doctor, horario y estado) | PUT | `/api/v1/time-slots/{id}` | path: id; body: doctorId, startHour, endHour, status | Edita los datos del slot y devuelve el recurso actualizado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlot) |
-| 11 | Actualizar la capacidad de un slot | PUT | `/api/v1/time-slots/{id}/capacity` | path: id; body: maxCapacity | Actualiza la capacidad máxima del slot. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlotCapacity) |
-| 12 | Listar citas con filtros | GET | `/api/v1/appointments` | query: patientId, timeSlotId, doctorId, specialtyId, date, status | Devuelve las citas que coinciden con los filtros indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
-| 13 | Listar citas canceladas del día | GET | `/api/v1/appointments` | query: date, status=CANCELLED | Permite consultar las citas canceladas e identificar los cupos liberados. Esta consulta no activa automáticamente la reasignación. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+| 6 | Listar especialidades | GET | /api/v1/specialties | — | Devuelve el catálogo de especialidades. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Specialties/getAllSpecialties) |
+| 7 | Listar doctores por especialidad | GET | /api/v1/doctors | query: specialtyId (obligatorio) | Devuelve los doctores de la especialidad indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Doctors/getDoctorsBySpecialty) |
+| 8 | Slots de un doctor en una fecha | GET | /api/v1/time-slots | query: doctorId, date (obligatorios) | Devuelve los slots del doctor en la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotsByDoctorAndDate) |
+| 9 | Obtener un slot por id | GET | /api/v1/time-slots/{id} | path: id | Devuelve el slot solicitado con su disponibilidad. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/getTimeSlotById) |
+| 10 | Editar un slot (doctor, horario y estado) | PUT | /api/v1/time-slots/{id} | path: id; body: doctorId, startHour, endHour, status | Edita los datos del slot y devuelve el recurso actualizado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlot) |
+| 11 | Actualizar la capacidad de un slot | PUT | /api/v1/time-slots/{id}/capacity | path: id; body: maxCapacity | Actualiza la capacidad máxima del slot. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Time%20Slots/updateTimeSlotCapacity) |
+| 12 | Listar citas con filtros | GET | /api/v1/appointments | query: patientId, timeSlotId, doctorId, specialtyId, date, status | Devuelve las citas que coinciden con los filtros indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
+| 13 | Listar citas canceladas del día | GET | /api/v1/appointments | query: date, status=CANCELLED | Permite consultar las citas canceladas e identificar los cupos liberados. Esta consulta no activa automáticamente la reasignación. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Appointments/getAppointments) |
 
 
 #### Ejemplos de peticiones y respuestas — Appointments & Booking
@@ -10296,15 +11931,15 @@ Response (200 OK):
 
 | # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
 | :-: | :-- | :--: | :-- | :-- | :-- | :-- |
-| 14 | Registrar check-in por token QR | POST | `/api/v1/check-ins/qr` | body: qrToken | Registra la llegada, crea el ticket y la entrada en la cola; devuelve la posición. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckIn) |
-| 15 | Registrar check-in por código de reserva | POST | `/api/v1/check-ins/code` | body: bookingCode | Registra la llegada utilizando el código de reserva. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckInByCode) |
-| 16 | Resolver la cola de un slot en una fecha | GET | `/api/v1/attendance-queues` | query: timeSlotId, date (obligatorios) | Devuelve la cola de atención del slot y la fecha indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getQueue) |
-| 17 | Listar las entradas de una cola | GET | `/api/v1/attendance-queues/{id}/entries` | path: id | Lista las entradas de pacientes registradas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getEntries) |
-| 18 | Consultar la posición actual en la cola | GET | `/api/v1/attendance-queues/{id}/position` | path: id | Devuelve la posición del paciente y el total de personas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getPosition_1) |
-| 19 | Llamar al siguiente paciente | POST | `/api/v1/attendance-queues/{id}/call-next` | path: id | Llama al siguiente paciente en espera y devuelve su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/callNext) |
-| 20 | Iniciar la atención de una entrada llamada | POST | `/api/v1/queue-entries/{id}/start` | path: id | Cambia el estado de la entrada a IN_ATTENTION. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/startAttention) |
-| 21 | Finalizar la atención de una entrada | POST | `/api/v1/queue-entries/{id}/finish` | path: id | Marca la entrada como atendida y registra la hora de finalización. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/finishAttention) |
-| 22 | Marcar una entrada como ausente | POST | `/api/v1/queue-entries/{id}/absent` | path: id | Marca al paciente como ausente y actualiza el estado de su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/markAbsent) |
+| 14 | Registrar check-in por token QR | POST | /api/v1/check-ins/qr | body: qrToken | Registra la llegada, crea el ticket y la entrada en la cola; devuelve la posición. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckIn) |
+| 15 | Registrar check-in por código de reserva | POST | /api/v1/check-ins/code | body: bookingCode | Registra la llegada utilizando el código de reserva. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Check-ins/registerCheckInByCode) |
+| 16 | Resolver la cola de un slot en una fecha | GET | /api/v1/attendance-queues | query: timeSlotId, date (obligatorios) | Devuelve la cola de atención del slot y la fecha indicados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getQueue) |
+| 17 | Listar las entradas de una cola | GET | /api/v1/attendance-queues/{id}/entries | path: id | Lista las entradas de pacientes registradas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getEntries) |
+| 18 | Consultar la posición actual en la cola | GET | /api/v1/attendance-queues/{id}/position | path: id | Devuelve la posición del paciente y el total de personas en la cola. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/getPosition_1) |
+| 19 | Llamar al siguiente paciente | POST | /api/v1/attendance-queues/{id}/call-next | path: id | Llama al siguiente paciente en espera y devuelve su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Attendance%20Queues/callNext) |
+| 20 | Iniciar la atención de una entrada llamada | POST | /api/v1/queue-entries/{id}/start | path: id | Cambia el estado de la entrada a IN_ATTENTION. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/startAttention) |
+| 21 | Finalizar la atención de una entrada | POST | /api/v1/queue-entries/{id}/finish | path: id | Marca la entrada como atendida y registra la hora de finalización. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/finishAttention) |
+| 22 | Marcar una entrada como ausente | POST | /api/v1/queue-entries/{id}/absent | path: id | Marca al paciente como ausente y actualiza el estado de su entrada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/Queue%20Entries/markAbsent) |
 
 
 #### Ejemplos de peticiones y respuestas — Arrival & QR Check-in
@@ -10491,10 +12126,10 @@ Response (200 OK):
 
 | # | Acción implementada | Método | Endpoint | Parámetros | Explicación de la respuesta | Documentación |
 | :-: | :-- | :--: | :-- | :-- | :-- | :-- |
-| 23 | Leer la configuración del establecimiento | GET | `/api/v1/config` | — | Devuelve la configuración vigente del establecimiento. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getConfiguration) |
-| 24 | Actualizar la configuración del establecimiento | PUT | `/api/v1/config` | body: maxCapacityPerSlot, bookingOrderScope, checkInToleranceMinutes, postCallToleranceMinutes, reassignmentResponseTimeoutMin, bookingCutoffTime, cancellationDeadlineHours, attendanceQueueVisible | Actualiza la configuración y devuelve los valores actualizados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/updateConfiguration) |
-| 25 | Obtener el panel de métricas del día | GET | `/api/v1/config/dashboard` | query: date (opcional) | Devuelve las métricas operativas correspondientes a la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getDashboard) |
-| 26 | Generar un reporte por rango de fechas | GET | `/api/v1/config/reports` | query: from, to, format (obligatorios; format por defecto JSON) | Genera un reporte del periodo solicitado en el formato indicado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/generateReport) |
+| 23 | Leer la configuración del establecimiento | GET | /api/v1/config | — | Devuelve la configuración vigente del establecimiento. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getConfiguration) |
+| 24 | Actualizar la configuración del establecimiento | PUT | /api/v1/config | body: maxCapacityPerSlot, bookingOrderScope, checkInToleranceMinutes, postCallToleranceMinutes, reassignmentResponseTimeoutMin, bookingCutoffTime, cancellationDeadlineHours, attendanceQueueVisible | Actualiza la configuración y devuelve los valores actualizados. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/updateConfiguration) |
+| 25 | Obtener el panel de métricas del día | GET | /api/v1/config/dashboard | query: date (opcional) | Devuelve las métricas operativas correspondientes a la fecha indicada. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/getDashboard) |
+| 26 | Generar un reporte por rango de fechas | GET | /api/v1/config/reports | query: from, to, format (obligatorios; format por defecto JSON) | Genera un reporte del periodo solicitado en el formato indicado. | [Swagger](http://3.129.217.49:8080/swagger-ui/index.html#/configuration-controller/generateReport) |
 
 
 #### Ejemplos de peticiones y respuestas — Hospital Operations & Configuration
@@ -10606,9 +12241,15 @@ Response (200 OK):
 }
 ```
 
+::::keep
+
 ##### Evidencias de la documentación desplegada
 
 A continuación se presentan las capturas de la documentación desplegada en Swagger UI para los controladores del backend, incluyendo los de IAM, Appointments & Booking, Arrival & QR Check-in, Hospital Operations & Configuration y Reassignment. Cada captura muestra las operaciones disponibles del controlador y su protección mediante autenticación Bearer.
+
+::::
+
+::::keep
 
 ###### 1. IAM - User accounts
 
@@ -10618,9 +12259,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador IAM - User accounts en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-iam-user-accounts.png" alt="Swagger UI - IAM User accounts" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 2. Specialties
 
@@ -10630,9 +12275,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Specialties en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-specialties.png" alt="Swagger UI - Specialties" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 3. Doctors
 
@@ -10642,9 +12291,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Doctors en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-doctors.png" alt="Swagger UI - Doctors" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 4. Time Slots
 
@@ -10654,9 +12307,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Time Slots en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-time-slots.png" alt="Swagger UI - Time Slots" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 5. Appointments
 
@@ -10666,9 +12323,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Appointments en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-appointments.png" alt="Swagger UI - Appointments" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 6. Check-ins
 
@@ -10678,9 +12339,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Check-ins en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-check-ins.png" alt="Swagger UI - Check-ins" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 7. Attendance Queues
 
@@ -10690,9 +12355,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Attendance Queues en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-attendance-queues.png" alt="Swagger UI - Attendance Queues" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 8. Queue Entries
 
@@ -10702,9 +12371,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador Queue Entries en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-queue-entries.png" alt="Swagger UI - Queue Entries" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 9. configuration-controller
 
@@ -10714,9 +12387,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador configuration-controller en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-configuration.png" alt="Swagger UI - configuration-controller" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 10. IAM - Identity verification
 
@@ -10726,9 +12403,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador IAM - Identity verification en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-iam-identity-verification.png" alt="Swagger UI - IAM Identity verification" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 11. IAM - Patients
 
@@ -10738,9 +12419,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador IAM - Patients en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-iam-patients.png" alt="Swagger UI - IAM Patients" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 12. IAM - Linked minors
 
@@ -10750,9 +12435,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador IAM - Linked minors en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-iam-linked-minors.png" alt="Swagger UI - IAM Linked minors" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 13. IAM - Assisted recovery
 
@@ -10762,9 +12451,13 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador IAM - Assisted recovery en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-iam-assisted-recovery.png" alt="Swagger UI - IAM Assisted recovery" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 ###### 14. reassignment-offers-controller
 
@@ -10774,17 +12467,29 @@ A continuación se presentan las capturas de la documentación desplegada en Swa
 
 *Documentación desplegada del controlador reassignment-offers-controller en Swagger UI*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-2/endpoints/swagger-reassignment-offers.png" alt="Swagger UI - reassignment-offers-controller" width="100%"/>
 </p>
+
+::::
+
+::::keep
 
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
 El despliegue del backend, del Landing Page y de la aplicación Android se realizó durante el Sprint 1 y se documentó en la sección 4.2.1.8. Para este avance se mantiene disponible el APK de prueba de Android, generado desde la rama `develop`, y se presenta un recorrido visual de las principales interfaces de la aplicación Kotlin.
 
+::::
+
+::::keep
+
 ##### Aplicación Android — Kotlin
 
 La aplicación Android de SaludYa cuenta con un APK de prueba generado desde la rama `develop`, cuya compilación finalizó correctamente y cuya firma fue verificada. La siguiente secuencia presenta las principales interfaces del recorrido del paciente:
+
+::::
+
+::::keep
 
 <a id="figura-249"></a>
 
@@ -10792,22 +12497,23 @@ La aplicación Android de SaludYa cuenta con un APK de prueba generado desde la 
 
 *Recorrido de pantallas de la aplicación Android para pacientes*
 
-<p align="center">
-  <img src="assets/execution/sprint-1/android-bienvenida.png" alt="Bienvenida" width="115"/>
-  <img src="assets/execution/sprint-1/android-login.png" alt="Inicio de sesión" width="115"/>
-  <img src="assets/execution/sprint-1/android-reserva.png" alt="Reserva de cita" width="115"/>
-  <img src="assets/execution/sprint-1/android-confirmacion.png" alt="Confirmación de reserva" width="115"/>
-  <img src="assets/execution/sprint-1/android-llegada.png" alt="Registro de llegada" width="115"/>
-  <img src="assets/execution/sprint-1/android-ticket.png" alt="Ticket de atención" width="115"/>
-</p>
+<p align="center"><img src="assets/galeria-pantallas-249.svg" alt="Recorrido de seis pantallas de SaludYa" width="100%" height="175mm"/></p>
 
 *Nota. Secuencia de pantallas de la aplicación Android de SaludYa, desde el acceso del paciente hasta la emisión del ticket de atención.*
 
+::::
+
 Enlace de despliegue: [Descargar APK de SaludYa para Android](https://github.com/RuwaLabs/upc-pre-202620-1acc0238-4945-RuwaLabs-report/raw/refs/heads/develop/assets/downloads/SaludYa-develop-debug.apk).
+
+::::keep
 
 ##### Aplicación administrativa — Flutter
 
 La aplicación administrativa desarrollada con Flutter y Dart se despliega como APK para la validación con usuarios. El build se genera desde `develop` con JDK 21 y se distribuye mediante Firebase App Distribution. Las interfaces para el personal de admisión y el Super Admin se presentan en las capturas de la sección 4.2.2.6 y en las evidencias del Sprint 3.
+
+::::
+
+::::keep
 
 <a id="figura-250"></a>
 
@@ -10815,21 +12521,22 @@ La aplicación administrativa desarrollada con Flutter y Dart se despliega como 
 
 *Recorrido de pantallas de la aplicación administrativa Flutter*
 
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P01-inicio-del-personal.png" alt="Inicio del personal" width="115"/>
-  <img src="chapter-04/assets/heuristicas/P02-elegir-especialidad.png" alt="Selección de especialidad" width="115"/>
-  <img src="chapter-04/assets/heuristicas/P03-calendario-operativo.png" alt="Calendario operativo" width="115"/>
-  <img src="chapter-04/assets/heuristicas/P04-bloques-de-hoy.png" alt="Bloques del día" width="115"/>
-  <img src="chapter-04/assets/heuristicas/P05-detalle-de-bloque.png" alt="Detalle de bloque" width="115"/>
-  <img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="Cola presencial" width="115"/>
-</p>
+<p align="center"><img src="assets/galeria-pantallas-250.svg" alt="Recorrido de seis pantallas de SaludYa" width="100%" height="175mm"/></p>
 
 *Nota. Secuencia de pantallas de la aplicación administrativa de SaludYa para el personal de admisión, incluyendo la gestión de agenda, bloques y cola presencial. La versión de validación se distribuye como APK.*
 
+::::
+
+
+::::keep
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 2, el trabajo de la aplicación administrativa se concentró en el repositorio `frontend-flutter-saludya`. El analítico de GitHub del periodo **12 de octubre – 12 de noviembre de 2026** registra **5 autores**, **47 commits en todas las ramas** y **2 commits en `main`**, como se observa en la Figura 251. La actividad se distribuyó entre las ramas `login`, `home`, `schedule`, `qr`, `settings` y `develop`.
+
+::::
+
+::::keep
 
 <a id="figura-251"></a>
 
@@ -10837,11 +12544,13 @@ Durante el Sprint 2, el trabajo de la aplicación administrativa se concentró e
 
 *Actividad del repositorio Flutter durante el Sprint 2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/execution/sprint-2/insight-flutter-av2.png" alt="Actividad del repositorio Flutter durante el Sprint 2" width="100%"/>
 </p>
 
 *Nota. Captura del panel Insights de GitHub del repositorio `frontend-flutter-saludya` para el periodo del 12 de octubre al 12 de noviembre de 2026.*
+
+::::
 
 Durante el mismo periodo, el repositorio `frontend-kotlin-saludya` registró **2 autores**, **1 commit en `main`** y **7 commits en todas las ramas**, además de la publicación de la release **v1.1.0-av2**; la captura de ese analítico se incluye en la sección Project Report Collaboration Insights, correspondiente a la tercera entrega.
 
@@ -10884,6 +12593,8 @@ El **Sprint Goal** se redactó siguiendo el template de Scrum.org, priorizando e
 >
 > *Esto se comprobará cuando el paciente muestre el QR de su reserva, el personal de admisión lo escanee o ingrese el código manual, y el sistema registre la llegada y permita continuar la atención. Se contrastarán pruebas de la versión integrada, respuesta del backend y observación con personal; la reducción de tiempos requiere una medición aparte.*
 
+::::keep
+
 El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 
 <a id="tabla-91"></a>
@@ -10901,9 +12612,16 @@ El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-02, TECH-03 y TECH-05 se verificaron durante el sprint; no se re-estimaron porque son historias transversales que soportan la solución.*
 
+
+::::
+
+::::keep
+
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
 En el **Sprint 3**, el equipo organizó el trabajo enfocado en la consolidación en la rama `develop`, el despliegue del backend y la ejecución de pruebas de integración de extremo a extremo (E2E). La matriz **LACX** (*Leadership-and-Collaboration Matrix*) establece la asignación de líderes (L) y colaboradores (C) para cada aspecto funcional del sprint:
+
+::::
 
 **Tabla LACX — Leadership-and-Collaboration Matrix (Sprint 3)**
 
@@ -10917,15 +12635,21 @@ En el **Sprint 3**, el equipo organizó el trabajo enfocado en la consolidación
 | **Validación con usuarios y evaluación heurística** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Validación del recorrido QR → cola → atención con usuarios y evaluación heurística de la experiencia. |
 | **Cola y atención presencial** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Llamado del siguiente paciente, inicio y fin de atención, y registro de ausencia. |
 | **Configuración Operativa y Reglas** | **Aguilar Untiveros, Rodrigo Fabrizio** | Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Parametrización de intervalos de atención, validación de reglas de negocio y configuración general del establecimiento. |
-| **Integración Continua y Release** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Consolidación de ramas en `develop`, compilación de la versión ejecutable, publicación del release y distribución del APK. |
+| **Integración Continua y Release** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Consolidación de ramas en develop, compilación de la versión ejecutable, publicación del release y distribución del APK. |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+::::keep
 
 #### 4.2.3.3. Sprint Backlog 3
 
 El Sprint 3 tuvo como objetivo cerrar el flujo de llegada por QR y dejar la aplicación en condiciones de release. El tablero se gestionó en **Jira** y se puede revisar en el siguiente enlace y en la [Figura 252](#figura-252).
 
+::::
+
 - Link Jira: https://ruwalabs-salud-ya.atlassian.net/
+
+::::keep
 
 <a id="figura-252"></a>
 
@@ -10933,11 +12657,15 @@ El Sprint 3 tuvo como objetivo cerrar el flujo de llegada por QR y dejar la apli
 
 *Tablero de Jira del Sprint 3*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="chapter-04/assets/sprint-3/jira-board-sprint-3-finalizadas.png" alt="Tablero de Jira del Sprint 3 con US-43 y US-44 finalizadas" width="100%"/>
 </p>
 
 *Nota. Captura del tablero SCRUM del Sprint 3 en Jira con US-43 y US-44 finalizadas, al 02-12-2026.*
+
+::::
+
+<!-- pdf-pagebreak -->
 
 A partir de las historias comprometidas, el equipo descompuso el trabajo en las siguientes tareas de hardening, pruebas y release, como se detalla en la [Tabla 92](#tabla-92).
 
@@ -10964,9 +12692,13 @@ A partir de las historias comprometidas, el equipo descompuso el trabajo en las 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
+::::keep
+
 #### 4.2.3.4. Development Evidence for Sprint Review
 
 El desarrollo del Sprint 3 se concentró en el **lector QR con cámara** y en la integración del registro de llegada con la cola de atención. La aplicación Flutter incorporó la lectura de códigos, el ingreso manual del código de reserva, la validación de la sesión y la actualización de la cola después de confirmar la llegada. En la aplicación Kotlin se completó la generación del QR firmado de la reserva y las pruebas del endpoint de check-in. Los commits principales se detallan en la [Tabla 93](#tabla-93).
+
+::::
 
 <a id="tabla-93"></a>
 
@@ -10974,22 +12706,32 @@ El desarrollo del Sprint 3 se concentró en el **lector QR con cámara** y en la
 
 *Commits de implementación del Sprint 3*
 
+:::table{widths="14.375%,18.750%,10.000%,43.750%,13.125%"}
+
 | Repository | Branch | Commit Id | Commit Message | Committed On |
 | :--- | :--- | :--- | :--- | :--- |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [`545fd65`](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd65) | `feat(qr): add camera scanning and manual attendance fallback` | 27/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [`48fe27a`](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a) | `feat(qr): validate appointment scans and register arrivals` | 27/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `qr` | [`df123a3`](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/df123a3) | `test(qr): cover scan validation and attendance refresh flows` | 27/11/2026 |
-| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | `integration/qr-settings-nov30` | [`f40a858`](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f40a858) | `Merge pull request #1 from RuwaLabs/integration/qr-settings-nov30` | 30/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `checkin` | [`6e5f5cd`](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/6e5f5cd) | `feat(checkin): implement real appointment QR code generation` | 17/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `checkin` | [`e242787`](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/e242787) | `test(checkin): verify signed QR endpoint and session rejection` | 30/11/2026 |
-| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | `integration/qr-reservations-nov30` | [`f5ee3fd`](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/f5ee3fd) | `Merge pull request #3 from RuwaLabs/integration/qr-reservations-nov30` | 30/11/2026 |
-| [Backend](https://github.com/RuwaLabs/backend-saludya) | `develop` | [`b456377`](https://github.com/RuwaLabs/backend-saludya/commit/b456377) | `fix: use Lima timezone for slot expiry` | 13/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [545fd65](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/545fd65) | feat(qr): add camera scanning and manual attendance fallback | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [48fe27a](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/48fe27a) | feat(qr): validate appointment scans and register arrivals | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | qr | [df123a3](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/df123a3) | test(qr): cover scan validation and attendance refresh flows | 27/11/2026 |
+| [Frontend Flutter](https://github.com/RuwaLabs/frontend-flutter-saludya) | integration/qr-settings-nov30 | [f40a858](https://github.com/RuwaLabs/frontend-flutter-saludya/commit/f40a858) | Merge pull request #1 from RuwaLabs/integration/qr-settings-nov30 | 30/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | checkin | [6e5f5cd](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/6e5f5cd) | feat(checkin): implement real appointment QR code generation | 17/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | checkin | [e242787](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/e242787) | test(checkin): verify signed QR endpoint and session rejection | 30/11/2026 |
+| [Frontend Kotlin](https://github.com/RuwaLabs/frontend-kotlin-saludya) | integration/qr-reservations-nov30 | [f5ee3fd](https://github.com/RuwaLabs/frontend-kotlin-saludya/commit/f5ee3fd) | Merge pull request #3 from RuwaLabs/integration/qr-reservations-nov30 | 30/11/2026 |
+| [Backend](https://github.com/RuwaLabs/backend-saludya) | develop | [b456377](https://github.com/RuwaLabs/backend-saludya/commit/b456377) | fix: use Lima timezone for slot expiry | 13/11/2026 |
+
+:::
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
+<!-- pdf-pagebreak -->
+
+::::keep
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 Las pruebas del Sprint 3 se orientaron al lector QR, al registro manual y a la regresión de los módulos administrativos. La [Tabla 94](#tabla-94) resume suites automatizadas; no debe confundirse su resultado con la respuesta del backend desplegado. La [Tabla 95](#tabla-95) resume la verificación de API posterior a la corrección; las incidencias previas se documentan en 4.2.3.7.
+
+::::
 
 <a id="tabla-94"></a>
 
@@ -10997,11 +12739,15 @@ Las pruebas del Sprint 3 se orientaron al lector QR, al registro manual y a la r
 
 *Suites de prueba ejecutadas en el Sprint 3*
 
+:::table{widths="13.836%,18.868%,47.799%,19.497%"}
+
 | Producto | Repositorio | Suite / Archivos | Resultado |
 | :--- | :--- | :--- | :--- |
-| Aplicación Flutter | `frontend-flutter-saludya` | `test/attendance/arrival_scan_test.dart`, `test/attendance/arrival_scanner_page_test.dart`, `test/settings_integration_test.dart`, `test/auth_page_test.dart`, `test/operations_repository_test.dart`, `test/administrative_flow_test.dart`, `test/settings_permissions_test.dart` | 48 pruebas aprobadas |
-| Aplicación Kotlin | `frontend-kotlin-saludya` | Pruebas unitarias de check-in, QR firmado, reservas y configuración | 121 pruebas aprobadas, 14 suites XML |
-| Backend Spring Boot | `backend-saludya` | `IamIntegrationTests`, `IamSecurityTests`, `AdmissionStaffSeedIntegrationTests`, `ResourceOwnershipSecurityTests`, `CheckInCommandServiceExpiryTest`, `TimeSlotExpiryTimeZoneTest`, `SaludyaApplicationTests` | 7 clases de prueba aprobadas |
+| Aplicación Flutter | frontend-flutter-saludya | test/attendance/arrival_scan_test.dart, test/attendance/arrival_scanner_page_test.dart, test/settings_integration_test.dart, test/auth_page_test.dart, test/operations_repository_test.dart, test/administrative_flow_test.dart, test/settings_permissions_test.dart | 48 pruebas aprobadas |
+| Aplicación Kotlin | frontend-kotlin-saludya | Pruebas unitarias de check-in, QR firmado, reservas y configuración | 121 pruebas aprobadas, 14 suites XML |
+| Backend Spring Boot | backend-saludya | IamIntegrationTests, IamSecurityTests, AdmissionStaffSeedIntegrationTests, ResourceOwnershipSecurityTests, CheckInCommandServiceExpiryTest, TimeSlotExpiryTimeZoneTest, SaludyaApplicationTests | 7 clases de prueba aprobadas |
+
+:::
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -11028,9 +12774,15 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. «Aprobado (API)» se refiere a las respuestas HTTP con datos sintéticos documentadas en [integration-results.md](assets/tb2-integration-evidence/integration-results.md) y las capturas `SWAGGER-01`–`SWAGGER-13` posteriores al redespliegue. La fila 1 incorpora además la prueba en dispositivo con cámara real documentada en 4.2.3.6 (Figuras 253–256). Las suites automatizadas de la Tabla 94 usaron adaptadores simulados y no sustituyen esa prueba. Los fallos históricos previos a la corrección se conservan en 4.2.3.7.*
 
+::::keep
+
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
 El Sprint 3 incorporó el lector QR y el código manual. Las Figuras 253 a 256 documentan la prueba realizada el **02-12-2026**: la reserva #32 abierta en la aplicación Kotlin, la lectura de su QR con la cámara de la aplicación Flutter, la confirmación de llegada y el ticket T-001 con el turno asignado. Esta secuencia acredita la lectura física del código y el registro de llegada entre ambas aplicaciones y el backend desplegado. Los mock-ups de 3.1.4.3 son diseño y las pruebas automatizadas de 4.2.3.5 usan un lector simulado; ambas se distinguen de esta evidencia en dispositivo.
+
+::::
+
+::::keep
 
 <a id="figura-253"></a>
 
@@ -11038,11 +12790,15 @@ El Sprint 3 incorporó el lector QR y el código manual. Las Figuras 253 a 256 d
 
 *QR de la reserva en la aplicación Kotlin*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-integration-evidence/QR-DEVICE-01-kotlin-qr-2026-12-02.png" alt="QR de la reserva #32 en la aplicación Kotlin de SaludYa" width="36%"/>
 </p>
 
 *Nota. Pantalla «Código QR» de la aplicación Kotlin con la reserva #32 (Medicina General, 02-12-2026, 09:32–09:59) abierta en el emulador Android. El QR corresponde al token firmado generado por el backend.*
+
+::::
+
+::::keep
 
 <a id="figura-254"></a>
 
@@ -11050,11 +12806,15 @@ El Sprint 3 incorporó el lector QR y el código manual. Las Figuras 253 a 256 d
 
 *Lectura del QR con la cámara de Flutter en un dispositivo físico*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-integration-evidence/QR-DEVICE-02-flutter-scan-2026-12-02.jpeg" alt="Aplicación Flutter escaneando el QR de la cita con la cámara de un celular" width="36%"/>
 </p>
 
 *Nota. La aplicación administrativa Flutter, instalada en un dispositivo Android físico, lee el QR mostrado en el emulador y envía el token a `POST /api/v1/check-ins/qr`.*
+
+::::
+
+::::keep
 
 <a id="figura-255"></a>
 
@@ -11062,11 +12822,15 @@ El Sprint 3 incorporó el lector QR y el código manual. Las Figuras 253 a 256 d
 
 *Confirmación de llegada y posición en la cola*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-integration-evidence/QR-DEVICE-03-arrival-confirmed-2026-12-02.jpeg" alt="Confirmación de llegada de la reserva #32 con posición 1 en la cola" width="36%"/>
 </p>
 
 *Nota. Respuesta del backend: reserva #32, posición 1 de 1, bloque del 02-12-2026 en el consultorio 3, de 09:32 a 09:59.*
+
+::::
+
+::::keep
 
 <a id="figura-256"></a>
 
@@ -11074,30 +12838,36 @@ El Sprint 3 incorporó el lector QR y el código manual. Las Figuras 253 a 256 d
 
 *Ticket de atención con el turno asignado*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-integration-evidence/QR-DEVICE-04-ticket-2026-12-02.jpeg" alt="Ticket T-001 del paciente con llegada registrada y turno asignado" width="36%"/>
 </p>
 
 *Nota. Ticket T-001 de la reserva #32 con la leyenda «Llegada registrada · 09:32», tras el check-in por QR.*
 
+::::
+
 El recorrido en video se presenta en la sección [Video App Validation](#video-app-validation), y las evidencias de servicios y despliegue se detallan en las secciones 4.2.3.7 y 4.2.3.8.
+
+::::keep
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 El enunciado oficial (`Trabajo Final_1ACC0238_202620.pdf`, p. 29; consultado localmente, no versionado aquí) pide documentar endpoints **relacionados con el alcance del Sprint**, acciones, verbo, ruta, parámetros, ejemplo y explicación de respuesta, capturas de interacción con datos de muestra, repositorio y commits de documentación. La rúbrica TB2 (fila «Deployed Web Services RESTful API with Documentation») exige API pública, cobertura funcional del alcance, seguridad por token y documentación accesible; **58 rutas documentadas no demuestran por sí solas cobertura funcional del 100 %**.
 
+::::
+
 **Repositorio de servicios:** [RuwaLabs/backend-saludya](https://github.com/RuwaLabs/backend-saludya). Los commits de Sprint 3 comprobados son [`218b152d4ea77cc8d86abe464bfa2dd2b605d38c`](https://github.com/RuwaLabs/backend-saludya/commit/218b152d4ea77cc8d86abe464bfa2dd2b605d38c) (calendario administrativo y cierre de asistencia), [`b142ee0876d2aa23679578350c4d98f579561cdb`](https://github.com/RuwaLabs/backend-saludya/commit/b142ee0876d2aa23679578350c4d98f579561cdb) (PUT de reglas para admisión) y [`b4563771de8733b5c32d0dbcd69a08592b522487`](https://github.com/RuwaLabs/backend-saludya/commit/b4563771de8733b5c32d0dbcd69a08592b522487) (zona horaria Lima para vencimiento de bloques). La corrección TB2 se publicó en [`a79c7a5`](https://github.com/RuwaLabs/backend-saludya/commit/a79c7a5) (PR #1, merge [`6acb031`](https://github.com/RuwaLabs/backend-saludya/commit/6acb0314ccb99aa0c1bba684a3b59ac129c1b88e) en `develop`). La [documentación exportada del backend](https://github.com/RuwaLabs/backend-saludya/blob/develop/docs/api/README.md) se añadió antes, en [`a592333ebf2e31d56bc17a746ca5601d1332df57`](https://github.com/RuwaLabs/backend-saludya/commit/a592333ebf2e31d56bc17a746ca5601d1332df57); el cambio [`fdf27c4a24f133c1f836fad5bc9069e8acdd684e`](https://github.com/RuwaLabs/backend-saludya/commit/fdf27c4a24f133c1f836fad5bc9069e8acdd684e) eliminó el servidor Swagger fijo en el código. Los endpoints de check-in y reasignación ya existían: se prueban aquí como **regresión de US-43/US-44 y subsanación**, no se les atribuye creación en TB2.
 
 | Alcance | Acción, método y ruta | Parámetros / rol | Relación y estado |
 |:--|:--|:--|:--|
-| Calendario | Consultar `GET /api/v1/time-slots/calendar` | `specialtyId`, `from`, `to` (query); JWT paciente/personal según política general | Agregado en `218b152`; consulta de agenda administrativa. |
-| Cola administrativa | Consultar `GET /api/v1/attendance-queues/{id}/entries/administrative` | `id` (path); admisión o Super Admin | Agregado en `218b152`; vista de las entradas de un bloque. |
-| QR del paciente | Obtener `GET /api/v1/check-ins/appointment/{appointmentId}/qr-token` | `appointmentId` (path); paciente propietario | Regresión: token de reserva para US-43. No autoriza lectura de cámara por sí solo. |
-| Llegada por QR | Registrar `POST /api/v1/check-ins/qr` | JSON `qrToken`; admisión o Super Admin | Regresión US-43; éxito HTTP 201 en EC2 el 02-12. |
-| Llegada manual | Registrar `POST /api/v1/check-ins/code` | JSON `bookingCode`; admisión o Super Admin | Regresión US-44; 201 válido en EC2 el 02-12. El histórico previo al redespliegue registró 201 anticipado y 500 en cancelada; tras el JAR corregido, ambos casos devolvieron **422** en Swagger Try it out. |
-| Cola y estados | Consultar `GET /api/v1/attendance-queues?timeSlotId=…&date=…`, `GET /{id}/entries`; ejecutar `POST /{id}/call-next`, `POST /api/v1/queue-entries/{id}/start`, `/finish`, `/absent` | `timeSlotId`, `date` (query), `id` (path); admisión o Super Admin | Regresión del recorrido de atención; consultar estados/posiciones en GET posterior. |
-| Oferta | Consultar `GET /api/v1/reassignment-offers/pending`; responder `POST /api/v1/reassignment-offers/{id}/reject` o `/accept` | `id` (path para respuesta); paciente titular | Regresión tras corrección desplegada: la ausencia generó oferta 120 (cita 26), el rechazo 200 avanzó a la oferta 121 (cita 27) y la aceptación devolvió 200 `ACCEPTED`. El fallo histórico de reoferta al mismo candidato no se reprodujo. |
-| Configuración | Consultar `GET /api/v1/config`; actualizar `PUT /api/v1/config` | JSON de reglas en PUT; personal admisión o Super Admin; paciente 403 | Permiso PUT modificado en `b142ee0`; GET/PUT de valores idénticos observado, no prueba cambio de parámetros. |
+| Calendario | Consultar GET /api/v1/time-slots/calendar | specialtyId, from, to (query); JWT paciente/personal según política general | Agregado en 218b152; consulta de agenda administrativa. |
+| Cola administrativa | Consultar GET /api/v1/attendance-queues/{id}/entries/administrative | id (path); admisión o Super Admin | Agregado en 218b152; vista de las entradas de un bloque. |
+| QR del paciente | Obtener GET /api/v1/check-ins/appointment/{appointmentId}/qr-token | appointmentId (path); paciente propietario | Regresión: token de reserva para US-43. No autoriza lectura de cámara por sí solo. |
+| Llegada por QR | Registrar POST /api/v1/check-ins/qr | JSON qrToken; admisión o Super Admin | Regresión US-43; éxito HTTP 201 en EC2 el 02-12. |
+| Llegada manual | Registrar POST /api/v1/check-ins/code | JSON bookingCode; admisión o Super Admin | Regresión US-44; 201 válido en EC2 el 02-12. El histórico previo al redespliegue registró 201 anticipado y 500 en cancelada; tras el JAR corregido, ambos casos devolvieron **422** en Swagger Try it out. |
+| Cola y estados | Consultar GET /api/v1/attendance-queues?timeSlotId=…&date=…, GET /{id}/entries; ejecutar POST /{id}/call-next, POST /api/v1/queue-entries/{id}/start, /finish, /absent | timeSlotId, date (query), id (path); admisión o Super Admin | Regresión del recorrido de atención; consultar estados/posiciones en GET posterior. |
+| Oferta | Consultar GET /api/v1/reassignment-offers/pending; responder POST /api/v1/reassignment-offers/{id}/reject o /accept | id (path para respuesta); paciente titular | Regresión tras corrección desplegada: la ausencia generó oferta 120 (cita 26), el rechazo 200 avanzó a la oferta 121 (cita 27) y la aceptación devolvió 200 ACCEPTED. El fallo histórico de reoferta al mismo candidato no se reprodujo. |
+| Configuración | Consultar GET /api/v1/config; actualizar PUT /api/v1/config | JSON de reglas en PUT; personal admisión o Super Admin; paciente 403 | Permiso PUT modificado en b142ee0; GET/PUT de valores idénticos observado, no prueba cambio de parámetros. |
 
 **Estructura de solicitud de US-44** (el código real del fixture es efímero y no se reproduce; este bloque muestra solo el campo documentado, **no** una nueva petición ejecutada):
 
@@ -11128,12 +12898,14 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 | Contexto | Contrato relevante para TB2 | Quién lo consume y qué permite afirmar |
 |:--|:--|:--|
-| Identidad | `POST /api/v1/user-accounts/login`, `/login/verify`, `GET /me`, `POST /staff` | Inicio de sesión de dos pasos, sesión JWT y alta restringida a Super Admin. El `POST` vacío devolvió 400; en la segunda ejecución cinco cuentas **sintéticas** completaron login/verify (200) sin mostrar códigos ni JWT. No se probó la creación de personal por API. |
-| Reservas | `GET /api/v1/appointments`, `DELETE /api/v1/appointments/{id}`, `GET /api/v1/check-ins/appointment/{appointmentId}/qr-token` | Kotlin presenta reserva/QR; el token firmado se genera por backend con acceso de paciente. Una cancelación sintética con más de 24 horas de margen devolvió 200 y liberó un cupo (1 → 0); no se observó oferta nueva por esa cancelación. |
-| Llegada por QR o código | `POST /api/v1/check-ins/qr` (`qrToken`) y `/code` (`bookingCode`) | Flutter dirige token firmado a `/qr` y código de reserva a `/code`. En EC2 con datos sintéticos, ambos devolvieron **201 Created**. El histórico previo al redespliegue registró un 201 anticipado y un **500** en cancelada; tras desplegar el JAR corregido, Swagger Try it out devolvió **422** en cita futura y en cancelada, y **201** en la válida. |
-| Cola y atención | `GET /api/v1/attendance-queues?timeSlotId=…&date=…`, `GET /{id}/entries`, `GET /{id}/entries/administrative`, `POST /{id}/call-next`, `POST /api/v1/queue-entries/{id}/start`, `/finish`, `/absent` | Una consulta anónima a la cola devolvió 401. Con personal sintético, GET posteriores confirmaron las transiciones WAITING → CALLED → IN_ATTENTION → ATTENDED, y otra entrada pasó a ABSENT. |
-| Reasignación | `GET /api/v1/reassignment-offers/pending`, `POST /{id}/accept`, `/reject` | Fallo histórico (03:19 UTC): tras rechazar, aparecía otra oferta PENDING al **mismo candidato**. Con el JAR corregido, Swagger Try it out mostró la oferta 120 (cita 26), el rechazo 200 y una **nueva oferta 121 a la cita 27**, sin repetir al anterior; la aceptación devolvió 200 `ACCEPTED`. No se comprobó notificación externa (el adaptador registra `[PUSH][mock]`). |
-| Reglas e indicadores | `GET/PUT /api/v1/config`, `GET /api/v1/config/dashboard`, `GET /api/v1/config/reports` | GET/PUT con valores idénticos devolvieron 200 para Super Admin y personal de admisión; PUT paciente, 403. GET posterior confirmó los mismos valores; PUT sí modificó `updatedAt`. Dashboard y reporte JSON devolvieron 200; descarga de archivo no verificada. |
+| Identidad | POST /api/v1/user-accounts/login, /login/verify, GET /me, POST /staff | Inicio de sesión de dos pasos, sesión JWT y alta restringida a Super Admin. El POST vacío devolvió 400; en la segunda ejecución cinco cuentas **sintéticas** completaron login/verify (200) sin mostrar códigos ni JWT. No se probó la creación de personal por API. |
+| Reservas | GET /api/v1/appointments, DELETE /api/v1/appointments/{id}, GET /api/v1/check-ins/appointment/{appointmentId}/qr-token | Kotlin presenta reserva/QR; el token firmado se genera por backend con acceso de paciente. Una cancelación sintética con más de 24 horas de margen devolvió 200 y liberó un cupo (1 → 0); no se observó oferta nueva por esa cancelación. |
+| Llegada por QR o código | POST /api/v1/check-ins/qr (qrToken) y /code (bookingCode) | Flutter dirige token firmado a /qr y código de reserva a /code. En EC2 con datos sintéticos, ambos devolvieron **201 Created**. El histórico previo al redespliegue registró un 201 anticipado y un **500** en cancelada; tras desplegar el JAR corregido, Swagger Try it out devolvió **422** en cita futura y en cancelada, y **201** en la válida. |
+| Cola y atención | GET /api/v1/attendance-queues?timeSlotId=…&date=…, GET /{id}/entries, GET /{id}/entries/administrative, POST /{id}/call-next, POST /api/v1/queue-entries/{id}/start, /finish, /absent | Una consulta anónima a la cola devolvió 401. Con personal sintético, GET posteriores confirmaron las transiciones WAITING → CALLED → IN_ATTENTION → ATTENDED, y otra entrada pasó a ABSENT. |
+| Reasignación | GET /api/v1/reassignment-offers/pending, POST /{id}/accept, /reject | Fallo histórico (03:19 UTC): tras rechazar, aparecía otra oferta PENDING al **mismo candidato**. Con el JAR corregido, Swagger Try it out mostró la oferta 120 (cita 26), el rechazo 200 y una **nueva oferta 121 a la cita 27**, sin repetir al anterior; la aceptación devolvió 200 ACCEPTED. No se comprobó notificación externa (el adaptador registra [PUSH][mock]). |
+| Reglas e indicadores | GET/PUT /api/v1/config, GET /api/v1/config/dashboard, GET /api/v1/config/reports | GET/PUT con valores idénticos devolvieron 200 para Super Admin y personal de admisión; PUT paciente, 403. GET posterior confirmó los mismos valores; PUT sí modificó updatedAt. Dashboard y reporte JSON devolvieron 200; descarga de archivo no verificada. |
+
+::::keep
 
 **Evidencia de documentación pública observada (no prueba de negocio):**
 
@@ -11143,9 +12915,13 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Documentación pública del backend en Swagger UI*
 
-<p align="center"><img src="assets/tb2-integration-evidence/DOC-01-openapi-2026-12-02.png" alt="Swagger UI real de SaludYa, capturado sin sesión el 2 de diciembre de 2026" width="85%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/DOC-01-openapi-2026-12-02.png" alt="Swagger UI real de SaludYa, capturado sin sesión el 2 de diciembre de 2026" width="85%"/></p>
+
+::::
 
 **Evidencia de control de acceso observado:** `GET /api/v1/attendance-queues?timeSlotId=1&date=2026-12-02` sin token devolvió HTTP 401 y `IAM_UNAUTHENTICATED`; la captura del cuerpo HTTP no acredita el código de estado por sí sola, que consta en la [matriz de ejecución](assets/tb2-integration-evidence/integration-results.md).
+
+::::keep
 
 <a id="figura-258"></a>
 
@@ -11153,7 +12929,9 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Respuesta del backend a una consulta de cola sin sesión*
 
-<p align="center"><img src="assets/tb2-integration-evidence/INT-07-sin-sesion-2026-12-02.png" alt="Respuesta IAM_UNAUTHENTICATED del backend real al abrir una cola sin sesión" width="85%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/INT-07-sin-sesion-2026-12-02.png" alt="Respuesta IAM_UNAUTHENTICATED del backend real al abrir una cola sin sesión" width="85%"/></p>
+
+::::
 
 **Prueba autenticada autorizada, histórica previa al redespliegue — 02-12-2026, 03:07 UTC:** antes de escribir se respaldó la base en la EC2; se crearon exclusivamente cinco usuarios y cinco reservas sintéticas bajo una especialidad aislada. Los casos, cuerpos sanitizados, estados y GET posteriores figuran en la [matriz detallada](assets/tb2-integration-evidence/integration-results.md). Tras la ejecución se retiraron solo los datos del fixture; se comprobaron cero cuentas, bloques, especialidades y ofertas de prueba, el servicio siguió activo y las reglas conservaron sus valores. La fecha local de negocio (Lima) era 01-12-2026. Los fallos de esta tabla motivaron la corrección: primero se desplegó el JAR `80877c9b…` a las 07:36 UTC y, tras el merge en `develop`, se reconstruyó y redesplegó `faeddaaa…` a las 08:19 UTC; la evidencia vigente es la de Swagger UI incluida más abajo.
 
@@ -11166,6 +12944,8 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 | Ausencia y reasignación | ABSENT + oferta PENDING; rechazo 200 REJECTED seguido de **otra oferta PENDING al mismo candidato**, reproducido también sin check-in previo del candidato | Progresión **fallida antes de la corrección**; [segunda corrida sanitizada](assets/tb2-integration-evidence/tb2-reassignment-independent-2026-12-02.json). Tras el redespliegue, el rechazo avanzó a la cita 27 (oferta 121) y la aceptación devolvió 200. |
 | Cancelación a más de 24 h | 200 CANCELLED; capacidad 1 → 0; sin oferta adicional por cancelación | Liberación de cupo distinta de reasignación por ausencia. |
 
+::::keep
+
 **Capturas reales sanitizadas del cliente HTTP:**
 
 <a id="figura-259"></a>
@@ -11174,7 +12954,11 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Respuesta histórica al check-in con token QR sintético*
 
-<p align="center"><img src="assets/tb2-integration-evidence/INT-01-qr-real-2026-12-02.png" alt="Petición de check-in con token QR sintético y respuesta HTTP 201 observada" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/INT-01-qr-real-2026-12-02.png" alt="Petición de check-in con token QR sintético y respuesta HTTP 201 observada" width="72%"/></p>
+
+::::
+
+::::keep
 
 <a id="figura-260"></a>
 
@@ -11182,7 +12966,11 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Fallo histórico de check-in anticipado*
 
-<p align="center"><img src="assets/tb2-integration-evidence/INT-04-anticipado-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita futura aceptado indebidamente con HTTP 201" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/INT-04-anticipado-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita futura aceptado indebidamente con HTTP 201" width="72%"/></p>
+
+::::
+
+::::keep
 
 <a id="figura-261"></a>
 
@@ -11190,7 +12978,11 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Fallo histórico de check-in de una cita cancelada*
 
-<p align="center"><img src="assets/tb2-integration-evidence/INT-04-cancelada-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita cancelada provoca HTTP 500" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/INT-04-cancelada-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita cancelada provoca HTTP 500" width="72%"/></p>
+
+::::
+
+::::keep
 
 <a id="figura-262"></a>
 
@@ -11198,15 +12990,19 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Consulta del cupo después de cancelar la cita*
 
-<p align="center"><img src="assets/tb2-integration-evidence/INT-11-cupo-despues-2026-12-02.png" alt="GET posterior comprueba que la cancelación dejó currentBookings en cero" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/INT-11-cupo-despues-2026-12-02.png" alt="GET posterior comprueba que la cancelación dejó currentBookings en cero" width="72%"/></p>
+
+::::
 
 **Evidencia Swagger UI «Try it out» tras el redespliegue — 02-12-2026, 07:36–07:59 UTC.** Con el JAR corregido y un *fixture* sintético ya eliminado se ejecutaron trece casos desde el propio Swagger UI. La matriz completa —con códigos de reserva, IDs efímeros, horas UTC y límites— está en [integration-results.md](assets/tb2-integration-evidence/integration-results.md). Los resultados clave: cita futura **422**, cancelada **422**, válida **201** (entrada 14 en cola), duplicado **409**, inexistente **404**, cola **200**, ausencia **204**, oferta 120 rechazada y nueva oferta 121 a otra cita, aceptación **200**. Las capturas ocultan el comando cURL con el JWT; no se publican tokens. El JAR `80877c9b…` verificado aquí contiene el mismo código que `develop` tras el merge `6acb031`; a las 08:19 UTC se reconstruyó y redesplegó desde ese commit (SHA `faeddaaa…`), sin repetir las capturas.
 
 | Caso Swagger | Resultado observado | Evidencia |
 |:--|:--|:--|
-| Sin token / futuro / cancelada / válida | 401 / 422 / 422 / 201 | `SWAGGER-01`–`SWAGGER-04` |
-| Cola / duplicado / inexistente / entradas | 200 / 409 / 404 / 200 | `SWAGGER-05`–`SWAGGER-08` |
-| Ausencia / oferta 120 / rechazo / oferta 121 / aceptación | 204 / 200 PENDING / 200 REJECTED / 200 PENDING (cita 27) / 200 ACCEPTED | `SWAGGER-09`–`SWAGGER-13` |
+| Sin token / futuro / cancelada / válida | 401 / 422 / 422 / 201 | SWAGGER-01–SWAGGER-04 |
+| Cola / duplicado / inexistente / entradas | 200 / 409 / 404 / 200 | SWAGGER-05–SWAGGER-08 |
+| Ausencia / oferta 120 / rechazo / oferta 121 / aceptación | 204 / 200 PENDING / 200 REJECTED / 200 PENDING (cita 27) / 200 ACCEPTED | SWAGGER-09–SWAGGER-13 |
+
+::::keep
 
 <a id="figura-263"></a>
 
@@ -11214,7 +13010,11 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Swagger UI — rechazo de cita cancelada después de la corrección*
 
-<p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-03-cancelled-checkin-422-2026-12-02.png" alt="Swagger Try it out: cita cancelada rechazada con HTTP 422 tras el redespliegue" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/SWAGGER-03-cancelled-checkin-422-2026-12-02.png" alt="Swagger Try it out: cita cancelada rechazada con HTTP 422 tras el redespliegue" width="72%"/></p>
+
+::::
+
+::::keep
 
 <a id="figura-264"></a>
 
@@ -11222,7 +13022,11 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Swagger UI — registro de llegada válido*
 
-<p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-04-valid-checkin-201-2026-12-02.png" alt="Swagger Try it out: check-in válido con HTTP 201 y entrada de cola" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/SWAGGER-04-valid-checkin-201-2026-12-02.png" alt="Swagger Try it out: check-in válido con HTTP 201 y entrada de cola" width="72%"/></p>
+
+::::
+
+::::keep
 
 <a id="figura-265"></a>
 
@@ -11230,30 +13034,42 @@ El detalle de cuerpos efectivamente conservados y límites está en el [registro
 
 *Swagger UI — oferta al siguiente candidato tras un rechazo*
 
-<p align="center"><img src="assets/tb2-integration-evidence/SWAGGER-12-next-candidate-offer-200-2026-12-02.png" alt="Swagger Try it out: oferta 121 dirigida a un segundo candidato tras el rechazo" width="72%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/SWAGGER-12-next-candidate-offer-200-2026-12-02.png" alt="Swagger Try it out: oferta 121 dirigida a un segundo candidato tras el rechazo" width="72%"/></p>
+
+::::
 
 **Límite entre capas.** La API y las pruebas automatizadas con mocks no prueban por sí solas la lectura física de QR. Esa lectura se acredita con la prueba en dispositivo de 4.2.3.6 (Figuras 253–256), que documenta el QR en Kotlin, el escaneo con la cámara de Flutter, la confirmación y el ticket generado. La prueba cubre un dispositivo y una reserva; no sustituye una campaña con varios equipos ni la entrega externa de notificaciones.
+
+::::keep
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por SSH el servicio `saludya` se observó `active/running` y el checkout del backend avanzó de `b456377` a `6acb031` tras integrar el PR #1. Esto acredita **disponibilidad del servicio**, no que cada flujo de negocio funcione. A las **07:36 UTC** se respaldaron PostgreSQL y el JAR anterior y se desplegó el JAR corregido `80877c9b…`; tras el merge, a las **08:19 UTC** se reconstruyó desde `develop` y se redesplegó el JAR `faeddaaa…`. Desde el último arranque `NRestarts=0` y `/v3/api-docs` respondió 200. No se afirma estabilidad histórica previa. La base URL de demostración usa HTTP (`:8080`); los tokens y credenciales no se publican en capturas.
 
+::::
+
 | Producto | Artefacto y versión comprobable | Estado acreditado y limitación |
 |:--|:--|:--|
-| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit `5e6d08b`; JAR desplegado `cb9f4395…` (02-12-2026, 15:33 UTC; sesión de paciente de 24 h); [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200), servicio `active` con `NRestarts=0` tras el redespliegue y peticiones autenticadas documentadas en 4.2.3.7. El JAR previo `faeddaaa…` (`6acb031`) se conserva como respaldo. |
-| Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `2414eb8` | Release `0.1.1` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-administradores`. La compilación incluye el lector QR y el registro manual; la suite de 48 pruebas pasó el 02-12-2026. |
-| Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd` | Release `1.1.0` (`versionCode 2`) publicado el 02-12-2026 en Firebase App Distribution, proyecto `saludya-pacientes`. La suite de 121 pruebas pasó el 02-12-2026, con 14 suites XML. |
+| Backend Spring Boot | [Repositorio backend develop](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit 5e6d08b; JAR desplegado cb9f4395… (02-12-2026, 15:33 UTC; sesión de paciente de 24 h); [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200), servicio active con NRestarts=0 tras el redespliegue y peticiones autenticadas documentadas en 4.2.3.7. El JAR previo faeddaaa… (6acb031) se conserva como respaldo. |
+| Administración Flutter | [Repositorio Flutter develop](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), 2414eb8 | Release 0.1.1 (versionCode 2) publicado el 02-12-2026 en Firebase App Distribution, proyecto saludya-administradores. La compilación incluye el lector QR y el registro manual; la suite de 48 pruebas pasó el 02-12-2026. |
+| Pacientes Kotlin | [Repositorio Kotlin develop](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), f5ee3fd | Release 1.1.0 (versionCode 2) publicado el 02-12-2026 en Firebase App Distribution, proyecto saludya-pacientes. La suite de 121 pruebas pasó el 02-12-2026, con 14 suites XML. |
 
 La publicación trazable de los APK nuevos consta en la subsección de Firebase App Distribution. La publicación del release acredita la distribución del artefacto; las pruebas de API y MockMvc acreditan únicamente los casos y ambientes detallados en 4.2.3.7. La instalación en dispositivos físicos y un flujo móvil end-to-end verificable requieren evidencia adicional. El despliegue inicial de backend y Landing Page se detalla en 4.2.1.8 y 4.2.2.8.
+
+::::keep
 
 ##### Firebase App Distribution — 02-12-2026
 
 Se crearon dos proyectos Firebase independientes y se registró una app Android en cada uno. Se generó un APK nuevo por aplicación desde `develop` y se subió a App Distribution **sin testers asignados**, como canal de distribución interna. Es distribución de artefactos: no integra Firebase Cloud Messaging, no incluye `google-services.json` y no representa publicación en Google Play. Ambos APK usan firma **debug**, válida para pruebas internas, no para tienda. El build de Flutter corresponde a `2414eb8548dd1141514c8c5110a7a3475183b0d0` (`0.1.1`, `versionCode 2`), que incluye el incremento de versión publicado sobre `f40a858`; el build de Kotlin corresponde a `f5ee3fdde06243f106b4e6ce435e5ba3eaa4bbfe` sin cambios locales. Las capturas registran las versiones el **01-12-2026, 23:53–23:54 UTC−5** (02-12 UTC); no registran instalación en dispositivos.
 
+::::
+
 | Producto | Proyecto Firebase / App ID | Paquete | Versión | Commit | Release | SHA-256 |
 |:--|:--|:--|:--|:--|:--|:--|
-| Administración (Flutter) | `saludya-administradores` / `1:366270266274:android:163566a793be5e364dd0fb` | `com.ruwalabs.saludya` | `0.1.1` (`2`) | `2414eb8` | [release `4v54eltj4v2lo`](https://console.firebase.google.com/project/saludya-administradores/appdistribution/app/android:com.ruwalabs.saludya/releases/4v54eltj4v2lo) | `d90c236ddfaee1af8a67f6a3001ec56be8532dd15097c30a5e2389a9e1858aa9` |
-| Pacientes (Kotlin) | `saludya-pacientes` / `1:915433979445:android:291e498b89976bd8adbb7c` | `pe.edu.upc.saludya` | `1.1.0` (`2`) | `f5ee3fd` | [release `6dkjoudv2bcn0`](https://console.firebase.google.com/project/saludya-pacientes/appdistribution/app/android:pe.edu.upc.saludya/releases/6dkjoudv2bcn0) | `90ba825341367736143d009002cc4cc1608fdc31b55d6dde685bff49c1429cf8` |
+| Administración (Flutter) | saludya-administradores / 1:366270266274:android:163566a793be5e364dd0fb | com.ruwalabs.saludya | 0.1.1 (2) | 2414eb8 | [release 4v54eltj4v2lo](https://console.firebase.google.com/project/saludya-administradores/appdistribution/app/android:com.ruwalabs.saludya/releases/4v54eltj4v2lo) | d90c236ddfaee1af8a67f6a3001ec56be8532dd15097c30a5e2389a9e1858aa9 |
+| Pacientes (Kotlin) | saludya-pacientes / 1:915433979445:android:291e498b89976bd8adbb7c | pe.edu.upc.saludya | 1.1.0 (2) | f5ee3fd | [release 6dkjoudv2bcn0](https://console.firebase.google.com/project/saludya-pacientes/appdistribution/app/android:pe.edu.upc.saludya/releases/6dkjoudv2bcn0) | 90ba825341367736143d009002cc4cc1608fdc31b55d6dde685bff49c1429cf8 |
+
+::::keep
 
 **Evidencia de consola — proyecto `saludya-administradores`:**
 
@@ -11263,7 +13079,11 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 *Distribución de la aplicación administrativa en Firebase*
 
-<p align="center"><img src="assets/tb2-integration-evidence/FIREBASE-01-administradores-2026-12-02.jpg" alt="Release 0.1.1 de SaludYa Administradores en Firebase App Distribution" width="85%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/FIREBASE-01-administradores-2026-12-02.jpg" alt="Release 0.1.1 de SaludYa Administradores en Firebase App Distribution" width="85%"/></p>
+
+::::
+
+::::keep
 
 **Evidencia de consola — proyecto `saludya-pacientes`:**
 
@@ -11273,7 +13093,9 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 *Distribución de la aplicación de pacientes en Firebase*
 
-<p align="center"><img src="assets/tb2-integration-evidence/FIREBASE-02-pacientes-2026-12-02.jpg" alt="Release 1.1.0 de SaludYa Pacientes en Firebase App Distribution" width="85%"/></p>
+<p style="text-align:center" align="center"><img src="assets/tb2-integration-evidence/FIREBASE-02-pacientes-2026-12-02.jpg" alt="Release 1.1.0 de SaludYa Pacientes en Firebase App Distribution" width="85%"/></p>
+
+::::
 
 El release quedó publicado y visible en la consola de Firebase, con su versión, commit y enlace de distribución.
 
@@ -11281,9 +13103,13 @@ El release quedó publicado y visible en la consola de Firebase, con su versión
 
 Los archivos locales verificados son `saludya/build/app/outputs/flutter-apk/app-release.apk` (Flutter, **69 259 002 bytes**) y `app/build/outputs/apk/debug/app-debug.apk` (Kotlin, **23 983 758 bytes** para la versión `1.1.1`), con los SHA-256 de la tabla y del hotfix. Las capturas de consola muestran la lista de versiones, pero **no muestran instalaciones ni testers asignados**; los enlaces de descarga temporales no se publican por expirar. Los releases `0.1.1` y `1.1.0` son anteriores al redespliegue de las 08:19 UTC; el hotfix Kotlin `1.1.1` se publicó después del despliegue backend de las 15:33 UTC.
 
+::::keep
+
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 3, el trabajo se concentró en la rama `develop` de la aplicación Flutter y en la integración del lector QR. La actividad del periodo **23 de noviembre al 01 de diciembre de 2026** se distribuyó entre la implementación del escaneo, el registro manual, las pruebas end-to-end, la verificación del backend y la consolidación del informe. La [Tabla 96](#tabla-96) resume los repositorios y los commits principales del periodo.
+
+::::
 
 <a id="tabla-96"></a>
 
@@ -11293,14 +13119,16 @@ Durante el Sprint 3, el trabajo se concentró en la rama `develop` de la aplicac
 
 | Repositorio | Rama principal del sprint | Commits representativos | Aporte |
 | :--- | :--- | :--- | :--- |
-| `frontend-flutter-saludya` | `qr`, `integration/qr-settings-nov30`, `develop` | `545fd65`, `48fe27a`, `df123a3`, `f40a858` | Lector QR con cámara, código manual, pruebas de escaneo y merge a `develop`. |
-| `frontend-kotlin-saludya` | `checkin`, `integration/qr-reservations-nov30`, `develop` | `6e5f5cd`, `e242787`, `5c701dc`, `f5ee3fd` | QR firmado de la reserva, pruebas del endpoint de check-in y merge a `develop`. |
-| `backend-saludya` | `develop` | `b456377`, `a79c7a5`, `6acb031` | Verificación del servicio desplegado, corrección de ventana/estado y reasignación, y merge del PR #1. |
-| `upc-pre-202620-1acc0238-4945-RuwaLabs-report` | `develop` | `c4fa276`, `e6095f8`, `efbfc15` | Student Outcome, LACX, servicios y despliegue del Sprint 3. |
+| frontend-flutter-saludya | qr, integration/qr-settings-nov30, develop | 545fd65, 48fe27a, df123a3, f40a858 | Lector QR con cámara, código manual, pruebas de escaneo y merge a develop. |
+| frontend-kotlin-saludya | checkin, integration/qr-reservations-nov30, develop | 6e5f5cd, e242787, 5c701dc, f5ee3fd | QR firmado de la reserva, pruebas del endpoint de check-in y merge a develop. |
+| backend-saludya | develop | b456377, a79c7a5, 6acb031 | Verificación del servicio desplegado, corrección de ventana/estado y reasignación, y merge del PR #1. |
+| upc-pre-202620-1acc0238-4945-RuwaLabs-report | develop | c4fa276, e6095f8, efbfc15 | Student Outcome, LACX, servicios y despliegue del Sprint 3. |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 La participación se distribuyó de la siguiente manera: **Didier Meza** implementó el lector QR, el ingreso manual y sus pruebas automatizadas en Flutter; **Rodrigo Aguilar** generó el QR de la reserva en Kotlin y verificó su lectura; **Alisee Torres** documentó la validación con usuarios y la evaluación heurística; **Paula Montoya** consolidó la planificación, el backlog y el informe; y **Neo Ramos** coordinó servicios, integración y distribución. La documentación del Sprint 3 no atribuye la implementación del lector a Alisee. El equipo mantuvo reuniones de coordinación por Discord y actualizó el tablero de Jira durante el sprint.
+
+::::keep
 
 <a id="figura-268"></a>
 
@@ -11308,11 +13136,15 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Contributors del repositorio del informe*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-report.png" alt="Contributors del repositorio del informe" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 <a id="figura-269"></a>
 
@@ -11320,11 +13152,15 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Contributors de la aplicación Flutter*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-frontend-flutter.png" alt="Contributors de frontend-flutter-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 <a id="figura-270"></a>
 
@@ -11332,11 +13168,15 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Contributors de la aplicación Kotlin*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-frontend-kotlin.png" alt="Contributors de frontend-kotlin-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
+
+::::
+
+::::keep
 
 <a id="figura-271"></a>
 
@@ -11344,11 +13184,13 @@ La participación se distribuyó de la siguiente manera: **Didier Meza** impleme
 
 *Contributors del backend*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-insights/collaborators-backend.png" alt="Contributors de backend-saludya" width="85%"/>
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `backend-saludya`, corte al 28-11-2026.*
+
+::::
 
 ## 4.3. Validation Interviews
 
@@ -11408,9 +13250,13 @@ Las entrevistas se dirigieron a los dos segmentos identificados: **Segmento 1 �
 - La función de qr, ¿consideras que es util? ¿funciona correctamente?
 
 
+::::keep
+
 ### 4.3.2. Registro de Entrevistas
 
 Para cada segmento se realizaron entrevistas de validación, registradas en video como evidencia: las entrevistas 1 y 2 validan la **Landing Page**, la entrevista 3 valida la **aplicación móvil** para la AV2 y la entrevista 4 valida la **aplicación Flutter** con personal de admisión para el TB2. A continuación se presentan, para cada entrevista, los datos del participante, el enlace del video, la captura del cuadro de video, el timing de inicio y un resumen descriptivo de las respuestas, incluyendo las características objetivas y subjetivas del entrevistado.
+
+::::
 
 #### Entrevista 1 — Segmento: Personal administrativo
 
@@ -11424,15 +13270,19 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | https://youtu.be/OYaoAsbkC0s |
 | Inicio de la entrevista | 00:01 |
 
+::::keep
+
 <a id="figura-272"></a>
 
 **Figura 272**
 
 *Cuadro de video de la entrevista 1 — personal administrativo*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Entrevistas%20landing%20page/Alisee.jpeg" alt="Cuadro de video de la entrevista 1 (personal administrativo)" width="70%"/>
 </p>
+
+::::
 
 **Resumen.** Alvaro es un adulto de 46 años, residente en el distrito de Santa, con rol administrativo en un establecimiento de salud. Usa el celular a diario para realizar trámites y califica su comodidad con el dispositivo en 7 de 10. Al explorar la Landing Page interpretó correctamente la propuesta de valor: que SaludYa ofrece soluciones al aglomeramiento del público y a la gestión de citas, aportando agilidad tanto al paciente como al personal de salud; además, el mensaje principal “Citas médicas sin colas” le resultó claro. En cuanto a la navegación, encontró las secciones de forma ordenada y la página se abrió por defecto en español. No echó en falta ninguna sección, considerándola completa. Sobre el diseño, lo percibió claro y agradable, y valoró que no fuera saturado en colores; el contraste, el tamaño de las letras y los botones le permitieron leer y usar la página con facilidad, incluso con una ligera dificultad visual. Verificó el funcionamiento en su celular Android (de gama no alta), donde la página cargó de forma veloz y correcta. Los testimonios de personas reales influyeron en su confianza y la sección “sobre nosotros” / modelo de negocio reforzó su decisión. Manifestó que descargaría, usaría y recomendaría la aplicación, y otorgó la máxima probabilidad de recomendación (5 de 5). No cambiaría nada y pidió que la aplicación mantenga un rendimiento ágil en equipos móviles. **Características del arquetipo:** adulto, personal administrativo, usuario frecuente de móvil, orientado a la practicidad, valora la claridad visual y el bajo ruido cromático, prioriza la velocidad y la confianza (respaldada por testimonios), prefiere el español y usa un dispositivo Android de gama media/baja.
 
@@ -11532,15 +13382,19 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | https://drive.google.com/file/d/19-pnt9joLZRH_xgGoZjRtWLqU26qJOTC/view?usp=sharing |
 | Inicio de la entrevista | 00:00 |
 
+::::keep
+
 <a id="figura-273"></a>
 
 **Figura 273**
 
 *Cuadro de video de la entrevista 2 — paciente*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Entrevistas%20landing%20page/Neo.jpeg" alt="Cuadro de video de la entrevista 2 (paciente)" width="70%"/>
 </p>
+
+::::
 
 **Resumen.** Michelle es una joven de 20 años, residente en Punta Hermosa y usuaria del servicio como paciente. Usa el celular con frecuencia para realizar trámites. Interpretó la propuesta de valor de SaludYa como una forma de agilizar las citas y ahorrar tiempo, entendió que está dirigida tanto a pacientes como al personal de salud, y le resultó claro el mensaje “Citas médicas sin colas”. Consideró la navegación intuitiva y la organización de la información lógica y ordenada, sin echar en falta secciones, y usó la página en español. Sobre el diseño, lo percibió claro e intuitivo, con un contraste, tamaños de letra y botones adecuados, y sin problemas en la versión móvil. Los testimonios influyeron en su confianza y la sección “sobre nosotros” / modelo de negocio le generó confianza. Indicó que descargaría la aplicación por la confianza y los testimonios, no cambiaría nada por considerarla completa, y su probabilidad de recomendación fue de 4 a 5. **Características del arquetipo:** adulta joven (20 años), paciente, usuaria frecuente de móvil, valora la confianza y las recomendaciones de otras personas, prefiere el español y prioriza la rapidez y la simplicidad.
 
@@ -11650,15 +13504,19 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | [Ver entrevista 3 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg) |
 | Inicio de la entrevista | 00:00                                                                                                                                                                                                                                                                                                                   |
 
+::::keep
+
 <a id="figura-274"></a>
 
 **Figura 274**
 
 *Cuadro de video de la entrevista 3 — paciente*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/EntrevistasValida/michelle2.png" alt="Cuadro de video de la entrevista 3 (paciente)" width="70%"/>
 </p>
+
+::::
 
 **Alcance de la sesión:** esta entrevista valida la **aplicación móvil de SaludYa** para la AV2; no corresponde a la validación de la Landing Page. La misma participante colaboró en la entrevista 2, dedicada a la Landing Page.
 
@@ -11679,15 +13537,19 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Enlace del video | [Ver entrevista 4 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n) |
 | Inicio de la entrevista | 00:00 |
 
+::::keep
+
 <a id="figura-275"></a>
 
 **Figura 275**
 
 *Cuadro de video de la entrevista 4 con personal administrativo*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/EntrevistasValida/validation-tb2-personal.png" alt="Cuadro de video de la entrevista 4 (personal administrativo, TB2)" width="70%"/>
 </p>
+
+::::
 
 *Cuadro de video de la entrevista 4 — personal administrativo (TB2).*
 
@@ -11695,9 +13557,13 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 
 **Resumen.** La sesión se centró en la operación diaria del personal de admisión dentro de la aplicación Flutter. El video documenta el recorrido por las pantallas de inicio, agenda, registro de llegada y cola, y las observaciones de la participante sobre la claridad de la información y las acciones disponibles.
 
+::::keep
+
 ### 4.3.3. Evaluaciones según heurísticas
 
 En esta sección se presenta la evaluación heurística de **SaludYa** (usabilidad, arquitectura de información y diseño inclusivo) atribuida al equipo **RouteGuard**. La documentación identifica el **02-12-2026**, Android `1.1.0` (`f5ee3fd`) y Flutter `v0.1.1` (`2414eb8`), pero **combina capturas del prototipo de Figma con referencias a compilaciones ejecutables**. Los hallazgos sobre textos, jerarquía visual, etiquetas e iconos se pueden evaluar sobre un prototipo; un hallazgo sobre registro de llegada, indicadores o exportación **no acredita** que el servicio se haya ejecutado. Las pruebas de funcionamiento se sustentan en las suites y respuestas observadas de 4.2.3.5–4.2.3.7 y en la prueba de cámara en dispositivo de 4.2.3.6, con sus límites y la distinción entre fallos históricos y respuestas posteriores a la corrección. Las leyendas originales «en ejecución» de las capturas heredadas identifican el material de evaluación, pero no sustituyen la comprobación técnica de cada pantalla.
+
+::::
 
 ### Evaluación 1 — Aplicación Android (paciente)
 
@@ -11814,17 +13680,23 @@ La pantalla "03 · Registro · Datos de acceso" muestra "PASO 3 DE 3", pero al p
 
 
 
+::::keep
+
 <a id="figura-276"></a>
 
 **Figura 276**
 
 *Registro - Datos de acceso*
 
-<img src="chapter-04/assets/heuristicas/01-registro-datos-acceso.png" alt="Registro - Datos de acceso" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/01-registro-datos-acceso.png" alt="Registro - Datos de acceso" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-277"></a>
 
@@ -11832,9 +13704,11 @@ La pantalla "03 · Registro · Datos de acceso" muestra "PASO 3 DE 3", pero al p
 
 *Registro - Verificar correo*
 
-<img src="chapter-04/assets/heuristicas/02-registro-verificar-correo.png" alt="Registro - Verificar correo" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/02-registro-verificar-correo.png" alt="Registro - Verificar correo" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -11851,15 +13725,19 @@ El diálogo "Registro · Correo validado" tiene el título "Correo verificado", 
 
 
 
+::::keep
+
 <a id="figura-278"></a>
 
 **Figura 278**
 
 *Diálogo correo verificado*
 
-<img src="chapter-04/assets/heuristicas/03-dialogo-correo-verificado.png" alt="Diálogo correo verificado" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/03-dialogo-correo-verificado.png" alt="Diálogo correo verificado" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -11876,17 +13754,23 @@ La pantalla "05 · Login · Paciente" solicita correo electrónico y contraseña
 
 
 
+::::keep
+
 <a id="figura-279"></a>
 
 **Figura 279**
 
 *Login paciente*
 
-<img src="chapter-04/assets/heuristicas/04-login-paciente.png" alt="Login paciente" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/04-login-paciente.png" alt="Login paciente" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-280"></a>
 
@@ -11894,9 +13778,11 @@ La pantalla "05 · Login · Paciente" solicita correo electrónico y contraseña
 
 *Diálogo credenciales incorrectas*
 
-<img src="chapter-04/assets/heuristicas/05-dialogo-credenciales-incorrectas.png" alt="Diálogo credenciales incorrectas" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/05-dialogo-credenciales-incorrectas.png" alt="Diálogo credenciales incorrectas" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -11913,17 +13799,23 @@ Las pantallas "03 · Registro · Datos de acceso" y "10 · Recuperación · Nuev
 
 
 
+::::keep
+
 <a id="figura-281"></a>
 
 **Figura 281**
 
 *Registro - Datos de acceso*
 
-<img src="chapter-04/assets/heuristicas/01-registro-datos-acceso.png" alt="Registro - Datos de acceso" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/01-registro-datos-acceso.png" alt="Registro - Datos de acceso" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-282"></a>
 
@@ -11931,9 +13823,11 @@ Las pantallas "03 · Registro · Datos de acceso" y "10 · Recuperación · Nuev
 
 *Recuperación - Nueva contraseña*
 
-<img src="chapter-04/assets/heuristicas/06-recuperacion-nueva-contrasena.png" alt="Recuperación - Nueva contraseña" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/06-recuperacion-nueva-contrasena.png" alt="Recuperación - Nueva contraseña" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -11950,15 +13844,19 @@ En "04 · Registro · Verificar correo" la acción "Reenviar código" es un text
 
 
 
+::::keep
+
 <a id="figura-283"></a>
 
 **Figura 283**
 
 *Registro - Verificar correo*
 
-<img src="chapter-04/assets/heuristicas/02-registro-verificar-correo.png" alt="Registro - Verificar correo" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/02-registro-verificar-correo.png" alt="Registro - Verificar correo" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -11975,15 +13873,19 @@ En las pantallas revisadas todos los textos están en español y no hay una opci
 
 
 
+::::keep
+
 <a id="figura-284"></a>
 
 **Figura 284**
 
 *Dashboard inicio*
 
-<img src="chapter-04/assets/heuristicas/07-dashboard-inicio.png" alt="Dashboard inicio" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/07-dashboard-inicio.png" alt="Dashboard inicio" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12000,17 +13902,23 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 
 
+::::keep
+
 <a id="figura-285"></a>
 
 **Figura 285**
 
 *Dashboard inicio*
 
-<img src="chapter-04/assets/heuristicas/07-dashboard-inicio.png" alt="Dashboard inicio" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/07-dashboard-inicio.png" alt="Dashboard inicio" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-286"></a>
 
@@ -12018,11 +13926,15 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 *Error de carga*
 
-<img src="chapter-04/assets/heuristicas/21-error-carga.png" alt="Error de carga" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/21-error-carga.png" alt="Error de carga" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-287"></a>
 
@@ -12030,9 +13942,11 @@ La acción de reservar aparece como "Reservar una cita" (botón de inicio), "Res
 
 *Reserva - Especialidades*
 
-<img src="chapter-04/assets/heuristicas/18-reserva-especialidad.png" alt="Reserva - Especialidades" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/18-reserva-especialidad.png" alt="Reserva - Especialidades" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12049,17 +13963,23 @@ En "A05 · Llamada a consultorio" el mensaje dice "Acércate dentro del plazo in
 
 
 
+::::keep
+
 <a id="figura-288"></a>
 
 **Figura 288**
 
 *A05 - Llamada a consultorio*
 
-<img src="chapter-04/assets/heuristicas/A05-llamada-a-consultorio.png" alt="A05 - Llamada a consultorio" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A05-llamada-a-consultorio.png" alt="A05 - Llamada a consultorio" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-289"></a>
 
@@ -12067,9 +13987,11 @@ En "A05 · Llamada a consultorio" el mensaje dice "Acércate dentro del plazo in
 
 *A11 - Fuera del plazo*
 
-<img src="chapter-04/assets/heuristicas/A11-fuera-del-plazo.png" alt="A11 - Fuera del plazo" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A11-fuera-del-plazo.png" alt="A11 - Fuera del plazo" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12086,17 +14008,23 @@ Mostrar en A05 un contador regresivo y la hora límite ("Llega antes de las 09:2
 
 
 
+::::keep
+
 <a id="figura-290"></a>
 
 **Figura 290**
 
 *A07 - Atención finalizada*
 
-<img src="chapter-04/assets/heuristicas/A07-atencion-finalizada.png" alt="A07 - Atención finalizada" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A07-atencion-finalizada.png" alt="A07 - Atención finalizada" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-291"></a>
 
@@ -12104,9 +14032,11 @@ Mostrar en A05 un contador regresivo y la hora límite ("Llega antes de las 09:2
 
 *A15 - Ticket de menor*
 
-<img src="chapter-04/assets/heuristicas/A15-ticket-de-menor.png" alt="A15 - Ticket de menor" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A15-ticket-de-menor.png" alt="A15 - Ticket de menor" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12123,17 +14053,23 @@ La cruz médica verde aparece igual en "A03 · Salida registrada", "A06 · Sin l
 
 
 
+::::keep
+
 <a id="figura-292"></a>
 
 **Figura 292**
 
 *A07 - Atención finalizada*
 
-<img src="chapter-04/assets/heuristicas/A07-atencion-finalizada.png" alt="A07 - Atención finalizada" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A07-atencion-finalizada.png" alt="A07 - Atención finalizada" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-293"></a>
 
@@ -12141,9 +14077,11 @@ La cruz médica verde aparece igual en "A03 · Salida registrada", "A06 · Sin l
 
 *A16 - Turno ausente*
 
-<img src="chapter-04/assets/heuristicas/A16-turno-ausente.png" alt="A16 - Turno ausente" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A16-turno-ausente.png" alt="A16 - Turno ausente" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12160,17 +14098,23 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 
 
+::::keep
+
 <a id="figura-294"></a>
 
 **Figura 294**
 
 *C15 - Código vencido*
 
-<img src="chapter-04/assets/heuristicas/C15-codigo-vencido.png" alt="C15 - Código vencido" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C15-codigo-vencido.png" alt="C15 - Código vencido" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-295"></a>
 
@@ -12178,11 +14122,15 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 *C18 - Vínculo no acreditado*
 
-<img src="chapter-04/assets/heuristicas/C18-vinculo-no-acreditado.png" alt="C18 - Vínculo no acreditado" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C18-vinculo-no-acreditado.png" alt="C18 - Vínculo no acreditado" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-296"></a>
 
@@ -12190,9 +14138,11 @@ Usar un ícono distinto por tipo de estado (check para éxito, reloj para espera
 
 *A16 - Turno ausente*
 
-<img src="chapter-04/assets/heuristicas/A16-turno-ausente.png" alt="A16 - Turno ausente" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/A16-turno-ausente.png" alt="A16 - Turno ausente" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12209,15 +14159,19 @@ En "C02 · Mis datos", "Nombre" y "Documento" (solo lectura) tienen el mismo cua
 
 
 
+::::keep
+
 <a id="figura-297"></a>
 
 **Figura 297**
 
 *C02 - Mis datos*
 
-<img src="chapter-04/assets/heuristicas/C02-mis-datos.png" alt="C02 - Mis datos" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C02-mis-datos.png" alt="C02 - Mis datos" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12234,17 +14188,23 @@ Mostrar los datos de solo lectura como texto (sin cuadro) o con estilo deshabili
 
 
 
+::::keep
+
 <a id="figura-298"></a>
 
 **Figura 298**
 
 *C05 - Confirmar cambio por correo*
 
-<img src="chapter-04/assets/heuristicas/C05-confirmar-cambio-por-correo.png" alt="C05 - Confirmar cambio por correo" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C05-confirmar-cambio-por-correo.png" alt="C05 - Confirmar cambio por correo" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-299"></a>
 
@@ -12252,9 +14212,11 @@ Mostrar los datos de solo lectura como texto (sin cuadro) o con estilo deshabili
 
 *C06 - Verificar correo*
 
-<img src="chapter-04/assets/heuristicas/C06-verificar-correo.png" alt="C06 - Verificar correo" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C06-verificar-correo.png" alt="C06 - Verificar correo" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12271,17 +14233,23 @@ Titular cada pantalla según la tarea ("Confirmar cambio de celular" y "Verifica
 
 
 
+::::keep
+
 <a id="figura-300"></a>
 
 **Figura 300**
 
 *C07 - Parientes vinculados*
 
-<img src="chapter-04/assets/heuristicas/C07-parientes-vinculados.png" alt="C07 - Parientes vinculados" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C07-parientes-vinculados.png" alt="C07 - Parientes vinculados" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-301"></a>
 
@@ -12289,9 +14257,11 @@ Titular cada pantalla según la tarea ("Confirmar cambio de celular" y "Verifica
 
 *C08 - Detalle del menor*
 
-<img src="chapter-04/assets/heuristicas/C08-detalle-del-menor.png" alt="C08 - Detalle del menor" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C08-detalle-del-menor.png" alt="C08 - Detalle del menor" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12308,15 +14278,19 @@ Reemplazarlo por una actualización automática o por un texto comprensible ("Ac
 
 
 
+::::keep
+
 <a id="figura-302"></a>
 
 **Figura 302**
 
 *C17 - Dato inválido*
 
-<img src="chapter-04/assets/heuristicas/C17-dato-invalido.png" alt="C17 - Dato inválido" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C17-dato-invalido.png" alt="C17 - Dato inválido" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12335,21 +14309,27 @@ Mostrar el error junto al campo con un mensaje específico ("El celular debe ten
 **Relación con otros hallazgos:** el selector de idioma ya se reportó en el problema #6; este problema amplía el hallazgo a las opciones de notificación y accesibilidad.
 
 
+::::keep
+
 <a id="figura-303"></a>
 
 **Figura 303**
 
 *C01 - Configuración*
 
-<img src="chapter-04/assets/heuristicas/C01-configuracion.png" alt="C01 - Configuración" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/C01-configuracion.png" alt="C01 - Configuración" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
 Agregar un selector de idioma (inglés por defecto), preferencias de notificación y tamaño de texto, y separar "Cerrar sesión" del resto como acción distinta.
 
 ---
+
+<!-- pdf-pagebreak -->
 
 ### Evaluación 2 — Aplicación Flutter (personal y administración)
 
@@ -12446,17 +14426,23 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 
 
+::::keep
+
 <a id="figura-304"></a>
 
 **Figura 304**
 
 *P04 - Bloques de hoy*
 
-<img src="chapter-04/assets/heuristicas/P04-bloques-de-hoy.png" alt="P04 - Bloques de hoy" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P04-bloques-de-hoy.png" alt="P04 - Bloques de hoy" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-305"></a>
 
@@ -12464,11 +14450,15 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 *P11 - Cola presencial*
 
-<img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-306"></a>
 
@@ -12476,9 +14466,11 @@ En "P04 · Bloques de hoy" los estados "Abierto →" y "Completo →" se muestra
 
 *P20 - Pacientes con reserva*
 
-<img src="chapter-04/assets/heuristicas/P20-pacientes-con-reserva.png" alt="P20 - Pacientes con reserva" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P20-pacientes-con-reserva.png" alt="P20 - Pacientes con reserva" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12495,17 +14487,23 @@ Usar etiquetas tipo "chip" con ícono, forma y color distintos por estado (por e
 
 
 
+::::keep
+
 <a id="figura-307"></a>
 
 **Figura 307**
 
 *P07 - Editar bloque*
 
-<img src="chapter-04/assets/heuristicas/P07-editar-bloque.png" alt="P07 - Editar bloque" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P07-editar-bloque.png" alt="P07 - Editar bloque" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-308"></a>
 
@@ -12513,9 +14511,11 @@ Usar etiquetas tipo "chip" con ícono, forma y color distintos por estado (por e
 
 *P23 - Cambio incompatible*
 
-<img src="chapter-04/assets/heuristicas/P23-cambio-incompatible.png" alt="P23 - Cambio incompatible" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P23-cambio-incompatible.png" alt="P23 - Cambio incompatible" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12532,17 +14532,23 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 
 
+::::keep
+
 <a id="figura-309"></a>
 
 **Figura 309**
 
 *P08 - Elegir profesional*
 
-<img src="chapter-04/assets/heuristicas/P08-elegir-profesional.png" alt="P08 - Elegir profesional" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P08-elegir-profesional.png" alt="P08 - Elegir profesional" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-310"></a>
 
@@ -12550,11 +14556,15 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 *P09 - Elegir horario*
 
-<img src="chapter-04/assets/heuristicas/P09-elegir-horario.png" alt="P09 - Elegir horario" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P09-elegir-horario.png" alt="P09 - Elegir horario" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-311"></a>
 
@@ -12562,9 +14572,11 @@ Mostrar, antes de confirmar, un resumen del impacto ("Afecta a 8 reservas") con 
 
 *P10 - Horario por profesional*
 
-<img src="chapter-04/assets/heuristicas/P10-horario-por-profesional.png" alt="P10 - Horario por profesional" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P10-horario-por-profesional.png" alt="P10 - Horario por profesional" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12581,17 +14593,23 @@ En "P11 · Cola presencial" el botón principal "Terminar atención de N.º 1" c
 
 
 
+::::keep
+
 <a id="figura-312"></a>
 
 **Figura 312**
 
 *P11 - Cola presencial*
 
-<img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-313"></a>
 
@@ -12599,9 +14617,11 @@ En "P11 · Cola presencial" el botón principal "Terminar atención de N.º 1" c
 
 *P17 - Atención finalizada*
 
-<img src="chapter-04/assets/heuristicas/P17-atencion-finalizada.png" alt="P17 - Atención finalizada" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P17-atencion-finalizada.png" alt="P17 - Atención finalizada" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12618,17 +14638,23 @@ En "P13 · Plazo de llamada vencido" el botón rojo relleno "Marcar ausente" est
 
 
 
+::::keep
+
 <a id="figura-314"></a>
 
 **Figura 314**
 
 *P13 - Plazo de llamada vencido*
 
-<img src="chapter-04/assets/heuristicas/P13-plazo-de-llamada-vencido.png" alt="P13 - Plazo de llamada vencido" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P13-plazo-de-llamada-vencido.png" alt="P13 - Plazo de llamada vencido" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-315"></a>
 
@@ -12636,9 +14662,11 @@ En "P13 · Plazo de llamada vencido" el botón rojo relleno "Marcar ausente" est
 
 *P16 - Confirmar ausencia*
 
-<img src="chapter-04/assets/heuristicas/P16-confirmar-ausencia.png" alt="P16 - Confirmar ausencia" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P16-confirmar-ausencia.png" alt="P16 - Confirmar ausencia" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12655,17 +14683,23 @@ La barra inferior del personal tiene "Inicio", "Calendario", "Cita" y "Configura
 
 
 
+::::keep
+
 <a id="figura-316"></a>
 
 **Figura 316**
 
 *P11 - Cola presencial*
 
-<img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="P11 - Cola presencial" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-317"></a>
 
@@ -12673,9 +14707,11 @@ La barra inferior del personal tiene "Inicio", "Calendario", "Cita" y "Configura
 
 *P01 - Inicio del personal*
 
-<img src="chapter-04/assets/heuristicas/P01-inicio-del-personal.png" alt="P01 - Inicio del personal" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/P01-inicio-del-personal.png" alt="P01 - Inicio del personal" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12692,17 +14728,23 @@ Renombrar según la tarea ("Cola" o "Atención"), usar un ícono acorde (persona
 
 
 
+::::keep
+
 <a id="figura-318"></a>
 
 **Figura 318**
 
 *H01 - Configuración general*
 
-<img src="chapter-04/assets/heuristicas/H01-configuracion-general.png" alt="H01 - Configuración general" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H01-configuracion-general.png" alt="H01 - Configuración general" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-319"></a>
 
@@ -12710,9 +14752,11 @@ Renombrar según la tarea ("Cola" o "Atención"), usar un ícono acorde (persona
 
 *H02 - Reglas adicionales*
 
-<img src="chapter-04/assets/heuristicas/H02-reglas-adicionales.png" alt="H02 - Reglas adicionales" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H02-reglas-adicionales.png" alt="H02 - Reglas adicionales" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12729,15 +14773,19 @@ En "H02" la tarjeta indica "Prioridad de reasignación: Por especialidad", pero 
 
 
 
+::::keep
+
 <a id="figura-320"></a>
 
 **Figura 320**
 
 *H02 - Reglas adicionales*
 
-<img src="chapter-04/assets/heuristicas/H02-reglas-adicionales.png" alt="H02 - Reglas adicionales" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H02-reglas-adicionales.png" alt="H02 - Reglas adicionales" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12754,15 +14802,19 @@ Definir un solo criterio y expresarlo claro ("Se reasigna primero a quien reserv
 
 
 
+::::keep
+
 <a id="figura-321"></a>
 
 **Figura 321**
 
 *H05 - Validación de regla*
 
-<img src="chapter-04/assets/heuristicas/H05-validacion-de-regla.png" alt="H05 - Validación de regla" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H05-validacion-de-regla.png" alt="H05 - Validación de regla" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12779,17 +14831,23 @@ Mostrar solo el mensaje que corresponde al campo editado, junto al campo y en ro
 
 
 
+::::keep
+
 <a id="figura-322"></a>
 
 **Figura 322**
 
 *H06 - Indicadores diarios*
 
-<img src="chapter-04/assets/heuristicas/H06-indicadores-diarios.png" alt="H06 - Indicadores diarios" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H06-indicadores-diarios.png" alt="H06 - Indicadores diarios" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-323"></a>
 
@@ -12797,9 +14855,11 @@ Mostrar solo el mensaje que corresponde al campo editado, junto al campo y en ro
 
 *H09 - Periodo sin datos*
 
-<img src="chapter-04/assets/heuristicas/H09-periodo-sin-datos.png" alt="H09 - Periodo sin datos" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H09-periodo-sin-datos.png" alt="H09 - Periodo sin datos" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12816,17 +14876,23 @@ En "H08" el usuario elige "Descargar PDF" o "Descargar CSV", y luego "H11 · Exp
 
 
 
+::::keep
+
 <a id="figura-324"></a>
 
 **Figura 324**
 
 *H08 - Exportación*
 
-<img src="chapter-04/assets/heuristicas/H08-exportacion.png" alt="H08 - Exportación" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H08-exportacion.png" alt="H08 - Exportación" width="60%" height="178mm"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
 
+::::
 
+
+
+::::keep
 
 <a id="figura-325"></a>
 
@@ -12834,9 +14900,11 @@ En "H08" el usuario elige "Descargar PDF" o "Descargar CSV", y luego "H11 · Exp
 
 *H11 - Exportación preparada*
 
-<img src="chapter-04/assets/heuristicas/H11-exportacion-preparada.png" alt="H11 - Exportación preparada" width="60%"/>
+<p align="center" style="text-align:center"><img src="chapter-04/assets/heuristicas/H11-exportacion-preparada.png" alt="H11 - Exportación preparada" width="60%"/></p>
 
 *Nota. Captura de la aplicación SaludYa en ejecución, evaluada por el equipo RouteGuard.*
+
+::::
 
 
 **Recomendación:**
@@ -12846,9 +14914,13 @@ Iniciar la descarga al tocar el botón de formato (con una barra de progreso si 
 
 # Conclusiones
 
+::::keep
+
 ## Conclusiones y recomendaciones
 
 A partir del análisis del contexto, las entrevistas, la validación con usuarios y la evidencia del Sprint 3, se presentan las conclusiones y recomendaciones del proyecto.
+
+::::
 
 ### Conclusiones
 
@@ -12887,17 +14959,21 @@ El video de validación reúne las sesiones realizadas con usuarios de los segme
 - [Sesión 3 — Paciente (validación de la aplicación, AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - [Sesión 4 — Personal administrativo (validación de la aplicación Flutter, TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
+::::keep
+
 <a id="figura-326"></a>
 
 **Figura 326**
 
 *Cuadro de video de la sesión 4 de validación con personal administrativo*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/EntrevistasValida/validation-tb2-personal.png" alt="Cuadro de video de la sesión 4 de validación con personal administrativo" width="70%"/>
 </p>
 
 *Nota. Cuadro de video de la cuarta sesión, correspondiente a la validación de la aplicación Flutter con personal de admisión para el TB2; el detalle de las cuatro entrevistas se presenta en la sección 4.3.2.*
+
+::::
 
 
 
@@ -12909,6 +14985,8 @@ Enlace al video: [About the Product — SaludYa](https://upcedupe-my.sharepoint.
 
 La [Figura 327](#figura-327) muestra la portada del video. Haz clic en la imagen para reproducirlo.
 
+::::keep
+
 <a id="figura-327"></a>
 
 **Figura 327**
@@ -12918,6 +14996,8 @@ La [Figura 327](#figura-327) muestra la portada del video. Haz clic en la imagen
 [![Portada del video About the Product de SaludYa](assets/about-the-product-saludya.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCPRhlZh6zFTLR6nYZZQAznAR5hS0pun1VfUat2dsiFfYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4HHW9O)
 
 *Nota. Portada del video elaborado por el equipo RuwaLabs.*
+
+::::
 
 
 
@@ -12939,17 +15019,21 @@ El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo
 | Didier Meza | 04:28 |
 | Alisee Torres | 05:25 |
 
+::::keep
+
 <a id="figura-328"></a>
 
 **Figura 328**
 
 *Portada del video About the Team de SaludYa*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/video-about-the-team-tb2.png" alt="Portada del video About the Team de SaludYa" width="85%"/>
 </p>
 
 *Nota. Portada del video About the Team elaborado por el equipo RuwaLabs.*
+
+::::
 
 
 <!-- pdf-pagebreak -->
@@ -12987,9 +15071,13 @@ World Health Organization (WHO). (2025). _Global strategy on digital health 2020
 
 # Anexos
 
+::::keep
+
 ## Anexo A: Vídeos de entrevistas realizadas
 
 Para la identificación de necesidades de los usuarios, se entrevistó a una pequeña parte del conjunto que forma a los segmentos objetivos.
+
+::::
 
 ### Segmento objetivo 1: Pacientes de zonas urbanas periféricas que acuden a establecimientos públicos de salud
 
@@ -13007,25 +15095,39 @@ Para la identificación de necesidades de los usuarios, se entrevistó a una peq
 
 - [Entrevista #3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQAxoPDUIPTuQou-upR_hnBwARbOntKKq5_cv4dAcDxMApU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldlYiJ9fQ%3D%3D&e=JfXt3p)
 
+::::keep
+
 ## Anexo B: Video About the Product
 
 Demostración de la aplicación SaludYa para pacientes y testimonio de una paciente. La descripción y la portada se encuentran en [Video About the Product](#video-about-the-product).
 
+::::
+
 - [Ver el video About the Product de SaludYa en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCPRhlZh6zFTLR6nYZZQAznAR5hS0pun1VfUat2dsiFfYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4HHW9O)
+
+::::keep
 
 ## Anexo C: Video About the Team
 
 Presentación del equipo de trabajo de SaludYa. Se incluyen la versión final TB2 y la versión anterior AV2.
 
+::::
+
 - [Ver el video About the Team de SaludYa en SharePoint (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB)
 - [Ver la versión anterior del video About the Team (AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=EO61q9)
+
+::::keep
 
 ## Anexo D: Navegación del Prototipo
 
 El prototipo interactivo presenta los flujos principales del Landing Page y de las aplicaciones móviles. Se encuentra disponible en Figma y se incluye una captura de la navegación.
 
+::::
+
 - [Mobile Applications Prototyping — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 - [Video de navegación del prototipo — SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD86sK0jy8MQr6KZPQ2wFZgAcXdULlyn8c5rXMmLGdAi0c?e=rsMBhg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+::::keep
 
 <a id="figura-329"></a>
 
@@ -13033,15 +15135,23 @@ El prototipo interactivo presenta los flujos principales del Landing Page y de l
 
 *Navegación del prototipo de SaludYa*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/prototyping-navigation.png" alt="Captura del video de navegación del prototipo de SaludYa" width="85%"/>
 </p>
 
 *Nota. Captura del video de navegación del prototipo interactivo de las aplicaciones de SaludYa.*
 
+::::
+
+::::keep
+
 ## Anexo E: Evidencias de despliegue y distribución
 
 Este anexo reúne las capturas de despliegue del Landing Page, la documentación pública del backend y la distribución de la aplicación para la validación.
+
+::::
+
+::::keep
 
 <a id="figura-330"></a>
 
@@ -13049,11 +15159,15 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Landing Page desplegada*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Landing-page Deployment Evidence/landing-deployed.png" alt="Landing Page de SaludYa desplegada" width="85%"/>
 </p>
 
 *Nota. Captura del Landing Page publicado en GitHub Pages.*
+
+::::
+
+::::keep
 
 <a id="figura-331"></a>
 
@@ -13061,11 +15175,15 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Documentación OpenAPI desplegada*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/tb2-integration-evidence/DOC-01-openapi-2026-12-02.png" alt="Swagger UI de SaludYa desplegado" width="85%"/>
 </p>
 
 *Nota. Captura de la documentación OpenAPI pública del backend.*
+
+::::
+
+::::keep
 
 <a id="figura-332"></a>
 
@@ -13073,10 +15191,12 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Instancia del backend en AWS EC2*
 
-<p align="center">
+<p style="text-align:center" align="center">
   <img src="assets/Backend Deployment Evidence/instance summary.jpeg" alt="Resumen de la instancia EC2 del backend" width="85%"/>
 </p>
 
 *Nota. Captura del resumen de la instancia EC2 que aloja el backend de SaludYa.*
+
+::::
 
 **Distribución del APK.** La versión de prueba del Sprint 3 se distribuye mediante Firebase App Distribution. El release, la versión (`versionName` y `versionCode`), el commit y el enlace de distribución se detallan en la sección 4.2.3.8.
