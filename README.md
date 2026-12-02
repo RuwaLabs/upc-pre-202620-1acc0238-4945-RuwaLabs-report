@@ -215,11 +215,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
 - El repositorio `backend-saludya` mantuvo la versión desplegada `b456377` y se verificó su documentación OpenAPI pública.
 
-<a id="figura-293"></a>
-
-**Figura 293**
-
-*Contributors del repositorio del informe (TB2)*
+**Evidencia — Contributors del repositorio del informe (TB2)**
 
 <p align="center">
   <img src="assets/tb2-insights/collaborators-report.png" alt="Contributors del repositorio del informe" width="85%"/>
@@ -227,11 +223,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
 
-<a id="figura-294"></a>
-
-**Figura 294**
-
-*Contributors de la aplicación Flutter (TB2)*
+**Evidencia — Contributors de la aplicación Flutter (TB2)**
 
 <p align="center">
   <img src="assets/tb2-insights/collaborators-frontend-flutter.png" alt="Contributors de frontend-flutter-saludya" width="85%"/>
@@ -239,11 +231,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
 
-<a id="figura-295"></a>
-
-**Figura 295**
-
-*Contributors de la aplicación Kotlin (TB2)*
+**Evidencia — Contributors de la aplicación Kotlin (TB2)**
 
 <p align="center">
   <img src="assets/tb2-insights/collaborators-frontend-kotlin.png" alt="Contributors de frontend-kotlin-saludya" width="85%"/>
@@ -251,11 +239,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
 
-<a id="figura-296"></a>
-
-**Figura 296**
-
-*Contributors del backend (TB2)*
+**Evidencia — Contributors del backend (TB2)**
 
 <p align="center">
   <img src="assets/tb2-insights/collaborators-backend.png" alt="Contributors de backend-saludya" width="85%"/>
