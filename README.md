@@ -2409,6 +2409,9 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 
 
 #### Technical stories
+
+Las historias técnicas documentan los enablers transversales que soportan los servicios web, la seguridad y la integración del sistema. Se presentan después de las user stories porque no representan una interacción directa con el usuario final y no forman parte de los story points comprometidos en los sprints.
+
 <!-- TECH-02: Endpoints API REST y OpenAPI -->
 
 
