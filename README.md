@@ -388,7 +388,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
-    - [4.2.3. Sprint 3 (TB2)](#423-sprint-3-tb2)
+    - [4.2.3 Sprint 3](#423-sprint-3)
       - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
       - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
       - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
@@ -10573,7 +10573,7 @@ Durante el Sprint 2, el trabajo de la aplicación administrativa se concentró e
 
 Durante el mismo periodo, el repositorio `frontend-kotlin-saludya` registró **2 autores**, **1 commit en `main`** y **7 commits en todas las ramas**, además de la publicación de la release **v1.1.0-av2**; la captura de ese analítico se incluye en la sección Project Report Collaboration Insights, correspondiente a la tercera entrega.
 
-### 4.2.3. Sprint 3 (TB2)
+### 4.2.3 Sprint 3
 
 #### 4.2.3.1. Sprint Planning 3
 
