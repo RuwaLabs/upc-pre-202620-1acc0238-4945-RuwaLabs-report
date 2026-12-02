@@ -449,14 +449,14 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, Bounded Context Canvases, Context Mapping y el modelo C4 para documentar la arquitectura de SaludYa. Asimismo, incorporé los conceptos de las dos colas complementarias del dominio (Booking Order y Attendance Queue), refinando los bounded contexts existentes y actualizando los diagramas de EventStorming, Context Mapping y Container Level Diagram.</li>
           <li><strong>TB1:</strong> Apliqué buenas prácticas de diseño de interfaces y de documentación para elaborar las guías de estilo, la arquitectura de información y la propuesta visual del Landing Page, así como las convenciones de código y la configuración de despliegue de la solución.</li>
           <li><strong>AV2:</strong> Apliqué conocimientos de configuración operativa al organizar el desarrollo en Flutter de las pantallas de intervalos y reglas del establecimiento, junto con la documentación de la ejecución del Sprint 2.</li>
-          <li><strong>TB2:</strong> Apliqué conocimientos de desarrollo móvil y pruebas de integración al implementar el lector QR con cámara y el registro por código manual en Flutter, validar los estados de llegada y documentar las pruebas end-to-end del flujo de atención.</li>
+          <li><strong>TB2:</strong> Apliqué conocimientos de desarrollo móvil al implementar la generación del QR firmado de la reserva en la aplicación Kotlin y al verificar su lectura con el personal de admisión.</li>
         </ul>
         <strong>Meza Solórzano, Didier Sebastian</strong>
 <ul>
   <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre la técnica 5W2H, el diagrama de Ishikawa, la metodología Lean UX, el análisis competitivo y el diseño de entrevistas para desarrollar de principio a fin la problemática, la solución y la validación con usuarios de SaludYa.</li>
   <li><strong>TB1:</strong> Apliqué nuevos conocimientos de diseño de experiencia de usuario y de aseguramiento de calidad para elaborar los mock-ups y los user flows de las aplicaciones, y para documentar las evidencias de desarrollo, pruebas y ejecución del Sprint 1.</li>
   <li><strong>AV2:</strong> Apliqué conocimientos de visualización de información al organizar el módulo Inicio en Flutter: pacientes con reserva por bloque, citas canceladas, indicadores del día, demanda por especialidad y exportación de reportes, además del diseño de las evidencias de desarrollo y pruebas.</li>
-  <li><strong>TB2:</strong> Apliqué conocimientos de pruebas de regresión y verificación funcional al comprobar el flujo de atención con QR, los indicadores del día y la consistencia de los datos entre la aplicación Flutter y el backend.</li>
+  <li><strong>TB2:</strong> Apliqué conocimientos de desarrollo móvil y lectura de códigos al implementar el escáner QR con cámara y el registro manual en la aplicación Flutter, y al ejecutar las pruebas de regresión del flujo de atención.</li>
 </ul>
         <strong>Montoya Nina, Paula Fernanda</strong>
         <ul>
@@ -478,7 +478,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><strong>AV1:</strong> Apliqué nuevos conocimientos sobre EventStorming, diagramas de usuario y la redacción de User Stories para desarrollar de principio a fin la problemática, la solución y la validación de SaludYa </li>
           <li><strong>TB1:</strong> Apliqué conocimientos de prototipado, de entornos de desarrollo y de control de versiones para elaborar los mock-ups, los user flows, el prototipo de la aplicación y las secciones de entorno de desarrollo y gestión del código.</li>
           <li><strong>AV2:</strong> Apliqué conocimientos de interacción con la cámara y gestión de estados para organizar el registro de llegada por QR o código, la cola y la atención presencial, junto con la matriz de líderes y colaboradores y el análisis de colaboración del Sprint 2.</li>
-          <li><strong>TB2:</strong> Apliqué patrones de desarrollo móvil para la integración de hardware (cámara), permisos y gestión de estados al implementar el registro de llegada por QR y código manual, y al validar el flujo completo de cola y atención con pruebas end-to-end.</li>
+          <li><strong>TB2:</strong> Apliqué técnicas de prueba y validación al ejecutar los recorridos end-to-end del flujo QR → cola → atención, revisar la lectura del QR con el personal de admisión y registrar las observaciones de usabilidad.</li>
 </ul>
       </td>
       <td width="25%">
@@ -489,7 +489,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><strong>AV2:</strong><br>
         Como equipo, aplicamos conocimientos de desarrollo móvil con Flutter/Dart y gestión ágil para distribuir las 24 historias y 84 puntos del Sprint 2 entre acceso, calendario, atención presencial, configuración e indicadores, con una visión compartida de la experiencia administrativa de SaludYa.</p>
 <p><strong>TB2:</strong><br>
-Como equipo, aplicamos conocimientos integrados de desarrollo móvil, integración de cámara, pruebas end-to-end y prácticas ágiles de release para cerrar el flujo de atención con QR y dejar la solución lista para su distribución y validación.</p>
+Como equipo, aplicamos conocimientos integrados de desarrollo móvil, generación y lectura de QR, pruebas end-to-end y prácticas ágiles de release para cerrar el flujo de atención y dejar la solución lista para su distribución y validación.</p>
       </td>
     </tr>
     <tr style="break-inside:auto">
@@ -502,14 +502,14 @@ Como equipo, aplicamos conocimientos integrados de desarrollo móvil, integraci�
           <li><strong>AV1:</strong> Reconocí la necesidad de investigar de forma autónoma técnicas de modelado estratégico y táctico que no había aplicado antes, como EventStorming y Domain-Driven Design, para sustentar con criterios arquitectónicos sólidos el diseño de SaludYa. La correcta delimitación de los bounded contexts y la identificación de las dos colas del dominio me exigieron un análisis profundo para alinear el lenguaje ubicuo con la arquitectura del sistema.</li>
           <li><strong>TB1:</strong> Reconocí la importancia de investigar sobre diseño inclusivo, accesibilidad y arquitectura de la información para sustentar la propuesta visual del producto, así como de conocer las prácticas de despliegue y publicación de la solución.</li>
           <li><strong>AV2:</strong> Reconocí que la implementación de reglas operativas requiere estudiar cómo representar parámetros y validaciones de manera comprensible para el Super Admin. La ejecución de estos flujos en Flutter me permitió relacionar el aprendizaje autónomo con las necesidades reales de configuración del establecimiento.</li>
-          <li><strong>TB2:</strong> Reconocí la necesidad de investigar sobre integración de cámara, permisos en Android y pruebas de regresión para asegurar que el lector QR funcione en dispositivos reales y en distintos estados de la cita.</li>
+          <li><strong>TB2:</strong> Reconocí la necesidad de investigar sobre generación de códigos QR firmados y verificación de su lectura para asegurar que la reserva del paciente pueda validarse en el flujo de llegada.</li>
         </ul>
         <strong>Meza Solórzano, Didier Sebastian</strong>
 <ul>
   <li><strong>AV1:</strong> Reconocí la necesidad de seguir aprendiendo de forma autónoma metodologías que no había aplicado antes, como Lean UX y el diseño de entrevistas cualitativas, para poder sustentar con información real el desarrollo de SaludYa.</li>
   <li><strong>TB1:</strong> Reconocí la necesidad de aprender sobre patrones de diseño de interfaces y de pruebas de software para sustentar los mock-ups y las evidencias de testing del sprint con criterios de calidad.</li>
   <li><strong>AV2:</strong> Reconocí la necesidad de aprender a presentar indicadores y demanda por especialidad con claridad, además de verificar los filtros y formatos de los reportes operativos. El trabajo en Inicio y las pruebas del Sprint 2 reforzaron la importancia de contrastar las interfaces con sus historias de usuario.</li>
-          <li><strong>TB2:</strong> Reconocí la necesidad de profundizar en pruebas de regresión y verificación de datos para asegurar que los indicadores y el flujo de atención mantengan consistencia después de la integración del lector QR.</li>
+          <li><strong>TB2:</strong> Reconocí la necesidad de profundizar en integración de cámara, permisos y manejo de errores HTTP para asegurar que la lectura del QR funcione en el flujo de atención.</li>
 </ul>
         <strong>Montoya Nina, Paula Fernanda</strong>
         <ul>
@@ -531,7 +531,7 @@ Como equipo, aplicamos conocimientos integrados de desarrollo móvil, integraci�
           <li><strong>AV1:</strong> Reconocí la importancia de poner en práctica herramientas y metodologías que no había aplicado antes —como el EventStorming, los diagramas de usuario y la estructuración de User Stories para sustentar y modelar con precisión el desarrollo de SaludYa. La correcta definición de las User Stories técnicas, me exigió un análisis mucho más profundo para alinear los eventos del sistema con la arquitectura tecnológica</li>
           <li><strong>TB1:</strong> Reconocí la importancia de documentar el entorno de desarrollo y aplicar buenas prácticas de control de versiones, así como del prototipado para validar la experiencia antes del desarrollo.</li>
           <li><strong>AV2:</strong> Reconocí la necesidad de aprender sobre lectura de QR, registro manual y transiciones de estado de la cola para cubrir situaciones reales de atención. Este estudio guio mi trabajo en los flujos de llegada, llamado, atención y ausencia del Sprint 2.</li>
-          <li><strong>TB2:</strong> Reconocí la necesidad de aprender de forma permanente sobre procesamiento de imágenes en tiempo real (lectura de QR) y manejo de eventos de estado para responder eficazmente a situaciones reales en sala de espera.</li>          
+          <li><strong>TB2:</strong> Reconocí la necesidad de aprender de forma permanente sobre pruebas end-to-end y validación de flujos con usuarios para comprobar que la lectura del QR y la cola respondan a situaciones reales de atención.</li>          
 </ul>
       </td>
       <td>
@@ -10599,7 +10599,7 @@ El Sprint 3 se planificó como un **sprint de cierre y release**: su alcance se 
 | Sprint 2 Retrospective Summary | Se valoró positivamente la integración de la aplicación administrativa con el backend y la organización por módulos. Como mejora, el equipo acordó anticipar las pruebas end-to-end, mantener Jira actualizado y reservar un sprint específico para el cierre y la distribución del release. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Completar el registro de llegada por QR con cámara y código manual, y validar el flujo end-to-end de atención para dejar la aplicación lista para su distribución y validación con usuarios. |
-| Sprint 3 Velocity | 11 story points comprometidos, más 72 horas de tareas de hardening, pruebas y release. |
+| Sprint 3 Velocity | 11 story points comprometidos, más 76 horas de tareas de hardening, pruebas y release. |
 | Sum of Story Points | 11 |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -10625,7 +10625,7 @@ El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 | Registro de llegada por QR con cámara | US-43 | 8 |
 | Registro de llegada por código manual | US-44 | 3 |
 | **Total de historias** | **2 user stories** | **11** |
-| Pruebas end-to-end, regresión y release | S3-T01 a S3-T11 | 72 horas |
+| Pruebas end-to-end, regresión y release | S3-T01 a S3-T12 | 76 horas |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-02, TECH-03 y TECH-05 se verificaron durante el sprint; no se re-estimaron porque son historias transversales que soportan la solución.*
 
@@ -10640,9 +10640,12 @@ En el **Sprint 3**, el equipo organizó el trabajo enfocado en la consolidación
 | **Acceso, Servicios HTTP y Despliegue** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Conexión de clientes móviles con los servicios web desplegados en entorno real y control de acceso por roles (Super Admin y Admisión). |
 | **Inicio, Indicadores y Reportes** | **Meza Solórzano, Didier Sebastian** | Aguilar Untiveros, Rodrigo Fabrizio; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Visualización de demanda por especialidad, métricas de atención diaria y exportación de reportes operativos en Flutter. |
 | **Agenda Operativa y Calendario Integrado** | **Montoya Nina, Paula Fernanda** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Gestión de bloques horarios, selección de profesionales y consulta de citas integradas en tiempo real. |
-| **Cita, Registro de Llegada (QR/Manual) y Cola** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Implementación del escaneo QR, registro manual por código (US-44), cola de espera presencial y transiciones de estado del paciente. |
+| **Creación del QR de la reserva (app paciente)** | **Aguilar Untiveros, Rodrigo Fabrizio** | Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Generación del QR firmado de la cita en la aplicación Kotlin y verificación de su lectura con el personal. |
+| **Lectura del QR y registro de llegada (app Flutter)** | **Meza Solórzano, Didier Sebastian** | Aguilar Untiveros, Rodrigo Fabrizio; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Integración de cámara y permisos, validación del token QR, ingreso manual del código y alta en la cola de atención. |
+| **Pruebas y validación del flujo QR** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Pruebas end-to-end del recorrido QR → cola → atención, regresión y validación con usuarios. |
+| **Cola y atención presencial** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Llamado del siguiente paciente, inicio y fin de atención, y registro de ausencia. |
 | **Configuración Operativa y Reglas** | **Aguilar Untiveros, Rodrigo Fabrizio** | Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Parametrización de intervalos de atención, validación de reglas de negocio y configuración general del establecimiento. |
-| **Integración Continua y Pruebas E2E** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Consolidación de ramas en `develop`, compilación de la versión ejecutable y ejecución de las suites de pruebas de Flutter, Kotlin y backend. |
+| **Integración Continua y Release** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Consolidación de ramas en `develop`, compilación de la versión ejecutable, publicación del release y distribución del APK. |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -10674,14 +10677,15 @@ A partir de las historias comprometidas, el equipo descompuso el trabajo en las 
 
 | User Story Id | User Story Title | Task Id | Task Title | Estimation (Hours) | Assigned To | Status |
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
-| US-43 | Registro de Llegada por Escaneo de QR | S3-T01 | Integrar cámara y permisos | 8 | Alisee | Done |
-| US-43 | Registro de Llegada por Escaneo de QR | S3-T02 | Validar token QR y estados de error | 6 | Alisee | Done |
-| US-43 | Registro de Llegada por Escaneo de QR | S3-T03 | Registrar la llegada y abrir la cola | 6 | Alisee | Done |
-| US-44 | Registro de Llegada por Código Manual | S3-T04 | Implementar el ingreso manual del código de reserva | 4 | Alisee | Done |
-| US-43, US-44 | Flujo de llegada | S3-T05 | Pruebas end-to-end paciente → QR → cola → atención | 10 | Neo | Done |
-| US-43, US-44 | Flujo de llegada | S3-T06 | Pruebas de regresión de las apps y del backend | 8 | Didier | Done |
+| US-43 | Registro de Llegada por Escaneo de QR | S3-T01 | Integrar cámara y permisos | 8 | Didier | Done |
+| US-43 | Registro de Llegada por Escaneo de QR | S3-T02 | Validar token QR y estados de error | 6 | Didier | Done |
+| US-43 | Registro de Llegada por Escaneo de QR | S3-T03 | Registrar la llegada y abrir la cola | 6 | Didier | Done |
+| US-44 | Registro de Llegada por Código Manual | S3-T04 | Implementar el ingreso manual del código de reserva | 4 | Didier | Done |
+| US-43, US-44 | Flujo de llegada | S3-T05 | Pruebas end-to-end paciente → QR → cola → atención | 10 | Alisee | Done |
+| US-43, US-44 | Flujo de llegada | S3-T06 | Pruebas de regresión de las apps y del backend | 8 | Alisee | Done |
 | US-43, US-44 | Release | S3-T07 | Generar APK, publicar release y distribuir por Firebase App Distribution | 6 | Neo | Done |
 | US-43, US-44 | Release | S3-T08 | Preparar el APK y la evidencia de distribución | 4 | Rodrigo | Done |
+| US-43 | Creación del QR de la reserva | S3-T12 | Verificar la generación y lectura del QR de la reserva | 4 | Rodrigo | Done |
 | US-43, US-44 | Validación | S3-T09 | Validación con usuarios y evaluación heurística del Landing | 8 | Alisee | Done |
 | US-43, US-44 | Documentación | S3-T10 | Consolidar evidencias y actualizar el informe | 4 | Paula | Done |
 | TECH-02, TECH-03, TECH-05 | Enablers técnicos | S3-T11 | Verificar OpenAPI, RBAC, cron jobs e integración DNI | 8 | Neo | Done |
