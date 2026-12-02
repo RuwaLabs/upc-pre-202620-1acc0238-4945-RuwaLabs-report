@@ -8063,7 +8063,7 @@ A continuación se presentan los aspectos principales de la reunión de planific
 | Sprint 1 – 1 Review Summary | No aplica (primer sprint del proyecto). |
 | Sprint 1 – 1 Retrospective Summary | No aplica (primer sprint del proyecto). |
 | **Sprint Goal & User Stories** | |
-| Sprint 1 Goal | Habilitar el registro y la reserva de citas médicas del paciente en la aplicación móvil y publicar el Landing Page con la propuesta de valor de SaludYa. |
+| Sprint 1 Goal | Que un paciente pueda registrarse, reservar y gestionar una cita desde la aplicación móvil, y que el Landing Page presente la propuesta de valor de SaludYa. |
 | Sprint 1 Velocity | 99 story points |
 | Sum of Story Points | 99 |
 
@@ -9432,7 +9432,7 @@ A continuación se presentan los aspectos principales de la reunión de planific
 | Sprint 1 Review Summary         | El primer sprint se enfocó en la aplicación para pacientes, los servicios web y el Landing Page; el informe presenta evidencias de desarrollo, pruebas, ejecución y despliegue de estos productos. El segundo sprint extiende la solución al flujo administrativo. |
 | Sprint 1 Retrospective Summary  | La organización por módulos y responsables del primer sprint se retoma para el segundo. Se prioriza la integración de la navegación y los flujos administrativos para mantener una experiencia coherente entre las funcionalidades.                                |
 | **Sprint Goal & User Stories**  |                                                                                                                                                                                                                                                                    |
-| Sprint 2 Goal                   | Facilitar al personal de admisión y al Super Admin la operación diaria del establecimiento —acceso, agenda, llegada y cola, reglas e indicadores— desde la aplicación móvil administrativa; validar los flujos comprometidos al cierre del 18/11/2026.             |
+| Sprint 2 Goal                   | Que el personal de admisión y el Super Admin gestionen la jornada —acceso, agenda, llegada, cola, reglas e indicadores— desde la aplicación Flutter, con cierre previsto para el 18/11/2026.             |
 | Sprint 2 Velocity (aceptada) | 73 story points |
 | Planned Story Points | 84 story points |
 | Completed Story Points (01/12/2026) | 73 story points |
