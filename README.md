@@ -18,31 +18,28 @@
 
 <h2 align="center" style="text-align:center">Informe del Trabajo Final</h2>
 
-<p align="center" style="text-align:center">Docente</p>
-
-<p align="center" style="text-align:center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
+<p align="center" style="text-align:center"><strong>Docente:</strong> Mayta Guillermo, Jorge Luis</p>
 
 <br>
 
-<p align="center" style="text-align:center">Equipo</p>
+<p align="center" style="text-align:center"><strong>Equipo:</strong> RuwaLabs</p>
 
-<p align="center" style="text-align:center"><strong>RuwaLabs</strong></p>
-
-<p align="center" style="text-align:center">Proyecto</p>
-
-<p align="center" style="text-align:center"><strong>SaludYa</strong></p>
+<p align="center" style="text-align:center"><strong>Proyecto:</strong> SaludYa</p>
 
 <br>
 
 <p align="center" style="text-align:center"><strong>Integrantes</strong></p>
 
-<table align="center" style="margin-left:auto;margin-right:auto">
-  <tr><th>Código</th><th>Apellidos y nombres</th></tr>
-  <tr><td>u202318309</td><td>Aguilar Untiveros, Rodrigo Fabrizio</td></tr>
-  <tr><td>u202319950</td><td>Meza Solórzano, Didier Sebastian</td></tr>
-  <tr><td>u20241d934</td><td>Montoya Nina, Paula Fernanda</td></tr>
-  <tr><td>u20241e418</td><td>Ramos Mera, Neo Daniel</td></tr>
-  <tr><td>u202624323</td><td>Torres Juárez, Alisee Muriel</td></tr>
+<table align="center" border="0" cellspacing="0" cellpadding="0" style="border:none; border-collapse:collapse; margin-left:auto; margin-right:auto;">
+  <tr>
+    <th style="border:none; padding:4px 14px; text-align:left;">Código</th>
+    <th style="border:none; padding:4px 14px; text-align:left;">Apellidos y nombres</th>
+  </tr>
+  <tr><td style="border:none; padding:4px 14px;">u202318309</td><td style="border:none; padding:4px 14px;">Aguilar Untiveros, Rodrigo Fabrizio</td></tr>
+  <tr><td style="border:none; padding:4px 14px;">u202319950</td><td style="border:none; padding:4px 14px;">Meza Solórzano, Didier Sebastian</td></tr>
+  <tr><td style="border:none; padding:4px 14px;">u20241d934</td><td style="border:none; padding:4px 14px;">Montoya Nina, Paula Fernanda</td></tr>
+  <tr><td style="border:none; padding:4px 14px;">u20241e418</td><td style="border:none; padding:4px 14px;">Ramos Mera, Neo Daniel</td></tr>
+  <tr><td style="border:none; padding:4px 14px;">u202624323</td><td style="border:none; padding:4px 14px;">Torres Juárez, Alisee Muriel</td></tr>
 </table>
 
 <p align="center" style="text-align:center"><strong>Período 202620</strong></p>
@@ -2692,12 +2689,12 @@ El backlog ordena las historias de usuario por prioridad e identifica su rol, al
 | 52      | US-51         | Personal de Admisión | Visualización de Indicadores del Día                                               | 5                                | Sprint 2 |
 | 53      | US-52         | Personal de Admisión | Visualización de Demanda por Especialidad                                          | 3                                | Sprint 2 |
 | 54      | US-53         | Personal de Admisión | Exportación de Reporte Operativo                                                   | 5                                | Sprint 2 |
-| 55      | TECH-02       | Developer            | Desarrollo de Endpoints RESTful API con Especificación OpenAPI y Seguridad RBAC    | 8                                | Sprint 3 |
-| 56      | TECH-03       | Developer            | Desarrollo de Cron Jobs en Segundo Plano para Auditoría y Control de Ausencias     | 5                                | Sprint 3 |
-| 57      | TECH-05       | Developer            | Desarrollo del Endpoint API REST para Consulta y Validación de DNI Externa         | 5                                | Sprint 3 |
+| 55      | TECH-02       | Developer            | Desarrollo de Endpoints RESTful API con Especificación OpenAPI y Seguridad RBAC    | 8                                | Transversal |
+| 56      | TECH-03       | Developer            | Desarrollo de Cron Jobs en Segundo Plano para Auditoría y Control de Ausencias     | 5                                | Transversal |
+| 57      | TECH-05       | Developer            | Desarrollo del Endpoint API REST para Consulta y Validación de DNI Externa         | 5                                | Transversal |
 
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Las historias técnicas TECH-02, TECH-03 y TECH-05 son enablers transversales que soportan la solución; no forman parte de los story points comprometidos en los sprints.*
 
 /s
 ## 2.5. Strategic-Level Domain-Driven Design
@@ -10626,7 +10623,7 @@ El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 | **Total de historias** | **2 user stories** | **11** |
 | Pruebas end-to-end, regresión y release | S3-T01 a S3-T11 | 72 horas |
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-02, TECH-03 y TECH-05 se verificaron durante el sprint; no se re-estimaron porque ya formaban parte de los sprints anteriores.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-02, TECH-03 y TECH-05 se verificaron durante el sprint; no se re-estimaron porque son historias transversales que soportan la solución.*
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
