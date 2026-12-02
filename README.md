@@ -16,7 +16,7 @@
 
 <p align="center" style="text-align:center"><strong>4945</strong></p>
 
-<h2 align="center" style="text-align:center">Informe del Trabajo Final</h2>
+<h2 align="center" style="text-align:center">Informe de Trabajo Final</h2>
 
 <p align="center" style="text-align:center"><strong>Docente:</strong> Mayta Guillermo, Jorge Luis</p>
 
@@ -254,7 +254,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - [Contenido](#contenido)
 - [Student Outcome](#student-outcome)
 - [Objetivos SMART](#objetivos-smart)
-- [Capítulo I: Presentación](#capítulo-1-presentación)
+- [Capítulo I: Presentación](#capítulo-i-presentación)
   - [1.1. Startup Profile](#11-startup-profile)
     - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
     - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-los-integrantes-del-equipo)
@@ -661,7 +661,7 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
-# Capítulo 1: Presentación #
+# Capítulo I: Presentación
 
 ## 1.1. Startup Profile ##
 
@@ -12541,7 +12541,7 @@ El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo
 | **Establecimiento** | Centro de salud público que opera la agenda, la cola y las reglas configuradas en SaludYa. |
 | **Landing Page** | Sitio web público que presenta la propuesta de valor, el modelo de negocio y los videos del producto. |
 
-# Bibliografía #
+# Bibliografía
 
 Ministerio de Salud (MINSA). (2017, 16 de mayo). _Nuevo sistema “Web colas” reduce el tiempo de espera en hospitales_. Recuperado de [https://www.gob.pe/institucion/minsa/noticias/13263-nuevo-sistema-web-colas-reduce-el-tiempo-de-espera-en-hospitales](https://www.gob.pe/institucion/minsa/noticias/13263-nuevo-sistema-web-colas-reduce-el-tiempo-de-espera-en-hospitales)
 
