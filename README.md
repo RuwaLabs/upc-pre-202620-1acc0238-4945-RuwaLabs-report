@@ -415,7 +415,7 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
   - [Anexo A: Vídeos de entrevistas realizadas](#anexo-a-vídeos-de-entrevistas-realizadas)
   - [Anexo B: Video About the Product](#anexo-b-video-about-the-product)
   - [Anexo C: Video About the Team](#anexo-c-video-about-the-team)
-  - [Anexo D: Video de Navegación de Prototipos](#anexo-d-video-de-navegación-de-prototipos)
+  - [Anexo D: Navegación del Prototipo](#anexo-d-navegación-del-prototipo)
   - [Anexo E: Evidencias de despliegue y distribución](#anexo-e-evidencias-de-despliegue-y-distribución)
 
 # Student Outcome
@@ -2297,29 +2297,9 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 
 **US-44: Registro de Llegada por Código Manual**
 
-<table> <thead style="display:table-row-group"> <tr> <th>Story ID</th> <th>User</th> <th>Priority</th> <th>Epic</th> </tr> </thead> <tbody> <tr> <td>US-44</td> <td>Personal de Admisión</td> <td>Medium</td> <td>EP4: Arrival & QR Check-in System</td> </tr> <tr> <th>Title</th> <td colspan="3">Registro de Llegada por Código Manual</td> </tr> <tr> <th colspan="4">Description</th> </tr> <tr> <td colspan="4"> <b>Como</b> Personal de Admisión,<br> <b>Quiero</b> registrar la llegada de un paciente ingresando el código de su reserva,<br> <b>Para</b> confirmar su presencia cuando no es posible escanear el QR.</td> </tr> <tr> <th colspan="4">Acceptance Criteria</th> </tr> <tr> <td colspan="4">
-<b>Scenario 1: Código válido</b><br>
-• <b>Given</b> que el código ingresado corresponde a una reserva vigente y el paciente se encuentra dentro del horario permitido,<br>
-&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
-&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema registra la llegada, genera el ticket del paciente y lo incorpora a la cola de atención.<br><br>
+<table><thead style="display:table-row-group"><tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr></thead><tbody><tr><td>US-44</td><td>Personal de Admisión</td><td>Medium</td><td>EP4: Arrival &amp; QR Check-in System</td></tr><tr><th>Title</th><td colspan="3">Registro de Llegada por Código Manual</td></tr><tr><th colspan="4">Description</th></tr><tr><td colspan="4"> <b>Como</b> Personal de Admisión,<br> <b>Quiero</b> registrar la llegada de un paciente ingresando el código de su reserva,<br> <b>Para</b> confirmar su presencia cuando no es posible escanear el QR.</td></tr><tr><th colspan="4">Acceptance Criteria</th></tr><tr><td colspan="4"> <b>Scenario 1: Código válido</b><br> • <b>Given</b> que el código ingresado corresponde a una reserva vigente y el paciente se encuentra dentro del horario permitido,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema registra la llegada, genera el ticket del paciente y lo incorpora a la cola de atención.<br><br> <b>Scenario 2: Código inexistente</b><br> • <b>Given</b> que el código ingresado no está asociado a ninguna reserva registrada,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que el código no existe, sin generar un ticket ni incorporar al paciente a la cola.<br><br> <b>Scenario 3: Reserva no vigente</b><br> • <b>Given</b> que el código corresponde a una reserva que no se encuentra vigente,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la reserva no está vigente, sin generar un ticket ni incorporar al paciente a la cola.<br><br> <b>Scenario 4: Llegada fuera del horario permitido</b><br> • <b>Given</b> que el código corresponde a una reserva vigente, pero el paciente se presenta fuera del horario permitido o de la tolerancia configurada,<br> &nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br> &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la llegada está fuera del horario permitido, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
 
-<b>Scenario 2: Código inexistente</b><br>
-• <b>Given</b> que el código ingresado no está asociado a ninguna reserva registrada,<br>
-&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
-&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que el código no existe, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
-
-<b>Scenario 3: Reserva no vigente</b><br>
-• <b>Given</b> que el código corresponde a una reserva que no se encuentra vigente,<br>
-&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
-&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la reserva no está vigente, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
-
-<b>Scenario 4: Llegada fuera del horario permitido</b><br>
-• <b>Given</b> que el código corresponde a una reserva vigente, pero el paciente se presenta fuera del horario permitido o de la tolerancia configurada,<br>
-&nbsp;&nbsp;&nbsp;<b>When</b> el personal de admisión ingresa el código,<br>
-&nbsp;&nbsp;&nbsp;<b>Then</b> el sistema rechaza el registro e informa que la llegada está fuera del horario permitido, sin generar un ticket ni incorporar al paciente a la cola.<br><br>
-</td> </tr> </tbody> </table>
-
-</tbody> </table>
+</td></tr></tbody></table>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -2432,63 +2412,6 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 
 
 #### Technical stories
-<!-- TECH-01: Servicio de Notificaciones Transaccionales -->
-
-
-**TECH-01: Configuración de Infraestructura y Clientes para Notificaciones (Email, SMS y FCM)**
-
-<table>
-  <thead style="display:table-row-group">
-    <tr>
-      <th>Story ID</th>
-      <th>User</th>
-      <th>Priority</th>
-      <th>Epic</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>TECH-01</td>
-      <td>Developer</td>
-      <td>High</td>
-      <td>EP1 / EP2 / EP3</td>
-    </tr>
-    <tr>
-      <th>Title</th>
-      <td colspan="3">Configuración de Infraestructura y Clientes para Notificaciones (Email, SMS y FCM)</td>
-    </tr>
-    <tr>
-      <th colspan="4">Description</th>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <b>Como</b> Developer,<br>
-        <b>Quiero</b> integrar los clientes de servicios de mensajería (SMTP, Firebase Cloud Messaging y pasarela SMS),<br>
-        <b>Para</b> proveer componentes reutilizables de envío masivo y seguro de notificaciones transaccionales a través de la arquitectura del sistema.</td>
-    </tr>
-    <tr>
-      <th colspan="4">Acceptance Criteria</th>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <b>Scenario 1: Envío de correo electrónico transaccional via SMTP</b><br>
-        • <b>Given</b> una solicitud de envío con la plantilla HTML y los datos dinámicos requeridos,<br>
-        &nbsp;&nbsp;&nbsp;<b>When</b> el servicio invoca la interfaz de transporte SMTP,<br>
-        &nbsp;&nbsp;&nbsp;<b>Then</b> la pasarela entrega el correo al destinatario y retorna una respuesta con estado `200 OK` y el ID del mensaje enviado.<br><br>
-        <b>Scenario 2: Envío de alerta push a dispositivo móvil vía FCM API</b><br>
-        • <b>Given</b> un payload de notificación Push conteniendo el token del dispositivo destino,<br>
-        &nbsp;&nbsp;&nbsp;<b>When</b> el servicio ejecuta la petición HTTP POST hacia la API de Firebase Cloud Messaging,<br>
-        &nbsp;&nbsp;&nbsp;<b>Then</b> FCM responde con código `200 OK` confirmando la entrega del mensaje al dispositivo.<br><br>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
-
-
-<br>
-
 <!-- TECH-02: Endpoints API REST y OpenAPI -->
 
 
@@ -2611,63 +2534,6 @@ Las épicas agrupan las historias de usuario según las capacidades de SaludYa y
 
 <br>
 
-<!-- TECH-04: Consumidor Asíncrono de Notificaciones -->
-
-
-**TECH-04: Desarrollo de Consumidor Asíncrono de Eventos de Notificaciones de Citas**
-
-<table>
-  <thead style="display:table-row-group">
-    <tr>
-      <th>Story ID</th>
-      <th>User</th>
-      <th>Priority</th>
-      <th>Epic</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>TECH-04</td>
-      <td>Developer</td>
-      <td>Medium</td>
-      <td>EP2: Appointments & Booking Engine</td>
-    </tr>
-    <tr>
-      <th>Title</th>
-      <td colspan="3">Desarrollo de Consumidor Asíncrono de Eventos de Notificaciones de Citas</td>
-    </tr>
-    <tr>
-      <th colspan="4">Description</th>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <b>Como</b> Developer,<br>
-        <b>Quiero</b> desarrollar un consumidor asíncrono de eventos de notificaciones,<br>
-        <b>Para</b> procesar los eventos de reserva, cancelación o reasignación de citas enviando las alertas correspondientes sin penalizar el tiempo de respuesta del API REST.</td>
-    </tr>
-    <tr>
-      <th colspan="4">Acceptance Criteria</th>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <b>Scenario 1: Consumo y despacho exitoso del evento de reserva (Request/Response Event)</b><br>
-        • <b>Given</b> el evento `AppointmentBookedEvent` publicado en la cola de notificaciones,<br>
-        &nbsp;&nbsp;&nbsp;<b>When</b> el consumidor recupera el mensaje y genera la plantilla correspondiente,<br>
-        &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema efectúa el dispatch hacia el proveedor externo obteniendo un código de entrega exitoso y marcando el mensaje de la cola como procesado (`ACK`).<br><br>
-        <b>Scenario 2: Manejo de fallas temporales mediante Dead Letter Queue (DLQ)</b><br>
-        • <b>Given</b> un fallo de conexión (5xx / Timeout) con la pasarela de notificaciones,<br>
-        &nbsp;&nbsp;&nbsp;<b>When</b> el consumidor detecta la excepción durante el procesamiento,<br>
-        &nbsp;&nbsp;&nbsp;<b>Then</b> el sistema aplica un reintento con *Exponential Backoff* y, si se supera el límite máximo de reintentos, transfiere el mensaje a la Dead Letter Queue (DLQ) registrando el log de auditoría.<br><br>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
-
-
-<br>
-
 <!-- TECH-05: Endpoint de Integración API DNI -->
 
 
@@ -2738,7 +2604,7 @@ El mapa de impacto para nuestra plataforma de **gestión de citas médicas y con
 
 Como referencia cualitativa se emplean dos personas modelo: **Personal de Admisión** (gestión operativa y flujo en sala) y **Paciente** (reserva autónoma y confirmación de llegada). Para el primero, el mapa recoge necesidades relativas a visibilidad en tiempo real de pacientes confirmados, claridad en el llamado a consultorio, flexibilidad para aplicar prioridades o reasignaciones por imprevistos, y generación de métricas de ausentismo; para el segundo, autonomía para seleccionar especialidad y horario, confianza mediante el registro rápido por código QR sin filas presenciales, y claridad sobre su estado dentro de la cola de espera.
 
-A partir de estos impactos se declaran entregables de producto susceptibles de materializar el cambio de conducta: catálogo de especialidades y cupos en tiempo real, protocolo de reasignación de cupos liberados por orden de `bookingOrder`, validador de presencia mediante lectura y verificación de hash QR con tolerancia de tiempo, monitor central para admisión con ordenamiento automático por llegada, dashboard operativo con indicadores de citas programadas, citas pendientes, citas canceladas e inasistencias del día, y motor analítico con exportación de reportes operativos (PDF/CSV). En el ámbito técnico y de arquitectura, se integran endpoints RESTful seguros (HTTP 200/401) para el registro de presencia y un motor de notificaciones en tiempo real para avisos instantáneos de llamados y liberación de cupos. La última dimensión del método vincula estos entregables con historias de usuario (US), historias técnicas (TS) y *spikes* (SP) en formato *Como… / quiero… / para…* (y su equivalente técnico *Objective / Given / When / Then*), asegurando la trazabilidad directa desde la meta estratégica hasta el desarrollo funcional, como se observa en la [Figura 35](#figura-35).
+A partir de estos impactos se declaran entregables de producto susceptibles de materializar el cambio de conducta: catálogo de especialidades y cupos en tiempo real, protocolo de reasignación de cupos liberados por orden de `bookingOrder`, validador de presencia mediante lectura y verificación de hash QR con tolerancia de tiempo, monitor central para admisión con ordenamiento automático por llegada, dashboard operativo con indicadores de citas programadas, citas pendientes, citas canceladas e inasistencias del día, y motor analítico con exportación de reportes operativos (PDF/CSV). En el ámbito técnico y de arquitectura, se integran endpoints RESTful seguros (HTTP 200/401) para el registro de presencia y un motor de notificaciones en tiempo real para avisos instantáneos de llamados y liberación de cupos. La última dimensión del método vincula estos entregables con historias de usuario (US) e historias técnicas (TS) en formato *Como… / quiero… / para…* (y su equivalente técnico *Objective / Given / When / Then*), asegurando la trazabilidad directa desde la meta estratégica hasta el desarrollo funcional, como se observa en la [Figura 35](#figura-35).
 
 
 
@@ -2826,11 +2692,9 @@ El backlog ordena las historias de usuario por prioridad e identifica su rol, al
 | 52      | US-51         | Personal de Admisión | Visualización de Indicadores del Día                                               | 5                                | Sprint 2 |
 | 53      | US-52         | Personal de Admisión | Visualización de Demanda por Especialidad                                          | 3                                | Sprint 2 |
 | 54      | US-53         | Personal de Admisión | Exportación de Reporte Operativo                                                   | 5                                | Sprint 2 |
-| 55      | TECH-01       | Developer            | Configuración de Infraestructura y Clientes para Notificaciones (Email, SMS y FCM) | 5                                | Sprint 3 |
-| 56      | TECH-02       | Developer            | Desarrollo de Endpoints RESTful API con Especificación OpenAPI y Seguridad RBAC    | 8                                | Sprint 3 |
-| 57      | TECH-03       | Developer            | Desarrollo de Cron Jobs en Segundo Plano para Auditoría y Control de Ausencias     | 5                                | Sprint 3 |
-| 58      | TECH-04       | Developer            | Desarrollo de Consumidor Asíncrono de Eventos de Notificaciones de Citas           | 5                                | Sprint 3 |
-| 59      | TECH-05       | Developer            | Desarrollo del Endpoint API REST para Consulta y Validación de DNI Externa         | 5                                | Sprint 3 |
+| 55      | TECH-02       | Developer            | Desarrollo de Endpoints RESTful API con Especificación OpenAPI y Seguridad RBAC    | 8                                | Sprint 3 |
+| 56      | TECH-03       | Developer            | Desarrollo de Cron Jobs en Segundo Plano para Auditoría y Control de Ausencias     | 5                                | Sprint 3 |
+| 57      | TECH-05       | Developer            | Desarrollo del Endpoint API REST para Consulta y Validación de DNI Externa         | 5                                | Sprint 3 |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -7088,13 +6952,29 @@ Las notificaciones informan sobre reservas, llamados y propuestas de adelanto. E
 
 [Mobile Application Mockups — SaludYa](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=2-2)
 
+**Mock-ups del personal de admisión — agenda y bloques**
+
+<p align="center">
+  <img src="chapter-03/assets/mockups/personal-01.png" alt="Mock-ups del personal: inicio, especialidad, calendario, bloques y detalle" width="100%"/>
+</p>
+
+*Nota. Pantallas P01 a P10: inicio del personal, selección de especialidad, calendario operativo, bloques del día, detalle de bloque, edición, profesionales y horarios.*
+
+**Mock-ups del personal de admisión — atención, llegada y citas**
+
+<p align="center">
+  <img src="chapter-03/assets/mockups/personal-02.png" alt="Mock-ups del personal: cola, atención, llegada, citas y pacientes con reserva" width="100%"/>
+</p>
+
+*Nota. Pantallas P11 a P20: cola presencial, paciente llamado, ausencia, registro de llegada por QR, llegada confirmada, citas canceladas y pacientes con reserva.*
+
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
 Los user flow diagrams describen los recorridos del paciente y del titular que gestiona citas de menores a su cargo. Se elaboraron a partir de los mock-ups corregidos y las historias de usuario del reporte, manteniendo el alcance de este entregable.
 
 Se presentan 15 objetivos mediante 30 diagramas. Cada objetivo incluye un **Happy Path**, correspondiente al recorrido esperado, y sus **Unhappy Paths**, con errores, restricciones y decisiones alternativas. La lectura es de izquierda a derecha: los extremos redondeados representan inicio o resultado, los rectángulos indican pantallas o acciones, los rombos muestran decisiones y las flechas enlazan los pasos.
 
-Los recorridos comprenden registro, acceso, recuperación, perfil, menores, citas, reasignación, llegada, ticket, cola y sesión. No se incluyen los flujos del personal de admisión ni de administración.
+Los recorridos de este entregable comprenden registro, acceso, recuperación, perfil, menores, citas, reasignación, llegada, ticket, cola y sesión del paciente. Los recorridos del personal de admisión se presentan en los mock-ups de la sección 3.1.4.3 y en la implementación de la sección 4.2.2.6.
 
 - **User Goal 1:** Registrarse como paciente.
 
@@ -7697,7 +7577,7 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
-[Video Mobile Applications Prototyping](https://l1nq.com/u85pwhp)
+[Prototipo interactivo — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
 
 # Capítulo IV: Product Implementation & Validation
 
@@ -10744,7 +10624,7 @@ El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 | **Total de historias** | **2 user stories** | **11** |
 | Pruebas end-to-end, regresión y release | S3-T01 a S3-T11 | 72 horas |
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-01 a TECH-05 se verificaron durante el sprint; no se re-estimaron porque ya formaban parte de los sprints anteriores.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los enablers técnicos TECH-02, TECH-03 y TECH-05 se verificaron durante el sprint; no se re-estimaron porque ya formaban parte de los sprints anteriores.*
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
@@ -10801,7 +10681,7 @@ A partir de las historias comprometidas, el equipo descompuso el trabajo en las 
 | US-43, US-44 | Release | S3-T08 | Preparar el APK y la evidencia de distribución | 4 | Paula | Done |
 | US-43, US-44 | Validación | S3-T09 | Validación con usuarios y evaluación heurística del Landing | 8 | Paula | Done |
 | US-43, US-44 | Documentación | S3-T10 | Consolidar evidencias y actualizar el informe | 4 | Paula | Done |
-| TECH-01 a TECH-05 | Enablers técnicos | S3-T11 | Verificar OpenAPI, RBAC, cron jobs, integración DNI y notificaciones | 8 | Neo | Done |
+| TECH-02, TECH-03, TECH-05 | Enablers técnicos | S3-T11 | Verificar OpenAPI, RBAC, cron jobs e integración DNI | 8 | Neo | Done |
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -12547,32 +12427,35 @@ Iniciar la descarga al tocar el botón de formato (con una barra de progreso si 
 
 ## Conclusiones y recomendaciones
 
-A partir del análisis realizado y de la validación de las hipótesis planteadas, se presentan las siguientes conclusiones y recomendaciones:
+A partir del análisis del contexto, las entrevistas, la validación con usuarios y la evidencia del Sprint 3, se presentan las conclusiones y recomendaciones del proyecto.
 
 ### Conclusiones
 
-- El análisis del contexto y las entrevistas permitieron identificar dificultades relacionadas con el acceso a citas médicas, como la dependencia de canales presenciales o telefónicos, las demoras en la atención y la falta de información oportuna. Estos hallazgos permiten caracterizar la problemática, aunque no constituyen una medición de los tiempos de espera ni de su impacto en los establecimientos de salud.
+- **Problem Statement.** El análisis del contexto y las entrevistas permitieron caracterizar dificultades de acceso a citas médicas: dependencia de canales presenciales o telefónicos, demoras en la atención y falta de información oportuna sobre la disponibilidad. Estos hallazgos sustentan la problemática, pero no constituyen una medición de los tiempos de espera ni de su impacto en los establecimientos.
 
-- Las entrevistas evidenciaron una percepción favorable hacia la consulta digital de disponibilidad de citas. Los pacientes entrevistados manifestaron interés en conocer los cupos disponibles desde sus dispositivos, lo que sugiere que esta funcionalidad responde a una necesidad identificada. Sin embargo, estas opiniones no demuestran por sí solas la adopción efectiva de la plataforma.
+- **Assumptions.** Las entrevistas evidenciaron una percepción favorable hacia la consulta digital de disponibilidad y la reserva desde el celular. Los participantes manifestaron comodidad con el uso de aplicaciones móviles y valoraron la información en tiempo real; sin embargo, estas opiniones no demuestran por sí solas la adopción efectiva de la plataforma.
 
-- Al contrastar las suposiciones con las entrevistas realizadas, se identificó que algunos pacientes no habían utilizado aplicaciones médicas previamente, pero manifestaron comodidad al realizar trámites desde sus celulares. Esta percepción representa una señal favorable para el diseño de SaludYa, aunque la aceptación y adopción efectiva deberán comprobarse mediante pruebas de uso y seguimiento con usuarios.
+- **Hypothesis 1 — disponibilidad y reserva.** Los participantes de validación comprendieron la propuesta de consultar horarios y reservar desde la aplicación, y completaron el recorrido de reserva con apoyo del equipo. El criterio de éxito se cumple a nivel de comprensión y usabilidad; la medición de adopción y de reducción del tiempo de búsqueda queda como resultado esperado para una siguiente evaluación.
 
-- El análisis del contexto permitió identificar dificultades asociadas a la gestión manual de citas y del flujo de atención por parte del personal administrativo. Estas dificultades orientaron el diseño de las funcionalidades de gestión y seguimiento, que se validaron con personal de admisión durante el Sprint 3 mediante la aplicación Flutter y el flujo de llegada por QR.
+- **Hypothesis 2 — check-in por QR y cola.** El Sprint 3 completó el registro de llegada por QR con cámara y el ingreso manual del código de reserva, y lo integró con la cola de atención. La falla de QR reportada en la validación de AV2 se atendió con el lector integrado; el flujo fue validado con personal de admisión. La reducción del tiempo de espera es un beneficio esperado, pero aún no se cuenta con mediciones comparativas antes y después.
 
-- El protocolo de reasignación de SaludYa contempla el aprovechamiento de cupos liberados por ausencias, mediante propuestas dirigidas a los pacientes de la cola de reserva según su orden de reserva. Sin embargo, este mecanismo no se activa por cancelaciones y su funcionamiento integral depende de completar la integración con el módulo Appointments & Booking y la implementación del envío de notificaciones. Por ello, no se considera garantizado el reaprovechamiento automático de todos los cupos liberados.
+- **Hypothesis 3 — gestión administrativa.** La sesión de validación con personal de admisión permitió recorrer las pantallas de inicio, agenda, registro de llegada y cola. La aplicación permite gestionar la jornada y visualizar el estado de la atención; la reducción de la carga operativa se sustenta en la observación cualitativa y requiere una medición de tiempos y errores en operación real.
 
-- El sistema incorpora un mecanismo de registro de llegada (*check-in*) mediante código QR, concebido para facilitar la confirmación de presencia y contribuir a descongestionar las ventanillas físicas. La reducción del tiempo de espera es un beneficio esperado de esta funcionalidad, pero todavía no se cuenta con mediciones comparativas que permitan demostrar dicho efecto. Para comprobarlo, será necesario evaluar los tiempos de espera antes y después de su implementación en un entorno real.
+- **Reasignación de cupos.** El protocolo implementado se activa por ausencia y ofrece el cupo liberado a los pacientes de la cola de reserva. La cancelación solo libera capacidad y no dispara una propuesta de reasignación. Por ello, no se presenta el reaprovechamiento automático de todos los cupos cancelados como un resultado asegurado.
 
-- El Sprint 3 completó el flujo de llegada por QR con cámara y código manual, la integración con la cola de atención y las pruebas end-to-end. La validación con usuarios permitió confirmar la comprensión del recorrido y registrar observaciones de usabilidad. El alcance implementado se concentra en el flujo de llegada y atención.
+- **Criterios de éxito del producto.** El Landing Page quedó publicado, el backend con documentación OpenAPI está disponible, las aplicaciones se distribuyeron por Firebase App Distribution y las suites de pruebas de Flutter, Kotlin y backend se ejecutaron. La adopción, la reducción de tiempos y la disminución de ausencias permanecen como resultados a medir en un piloto.
 
 ### Recomendaciones
 
-- **Despliegue incremental basado en el Product Backlog:** Se recomienda ejecutar la priorización del MVP definida en los Sprints 1, 2 y 3, liberando inicialmente el motor de reservas (*Appointments & Booking*), la validación de identidad y el *check-in* por QR, debido a que estos componentes representan el núcleo de valor para descongestionar el flujo presencial de pacientes.
+- **Medir el impacto en operación real.** Registrar tiempos de espera, ausentismo y uso de cupos antes y después de un piloto, para contrastar los beneficios esperados con evidencia cuantitativa.
 
-- **Evolución hacia la Reprogramación Inteligente:** Para futuras versiones, se recomienda integrar un sistema de sugerencias inteligentes de horarios y la posibilidad de reprogramación automática, con el objetivo de resolver de manera proactiva los cruces de agenda y mejorar la experiencia del módulo central de citas.
+- **Completar la validación con una muestra mayor.** Ampliar las sesiones por segmento y repetir el recorrido de reserva, llegada y atención para consolidar la evidencia de usabilidad y adopción.
 
-- **Ampliación de mecanismos de Check-in:** A partir de las oportunidades identificadas en el contexto *Arrival & QR Check-in*, se recomienda evaluar en futuras versiones mecanismos alternativos de validación, como el reconocimiento facial, para facilitar el acceso de pacientes que no cuenten con un dispositivo móvil al momento de su atención.
+- **Evolucionar la reasignación y las notificaciones.** Integrar la aceptación de ofertas con candidato alternativo y los canales de notificación push/SMS, manteniendo la regla de que la reasignación se activa por ausencia.
 
+- **Fortalecer la entrega y la accesibilidad.** Publicar el backend con HTTPS y dominio propio, completar los enlaces de descarga del Landing Page, incorporar términos y condiciones, y ampliar la internacionalización y accesibilidad de las aplicaciones.
+
+- **Mantener la trazabilidad del backlog y de Jira.** Conservar la correspondencia entre Product Backlog, Sprint Backlog, tablero de Jira y evidencias de cada entrega para facilitar la auditoría del proyecto.
 
 # Video App Validation
 
@@ -12699,7 +12582,7 @@ Para la identificación de necesidades de los usuarios, se entrevistó a una peq
 
 ## Anexo B: Video About the Product
 
-Demostración de la aplicación SaludYa para pacientes y opinión de una persona del público objetivo. La descripción y la portada se encuentran en [Video About the Product](#video-about-the-product).
+Demostración de la aplicación SaludYa para pacientes y testimonio de una paciente. La descripción y la portada se encuentran en [Video About the Product](#video-about-the-product).
 
 - [Ver el video About the Product de SaludYa en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCPRhlZh6zFTLR6nYZZQAznAR5hS0pun1VfUat2dsiFfYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4HHW9O)
 
@@ -12710,12 +12593,17 @@ Presentación del equipo de trabajo de SaludYa. Se incluyen la versión final TB
 - [Ver el video About the Team de SaludYa en SharePoint (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB)
 - [Ver la versión anterior del video About the Team (AV2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=EO61q9)
 
-## Anexo D: Video de Navegación de Prototipos
+## Anexo D: Navegación del Prototipo
 
-El video de navegación de prototipos presenta los flujos principales del Landing Page y de las aplicaciones móviles. El prototipo interactivo se encuentra en Figma y el video de demostración se publica en el siguiente enlace.
+El prototipo interactivo presenta los flujos principales del Landing Page y de las aplicaciones móviles. Se encuentra disponible en Figma y se incluye una captura de la navegación.
 
-- [Mobile Applications Prototyping — SaludYa](https://l1nq.com/u85pwhp)
-- [Archivo de diagramas y prototipo en Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
+- [Mobile Applications Prototyping — Figma](https://www.figma.com/design/9Or15PiTxTluzSQouONYqH/Mobile-Application-Mockups?node-id=0-1)
+
+<p align="center">
+  <img src="chapter-03/assets/mobile-application-prototyping.png" alt="Captura de la navegación del prototipo de SaludYa" width="85%"/>
+</p>
+
+*Nota. Captura del prototipo interactivo de las aplicaciones de SaludYa.*
 
 ## Anexo E: Evidencias de despliegue y distribución
 
