@@ -10608,6 +10608,23 @@ Durante el mismo periodo, el repositorio `frontend-kotlin-saludya` registró **2
 
 ### 4.2.3. Sprint 3 (TB2)
 
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+En el **Sprint 3**, el equipo organizó el trabajo enfocado en la consolidación en la rama `develop`, el despliegue del backend y la ejecución de pruebas de integración de extremo a extremo (E2E). La matriz **LACX** (*Leadership-and-Collaboration Matrix*) establece la asignación de líderes (L) y colaboradores (C) para cada aspecto funcional del sprint:
+
+#### **Tabla LACX — Leadership-and-Collaboration Matrix (Sprint 3)**
+
+| Aspecto / Módulo | Líder (L) | Colaboradores (C) | Actividades y Entregables del Sprint 3 |
+| :--- | :--- | :--- | :--- |
+| **Acceso, Servicios HTTP y Despliegue** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Conexión de clientes móviles con los servicios web desplegados en entorno real y control de acceso por roles (Super Admin y Admisión). |
+| **Inicio, Indicadores y Reportes** | **Meza Solórzano, Didier Sebastian** | Aguilar Untiveros, Rodrigo Fabrizio; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Visualización de demanda por especialidad, métricas de atención diaria y exportación de reportes operativos en Flutter. |
+| **Agenda Operativa y Calendario Integrado** | **Montoya Nina, Paula Fernanda** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Gestión de bloques horarios, selección de profesionales y consulta de citas integradas en tiempo real. |
+| **Cita, Registro de Llegada (QR/Manual) y Cola** | **Torres Juárez, Alisee Muriel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel | Implementación del escaneo QR, registro manual por código (US-44), cola de espera presencial y transiciones de estado del paciente. |
+| **Configuración Operativa y Reglas** | **Aguilar Untiveros, Rodrigo Fabrizio** | Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Ramos Mera, Neo Daniel; Torres Juárez, Alisee Muriel | Parametrización de intervalos de atención, validación de reglas de negocio y configuración general del establecimiento. |
+| **Integración Continua y Pruebas E2E** | **Ramos Mera, Neo Daniel** | Aguilar Untiveros, Rodrigo Fabrizio; Meza Solórzano, Didier Sebastian; Montoya Nina, Paula Fernanda; Torres Juárez, Alisee Muriel | Consolidación de ramas en `develop`, compilación de versión ejecutable y ejecución de 26+ pruebas integradas con backend. |
+
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+
 Las secciones 4.2.3.1–4.2.3.6 y 4.2.3.9 corresponden a otros integrantes. Sus evidencias de planificación, backlog, pruebas de usuario y colaboración deben incorporarse por sus responsables, con fecha y versión propias; aquí se documentan exclusivamente los servicios y el despliegue comprobables para TB2.
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
