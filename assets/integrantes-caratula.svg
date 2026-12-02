@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="150" viewBox="0 0 650 150">
+  <g fill="#243447" font-family="Source Sans 3, sans-serif" font-size="18">
+    <text x="12" y="24" font-weight="700">Código</text>
+    <text x="160" y="24" font-weight="700">Apellidos y nombres</text>
+    <text x="12" y="48">u202318309</text>
+    <text x="160" y="48">Aguilar Untiveros, Rodrigo Fabrizio</text>
+    <text x="12" y="72">u202319950</text>
+    <text x="160" y="72">Meza Solórzano, Didier Sebastian</text>
+    <text x="12" y="96">u20241d934</text>
+    <text x="160" y="96">Montoya Nina, Paula Fernanda</text>
+    <text x="12" y="120">u20241e418</text>
+    <text x="160" y="120">Ramos Mera, Neo Daniel</text>
+    <text x="12" y="144">u202624323</text>
+    <text x="160" y="144">Torres Juárez, Alisee Muriel</text>
+  </g>
+</svg>

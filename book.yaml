@@ -1,6 +1,6 @@
 # Generado por Informe. Añade capítulos en orden o deja [] para usar
 # todos los archivos .md de la carpeta en orden alfabético.
-title: Informe del Trabajo Final — SaludYa
+title: Informe de Trabajo Final — SaludYa
 subtitle: ""
 authors:
   - RuwaLabs
@@ -8,6 +8,7 @@ course: 1ACC0238 — Aplicaciones para Dispositivos Móviles (NRC 4945)
 institution: Universidad Peruana de Ciencias Aplicadas
 date: Diciembre 2026
 lang: es
-chapters: []
+chapters:
+  - README.md
 output: documento.pdf
 documentTheme: custom:ruwalabstheme

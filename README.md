@@ -26,28 +26,15 @@
 
 <p align="center" style="text-align:center"><strong>Proyecto:</strong> SaludYa</p>
 
-<br>
-
 <p align="center" style="text-align:center"><strong>Integrantes</strong></p>
 
-<p align="center" style="text-align:center; line-height:1.6;">
-  <span style="display:inline-block; width:110px; text-align:left;">u202318309</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Aguilar Untiveros, Rodrigo Fabrizio</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u202319950</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Meza Solórzano, Didier Sebastian</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u20241d934</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Montoya Nina, Paula Fernanda</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u20241e418</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Ramos Mera, Neo Daniel</span><br>
-  <span style="display:inline-block; width:110px; text-align:left;">u202624323</span>
-  <span style="display:inline-block; width:280px; text-align:left;">Torres Juárez, Alisee Muriel</span>
-</p>
+<p align="center"><img src="assets/integrantes-caratula.svg" alt="Integrantes: u202318309 Aguilar Untiveros, Rodrigo Fabrizio; u202319950 Meza Solórzano, Didier Sebastian; u20241d934 Montoya Nina, Paula Fernanda; u20241e418 Ramos Mera, Neo Daniel; u202624323 Torres Juárez, Alisee Muriel" width="420"></p>
 
 <p align="center" style="text-align:center"><strong>Período 202620</strong></p>
+
 <p align="center" style="text-align:center"><strong>Diciembre 2026</strong></p>
 
 
----
 <!-- pdf-pagebreak -->
 # Registro de Versiones del Informe
 
@@ -62,7 +49,7 @@ El registro de versiones permite seguir las fechas, los responsables y las modif
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
-| 1.0.0 | 08-28-26 | Montoya Nina, Paula Fernanda | Estructura base del informe: carátula, registro de versiones y formato del Student Outcome. |
+| 1.0.0 | 28-08-26 | Montoya Nina, Paula Fernanda | Estructura base del informe: carátula, registro de versiones y formato del Student Outcome. |
 | 1.1.0 | 02-09-26 | Meza Solórzano, Didier Sebastian | Cap. I — Startup Profile, Solution Profile y Segmentos objetivo; estructura de carpetas del informe. |
 | 1.2.0 | 13-09-26 | Aguilar Untiveros, Rodrigo Fabrizio | Cap. II — Software Architecture (Context, Container y Deployment Diagrams, Context Mapping, Bounded Context Canvases, Domain Message Flows y Candidate Context Discovery). |
 | 1.2.1 | 16-09-26 | Meza Solórzano, Didier Sebastian | Cap. II — Entrevistas y evidencias de los segmentos objetivo. |
@@ -83,14 +70,12 @@ El registro de versiones permite seguir las fechas, los responsables y las modif
 | 2.5.0 | 12-11-26 | Equipo RuwaLabs | Cap. IV — evidencias de desarrollo, pruebas, ejecución, servicios y despliegue del Sprint 2; ajuste de estados del Sprint Backlog 2. |
 | 2.5.1 | 13-11-26 | Equipo RuwaLabs | Cap. IV — 4.3 Validation Interviews, 4.3.3 Evaluaciones según heurísticas, Video App Validation, Video About the Product, Video About the Team y Glosario. |
 | 2.5.2 | 13-11-26 | Equipo RuwaLabs | Cierre AV2: Collaboration Insights de la tercera entrega, corrección de índice y anclas, portada y secciones de video. |
-| 3.0.0 | 11-24-26 | Montoya Nina, Paula Fernanda | TB2 — Planificación del Sprint 3: enfoque en el cierre del registro de llegada por QR, pruebas end-to-end y preparación del release final. |
-| 3.0.1 | 11-25-26 | Torres Juárez, Alisee Muriel / Meza Solórzano, Didier Sebastian | TB2 — Implementación y ajuste del lector QR con cámara y del registro por código manual en la aplicación Flutter. |
-| 3.0.2 | 11-27-26 | Aguilar Untiveros, Rodrigo Fabrizio / Ramos Mera, Neo Daniel | TB2 — Verificación de servicios, control de acceso por roles y pruebas de integración entre las aplicaciones y el backend desplegado. |
-| 3.0.3 | 11-29-26 | Montoya Nina, Paula Fernanda / Torres Juárez, Alisee Muriel | TB2 — Pruebas de regresión del flujo de atención, corrección de incidencias y consolidación de la rama `develop`. |
-| 3.1.0 | 12-01-26 | Equipo RuwaLabs | TB2 — Evidencias del Sprint 3: development, testing, execution, services, deployment y team collaboration; generación del APK y distribución para validación. |
-| 3.1.1 | 12-02-26 | Equipo RuwaLabs | TB2 — Actualización del Student Outcome, Collaboration Insights, Registro de Versiones y Contenido. |
-| 3.1.2 | 12-03-26 | Equipo RuwaLabs | TB2 — Versión final de Conclusiones, Bibliografía, Anexos y secciones de video; corrección de artefactos de los Capítulos II y III. |
-| 3.1.3 | 12-04-26 | Equipo RuwaLabs | TB2 — Revisión APA, control de figuras y tablas, exportación final del PDF y verificación de enlaces. |
+| 3.0.0 | 24-11-26 | Montoya Nina, Paula Fernanda | TB2 — Planificación del Sprint 3: enfoque en el cierre del registro de llegada por QR, pruebas end-to-end y preparación del release final. |
+| 3.0.1 | 25-11-26 | Torres Juárez, Alisee Muriel / Meza Solórzano, Didier Sebastian | TB2 — Implementación y ajuste del lector QR con cámara y del registro por código manual en la aplicación Flutter. |
+| 3.0.2 | 27-11-26 | Aguilar Untiveros, Rodrigo Fabrizio / Ramos Mera, Neo Daniel | TB2 — Verificación de servicios, control de acceso por roles y pruebas de integración entre las aplicaciones y el backend desplegado. |
+| 3.0.3 | 29-11-26 | Montoya Nina, Paula Fernanda / Torres Juárez, Alisee Muriel | TB2 — Pruebas de regresión del flujo de atención, corrección de incidencias y consolidación de la rama `develop`. |
+| 3.1.0 | 01-12-26 | Equipo RuwaLabs | TB2 — Evidencias del Sprint 3: development, testing, execution, services, deployment y team collaboration; generación del APK y distribución para validación. |
+| 3.1.1 | 02-12-26 | Equipo RuwaLabs | TB2 — Actualización del Student Outcome, Collaboration Insights, Registro de Versiones y Contenido. |
 
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
@@ -212,6 +197,9 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - En `frontend-flutter-saludya` se integró el pull request **#1** desde `integration/qr-settings-nov30`, con el lector QR, el registro manual y las pruebas de escaneo.
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
 - El repositorio `backend-saludya` mantuvo la versión desplegada `b456377` y se verificó su documentación OpenAPI pública.
+
+ <!-- pdf-pagebreak -->
+
 
 **Evidencia — Contributors del repositorio del informe (TB2)**
 
@@ -361,7 +349,6 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
       - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
       - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
 - [Capítulo IV: Product Implementation & Validation](#capítulo-iv-product-implementation--validation)
-  - [4. Product Implementation & Validation](#4-product-implementation--validation)
   - [4.1. Software Configuration Management](#41-software-configuration-management)
     - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
     - [4.1.2. Source Code Management](#412-source-code-management)
@@ -599,7 +586,6 @@ En esta sección, cada integrante del equipo formula un plan de desarrollo profe
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
-<!-- pdf-pagebreak -->
 ## Objetivos SMART – Montoya Nina, Paula Fernanda
 
 **Plan de desarrollo profesional:** Profundizar en la ingeniería y gestión de datos y en la arquitectura de software, combinando certificaciones técnicas con una maestría orientada a la especialización, como se detalla en la [Tabla 6](#tabla-6).
@@ -982,9 +968,9 @@ Actualmente, tanto los pacientes como el personal asistencial y administrativo d
 - Si los pacientes cuentan con una cola de reserva y el sistema detecta ausencias de pacientes que no se presentan a sus citas, entonces se podrán generar propuestas de reasignación de los cupos liberados, siguiendo el orden de reserva.
 - Si el personal asistencial y administrativo dispone de una aplicación que les permita visualizar el flujo de pacientes y gestionar cambios o cancelaciones, entonces podrán optimizar la atención y reducir la carga operativa asociada a la gestión manual de citas.
 
-#### 1.2.2.3. Lean UX Hypothesis Statements ####
-
 <!-- pdf-pagebreak -->
+
+#### 1.2.2.3. Lean UX Hypothesis Statements ####
 
 
 - **Hypothesis Statement 1**
@@ -1002,19 +988,43 @@ La reasignación implementada se activa por ausencia; la cancelación solo liber
 
 #### 1.2.2.4. Lean UX Canvas ####
 
-El Lean UX Canvas es una herramienta metodológica que permite sintetizar y visualizar de manera estructurada los elementos clave del proyecto SaludYa. Este canvas facilita la comprensión integral del problema de negocio, las soluciones propuestas, los usuarios objetivo y los resultados esperados, proporcionando una base sólida para el desarrollo ágil del producto.
+El Lean UX Canvas sintetiza el problema, los usuarios, la propuesta y lo que el equipo necesitaba aprender. Las tres ampliaciones conservan el **canvas original de la etapa de diseño** para hacerlo legible; **no constituyen una actualización del alcance técnico TB2**. Las hipótesis verificables vigentes son las reformuladas en 1.2.2.3. En particular, el flujo actual consiste en que el personal escanea el QR del paciente y la reasignación implementada se activa por ausencia, no por cancelación.
+
+<!-- pdf-pagebreak -->
+
+:::keep
 
 <a id="figura-8"></a>
 
 **Figura 8**
 
-*Lean UX Canvas de SaludYa*
+*Lean UX Canvas de SaludYa — primera ampliación*
 
-<div align="center">
-  <img src="https://i.imgur.com/ESmSAsu.jpeg" alt="Lean UX Canvas de SaludYa" width="100%"/>
-</div>
+<p align="center"><img src="assets/lean-ux/primera-parte.png" alt="Lean UX Canvas, primera parte" width="65%"/></p>
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
+*Nota. Primera de tres ampliaciones del canvas original.*
+
+:::
+
+:::keep
+
+**Figura 8 (continuación) — segunda ampliación**
+
+<p align="center"><img src="assets/lean-ux/segunda-parte.png" alt="Lean UX Canvas, segunda parte" width="65%"/></p>
+
+*Nota. Segunda parte del canvas original.*
+
+:::
+
+:::keep
+
+**Figura 8 (continuación) — tercera ampliación**
+
+<p align="center"><img src="assets/lean-ux/tercera-parte.png" alt="Lean UX Canvas, tercera parte" width="65%"/></p>
+
+*Nota. Canvas preliminar ampliado a partir de las imágenes del equipo. Las frases sobre cancelación, resultados de negocio e hipótesis reflejan la propuesta inicial y no beneficios medidos ni funcionalidades completas de TB2.*
+
+:::
 
 La imagen presenta una matriz dividida en ocho secciones que abordan desde la identificación del problema de acceso a citas médicas hasta los beneficios específicos para pacientes y personal de salud. Aquí se define el problema de negocio relacionado con la dificultad de acceso oportuno a citas médicas en establecimientos públicos de salud, seguido de las ideas de solución que incluyen la reserva digital de citas, la lista de espera dinámica y el check-in mediante código QR. Los resultados empresariales se enfocan en mejorar la percepción de RuwaLabs y ayudar a los establecimientos públicos de salud a reducir colas y optimizar el aprovechamiento de sus cupos disponibles, como se observa en la [Figura 8](#figura-8).
 
@@ -3504,7 +3514,9 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — IAM*
 
-<img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="85%"/>
+<div align="left">
+<img src="assets/iam_component_diagram.png" alt="Diagrama de componentes — IAM" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -3978,7 +3990,9 @@ Obtiene el correo del paciente mediante el ACL de `Identity & Access Management`
 
 *Diagrama de componentes — Appointment*
 
-<img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="85%"/>
+<div align="left">
+<img src="chapter-02/assets/appointment_component_diagram_v2.png" alt="Diagrama de componentes — Appointment" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4238,7 +4252,9 @@ Envía notificaciones de ofertas de reasignación al paciente mediante el adapta
 
 *Diagrama de componentes — Reassignment*
 
-<img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="85%"/>
+<div align="left">
+<img src="assets/reassignment_component_diagram.png" alt="Diagrama de componentes — Reassignment" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4260,7 +4276,9 @@ El diagrama de componentes del bounded context Reassignment muestra la organizac
 
 *Diagrama de clases — Reassignment*
 
-<img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="85%"/>
+<div align="left">
+<img src="assets/reassignment_class_diagram.png" alt="Diagrama de clases — Reassignment" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4719,7 +4737,9 @@ Ejecuta periódicamente `detectAbsences` para detectar ausencias automáticament
 
 *Diagrama de componentes — Arrival*
 
-<img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="85%"/>
+<div align="center">
+<img src="assets/arrival_component_diagram.png" alt="Diagrama de componentes — Arrival" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -4927,7 +4947,9 @@ Publica eventos de dominio usando Spring Events.
 
 *Diagrama de componentes — Hospital Operations & Configuration*
 
-<img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp; Configuration" width="85%"/>
+<div align="left">
+<img src="assets/HospitalOperations_Configuration_component_diagram.png" alt="Diagrama de componentes — Hospital Operations &amp;amp; Configuration" width="100%"/>
+</div>
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
@@ -5072,6 +5094,8 @@ La paleta de colores de SaludYa se inspira en el sector salud, utilizando tonos 
 
 
 La paleta establece los colores de marca y los tonos utilizados en fondos, textos y estados de los componentes; estos criterios se aplican a landing page (web), como se detalla en la [Tabla 29](#tabla-29).
+
+<!-- pdf-pagebreak -->
 
 <a id="tabla-29"></a>
 
@@ -6190,6 +6214,8 @@ La asistencia reúne el registro de llegada mediante **código QR** y la consult
 
 Las notificaciones listan los avisos del paciente, entre ellos la disponibilidad de una reasignación de horario, que se resuelve en un modal con las acciones **Rechazar** y **Aceptar**, como se observa en la [Figura 80](#figura-80).
 
+**Alcance de la Figura 80:** es un wireframe de Figma y conserva texto de relleno («Lorem ipsum»). No representa un aviso real ni evidencia que las notificaciones externas o la aceptación de una oferta estén funcionando en la aplicación distribuida.
+
 <!-- pdf-pagebreak -->
 
 <a id="figura-80"></a>
@@ -6881,7 +6907,7 @@ El resumen permite revisar los datos antes de confirmar la cita. La reserva conf
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
 
-Para registrar su llegada, el paciente selecciona una reserva y escanea el QR ubicado en el establecimiento, conforme a US-12. La aplicación valida la cita y la ventana de tolerancia antes de confirmar la presencia. Este recorrido no solicita presentar un QR personal generado al reservar, como se observa en la [Figura 118](#figura-118).
+La [Figura 118](#figura-118) conserva el recorrido del prototipo original, en el que el paciente escaneaba el QR del establecimiento. No representa el flujo implementado: ahora el paciente muestra el QR de su reserva y el personal lo escanea con Flutter o ingresa el código manualmente. El backend valida la cita y la ventana horaria antes de registrar la llegada.
 
 **Alcance del diseño original (no validación de la app vigente):** el flujo anterior representa el prototipo de paciente escaneando un QR del local. En la implementación integrada revisada el 02-12-2026, el personal de admisión usa Flutter para escanear el QR de la **reserva del paciente** o ingresar su código manualmente; Kotlin expone la reserva/QR del paciente y el backend valida el código o token y registra la llegada. La consulta del ticket (US-12) no equivale a autorización para escanear un QR del establecimiento. Esta modalidad de prototipo no se acredita como funcionalidad ejecutada.
 
@@ -7362,7 +7388,7 @@ El rechazo, el vencimiento o un cupo ya tomado conservan la cita original. Cada 
 
 **Happy Path**
 
-Al llegar al establecimiento, el titular selecciona su reserva o la del menor y escanea el QR del establecimiento. Si la cita y la ventana horaria son válidas, se confirma la presencia, se ingresa a la cola y se habilita el ticket, como se observa en la [Figura 142](#figura-142).
+La [Figura 142](#figura-142) ilustra un diseño anterior: el paciente escaneaba el QR del establecimiento. En el recorrido implementado, el titular muestra el QR de su reserva o de la reserva del menor, y el personal de admisión lo escanea con Flutter o registra su código. El backend valida la cita y la ventana horaria antes de habilitar el ticket y la cola.
 
 *Nota de alcance:* este diagrama es un recorrido de diseño anterior a la integración de Flutter. En el flujo implementado al 02-12-2026, Kotlin muestra el QR de la **reserva**, el personal de admisión lo escanea con Flutter y el backend valida la llegada; no se ha probado que el paciente escanee un QR del local.
 
@@ -7584,8 +7610,6 @@ A continuación, se adjunta el enlace al video de demostración, como se observa
 
 # Capítulo IV: Product Implementation & Validation
 
-## 4. Product Implementation & Validation
-
 ## 4.1. Software Configuration Management
 
 ### 4.1.1. Software Development Environment Configuration
@@ -7742,6 +7766,7 @@ Se adoptan las guías **Google HTML/CSS Style Guide** y **HTML Style Guide and C
 
 La aplicación del paciente se desarrolla con **Kotlin** (Android nativo y Jetpack Compose), mientras que la aplicación del personal de admisión se desarrolla con **Flutter** y **Dart**. Ambas siguen las convenciones oficiales de su lenguaje y una organización por funcionalidades.
 
+<!-- pdf-pagebreak -->
 
 <a id="tabla-64"></a>
 
@@ -7838,6 +7863,7 @@ En esta sección se describe la configuración de despliegue de la solución **S
 
 El Landing Page se despliega como un sitio estático alojado en **GitHub Pages**, aprovechando la integración directa con el repositorio de GitHub del equipo.
 
+<!-- pdf-pagebreak -->
 
 <a id="tabla-66"></a>
 
@@ -9364,7 +9390,7 @@ El **Sprint Goal** se formula desde el resultado para los usuarios, su impacto y
 >
 > *Creemos que esto entrega una operación más ordenada y visible al personal del establecimiento y una atención presencial más ágil para los pacientes.*
 >
-> *Esto se confirmará cuando el personal complete una jornada simulada con al menos 5 citas, registre llegadas y gestione la cola sin apoyo del equipo; al cierre, 22 historias quedaron completadas y US-43 y US-44 se trasladaron al Sprint 3 para completar el lector QR y su validación end-to-end.*
+> *El indicador propuesto es que el personal complete una jornada simulada con al menos 5 citas, registre las llegadas y gestione la cola sin apoyo del equipo. Ese criterio exige evidencia de la jornada completa: los 73 puntos aceptados no demuestran por sí solos el cumplimiento del flujo QR, trasladado al Sprint 3.*
 
 El Sprint 2 contempló un alcance planificado de **84 story points**, correspondiente a las 24 historias comprometidas. Ese valor es el **alcance planificado**, no la velocity aceptada. Al cierre del **01 de diciembre de 2026**, se registraban **73 story points completados** y **11 story points trasladados al Sprint 3** (US-43 y US-44), porque el lector QR con cámara y su validación end-to-end requerían una iteración adicional. El corte del informe fue el **13/11/2026**, la fecha objetivo de cierre era el **18/11/2026** y el cierre real se produjo el **01/12/2026**. El Sprint Goal se cumplió para el alcance administrativo y el flujo de QR se cerró en el Sprint 3. El alcance se distribuye por responsable como se detalla en la [Tabla 80](#tabla-80).
 
@@ -9506,7 +9532,7 @@ El desarrollo del Sprint 2 se concentró en la aplicación Flutter/Dart para el 
 - **Llegada y cola presencial (`qr`).** Lectura del QR de la cita mediante la cámara, con ingreso manual del código de reserva como alternativa. Se reconocen códigos de reserva y tokens firmados; el backend valida la cita antes de confirmar la llegada. El lector evita solicitudes repetidas, informa errores de sesión o de validación y abre la cola del bloque correspondiente a la reserva. Se conservan las acciones para llamar, iniciar, finalizar o marcar una ausencia (US-43 a US-49).
 - **Reglas operativas (`settings`).** Consulta y edición de configuración, capacidad, intervalos y otras reglas del establecimiento (US-33 a US-35).
 
-En paralelo, la aplicación del paciente en Kotlin incorporó el perfil autenticado en la rama `patient-configuration`: se definió la API del perfil, se inyectó el cliente con Hilt y se conectó la pantalla de configuración a la cuenta autenticada. El APK de prueba de la aplicación se genera desde `develop` (commit `74a4b7f`) y está disponible en la sección 4.2.2.8; los cambios del perfil se integrarán en la próxima compilación. Se registra como avance complementario, fuera del alcance principal de Flutter.
+En paralelo, la rama Kotlin `patient-configuration` incorporó el perfil autenticado: definió la API, inyectó el cliente con Hilt y conectó la pantalla a la cuenta. El APK de prueba citado en 4.2.2.8 se generó desde `develop` (`74a4b7f`); por ser una compilación anterior, **no acredita la inclusión de ese cambio de perfil**. Se registra como avance de rama, fuera del alcance principal de Flutter; la integración Kotlin del Sprint 3 se documenta por separado en 4.2.3.4.
 
 La creación de cuentas de personal de admisión (US-31), la vista de indicadores del día (US-51), la demanda por especialidad (US-52) y la exportación de reportes (US-53) quedaron integradas en la aplicación administrativa y se verificaron con los criterios de aceptación del Sprint 2. El resumen de Inicio presenta los conteos de reservas y cancelaciones de la jornada, y las vistas de indicadores y exportación se documentan en la sección de ejecución.
 
@@ -9580,6 +9606,8 @@ La [Tabla 84](#tabla-84) enlaza los commits que incorporaron los archivos de pru
 
 La [Tabla 85](#tabla-85) detalla qué comportamiento verifica cada grupo de pruebas.
 
+<!-- pdf-pagebreak -->
+
 <a id="tabla-85"></a>
 
 **Tabla 85**
@@ -9602,7 +9630,7 @@ La [Tabla 85](#tabla-85) detalla qué comportamiento verifica cada grupo de prue
 
 El 12 de noviembre de 2026 se ejecutó `flutter test` por separado en los commits `820f2f2` de `home` y `d689c20` de `schedule`. Pasaron 21 pruebas en `home` (19 de Inicio y 2 de acceso heredadas de `login`) y 5 en `schedule`: 26 en total, sin duplicar las pruebas de acceso.
 
-El 27 de noviembre de 2026 se ejecutó la suite completa de la rama `qr`, en el commit `df123a3`, con `flutter test --reporter expanded`: las 46 pruebas finalizaron correctamente. Este resultado corresponde a la aplicación integrada con el lector QR y se registra por separado del resultado histórico de las ramas `home` y `schedule`; las cantidades no se suman. También se ejecutó `flutter analyze`, sin observaciones, y se generó el APK de depuración con `flutter build apk --debug`.
+El 27 de noviembre de 2026 se ejecutó la suite de la rama `qr`, en el commit `df123a3`, con `flutter test --reporter expanded`: **46 pruebas** finalizaron correctamente en esa revisión. Ese total no se suma a las 26 pruebas históricas ejecutadas por separado en `home` y `schedule`. La suite **posterior** de la versión integrada, presentada en el Sprint 3, registra **48 pruebas**; no son dos mediciones de un mismo commit. También se ejecutó `flutter analyze`, sin observaciones, y se generó un APK de depuración con `flutter build apk --debug`. Los tests del lector simulan cámara y respuestas; el comportamiento con el backend desplegado se contrasta por separado en 4.2.3.7.
 
 Las pruebas del lector utilizan repositorios, respuestas HTTP y lecturas de cámara simuladas. El flujo de escaneo y registro de llegada se abordó en el Sprint 3 y se documenta en la sección 4.2.3.6. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
 
@@ -10610,7 +10638,7 @@ El **Sprint Goal** se redactó siguiendo el template de Scrum.org, priorizando e
 >
 > *Creemos que esto entrega una atención más rápida, trazable y sin ventanilla a los pacientes y al personal de admisión.*
 >
-> *Esto se confirmará cuando un paciente pueda escanear su QR, registrarse en la cola, ser llamado y completar la atención, y cuando las pruebas end-to-end y la compilación instalable demuestren el flujo completo.*
+> *Esto se comprobará cuando el paciente muestre el QR de su reserva, el personal de admisión lo escanee o ingrese el código manual, y el sistema registre la llegada y permita continuar la atención. Se contrastarán pruebas de la versión integrada, respuesta del backend y observación con personal; la reducción de tiempos requiere una medición aparte.*
 
 El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 
@@ -10717,7 +10745,7 @@ El desarrollo del Sprint 3 se concentró en el **lector QR con cámara** y en la
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-Las pruebas del Sprint 3 se orientaron a verificar el flujo de llegada por QR y el registro manual, además de la regresión de los módulos administrativos. Se ejecutaron las suites de Flutter, Kotlin y backend, y se validaron los escenarios de éxito y error del check-in, como se detalla en la [Tabla 94](#tabla-94).
+Las pruebas del Sprint 3 se orientaron al lector QR, al registro manual y a la regresión de los módulos administrativos. La [Tabla 94](#tabla-94) resume suites automatizadas; no debe confundirse su resultado con la respuesta del backend desplegado. La [Tabla 95](#tabla-95) distingue los escenarios de prueba de las incidencias observadas en EC2.
 
 <a id="tabla-94"></a>
 
@@ -10748,17 +10776,19 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 | 3 | Código de reserva válido | Registrar la llegada por código manual | Aprobado |
 | 4 | Código de reserva inexistente | Devolver error controlado | Aprobado |
 | 5 | Check-in duplicado | Rechazar el segundo registro | Aprobado |
-| 6 | Cita cancelada | Rechazar el check-in sin error interno | Aprobado |
-| 7 | Cita fuera de la ventana de tolerancia | Rechazar el check-in | Aprobado |
+| 6 | Cita cancelada | Rechazar el check-in sin error interno | Prueba automatizada aprobada; **en EC2 se observó HTTP 500** (4.2.3.7). Incidencia abierta. |
+| 7 | Cita fuera de la ventana de tolerancia | Rechazar el check-in | Prueba automatizada aprobada; **en EC2 se aceptó anticipadamente una cita del día siguiente (201)**. Incidencia abierta. |
 | 8 | Transiciones de cola | WAITING → CALLED → IN_ATTENTION → ATTENDED | Aprobado |
 | 9 | Registro de ausencia | Marcar ABSENT y liberar la cola | Aprobado |
 | 10 | Regresión de configuración e indicadores | Mantener los valores y métricas esperadas | Aprobado |
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los escenarios se ejecutaron con datos sintéticos y con la compilación integrada.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Las pruebas automatizadas usaron datos sintéticos y adaptadores simulados; los resultados de EC2 se documentan por separado en 4.2.3.7. Un escenario aprobado en pruebas locales no equivale a verificación de la misma regla en producción.*
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-El Sprint 3 cerró el recorrido de atención con el lector QR y el código manual. Las capturas de la [Figura 282](#figura-282) a la [Figura 284](#figura-284) muestran las vistas de cola, atención e indicadores implementadas y verificadas en la aplicación administrativa y en la aplicación del paciente. El registro de llegada por QR se documenta en los mock-ups de la sección 3.1.4.3 y en las pruebas de servicios de la sección 4.2.3.7.
+El Sprint 3 incorporó el lector QR y el código manual. La [Figura 282](#figura-282) muestra la posición en cola posterior al registro; **no es una captura del escáner**. Las capturas de cola, indicadores y exportación se presentan en 4.2.2.6 y en la evaluación heurística, y no se repiten como entregables nuevos del Sprint 3. Los mock-ups de 3.1.4.3 son diseño, no evidencia de cámara en ejecución. Las pruebas automatizadas y la respuesta observada del backend se describen en 4.2.3.5 y 4.2.3.7; queda pendiente incorporar una captura real del lector en dispositivo para acreditar visualmente esa interfaz.
+
+:::keep
 
 <a id="figura-282"></a>
 
@@ -10772,36 +10802,21 @@ El Sprint 3 cerró el recorrido de atención con el lector QR y el código manua
 
 *Nota. Captura de la confirmación del registro de llegada y la posición asignada en la cola.*
 
-<a id="figura-283"></a>
-
-**Figura 283**
-
-*Cola presencial del personal de admisión*
-
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/P11-cola-presencial.png" alt="Cola presencial en la aplicación administrativa" width="40%"/>
-</p>
-
-*Nota. Captura de la cola presencial con los turnos en espera y en atención.*
-
-<a id="figura-284"></a>
-
-**Figura 284**
-
-*Indicadores y exportación del día*
-
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/H06-indicadores-diarios.png" alt="Indicadores del día en la aplicación administrativa" width="40%"/>
-  <img src="chapter-04/assets/heuristicas/H08-exportacion.png" alt="Exportación de reporte operativo" width="40%"/>
-</p>
-
-*Nota. Capturas de los indicadores del día y de la exportación del reporte operativo, tomadas de la compilación Flutter `v0.1.1` (`2414eb8`) el 02-12-2026.*
+:::
 
 El recorrido en video se presenta en la sección [Video App Validation](#video-app-validation), y las evidencias de servicios y despliegue se detallan en las secciones 4.2.3.7 y 4.2.3.8.
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-**Corte de verificación: 02-12-2026 (UTC).** Se inspeccionaron el backend `develop` (`b4563771de8733b5c32d0dbcd69a08592b522487`), Flutter administrativo `develop` (`f40a858a554d40f5cb72ff942dd58523b939c494`) y Kotlin paciente `develop` (`f5ee3fdde06243f106b4e6ce435e5ba3eaa4bbfe`). El checkout de la EC2 indicó el mismo SHA del backend y el servicio `saludya` estaba activo; el SHA del JAR en ejecución no se identifica solo a partir del checkout. El documento OpenAPI público devolvió HTTP 200: versión OpenAPI 3.1.0, **58 rutas y 67 operaciones** en esta consulta. Estos recuentos corresponden al servidor observado y pueden variar en posteriores despliegues.
+**Corte de verificación: 02-12-2026 (UTC).** Se inspeccionaron las ramas `develop` de los tres repositorios:
+
+| Componente | Commit inspeccionado |
+|:--|:--|
+| Backend | `b4563771de8733b5c32d0dbcd69a08592b522487` |
+| Flutter administrativo | `f40a858a554d40f5cb72ff942dd58523b939c494` |
+| Kotlin paciente | `f5ee3fdde06243f106b4e6ce435e5ba3eaa4bbfe` |
+
+El checkout de EC2 indicó el mismo SHA del backend y el servicio `saludya` estaba activo; el SHA del JAR en ejecución no se identifica solo a partir del checkout. El documento OpenAPI público devolvió HTTP 200: versión OpenAPI 3.1.0, **58 rutas y 67 operaciones** en esta consulta. Estos recuentos corresponden al servidor observado y pueden variar en posteriores despliegues.
 
 - [Swagger UI desplegado](http://3.129.217.49:8080/swagger-ui/index.html) y [contrato JSON observado](http://3.129.217.49:8080/v3/api-docs).
 - [Matriz de solicitudes y resultados observados, con límites de la prueba](assets/tb2-integration-evidence/integration-results.md), [salida JSON sanitizada del cliente HTTP](assets/tb2-integration-evidence/tb2-http-observations-2026-12-02.json) y [procedimiento de capturas](assets/tb2-integration-evidence/capture_http_evidence.py). Los ejemplos de secciones anteriores no sustituyen respuestas observadas. Las visualizaciones PNG del cliente HTTP se generaron desde respuestas reales sanitizadas, **no** desde Swagger Try it out ni desde mocks.
@@ -10896,7 +10911,9 @@ Durante el Sprint 3, el trabajo se concentró en la rama `develop` de la aplicac
 
 *Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa.*
 
-La participación se distribuyó de la siguiente manera: **Alisee Torres** lideró el registro de llegada por QR y código manual; **Didier Meza** lideró las pruebas end-to-end y la regresión; **Paula Montoya** lideró la planificación del sprint, el cierre del backlog y las evidencias; **Rodrigo Aguilar** apoyó la configuración, el build y la distribución del APK; y **Neo Ramos** verificó la integración con el backend, el control de acceso y los endpoints. El equipo mantuvo reuniones de coordinación por Discord y actualizó el tablero de Jira durante el sprint.
+La participación se distribuyó de la siguiente manera: **Didier Meza** implementó el lector QR, el ingreso manual y sus pruebas automatizadas en Flutter; **Rodrigo Aguilar** generó el QR de la reserva en Kotlin y verificó su lectura; **Alisee Torres** documentó la validación con usuarios y la evaluación heurística; **Paula Montoya** consolidó la planificación, el backlog y el informe; y **Neo Ramos** coordinó servicios, integración y distribución. La documentación del Sprint 3 no atribuye la implementación del lector a Alisee. El equipo mantuvo reuniones de coordinación por Discord y actualizó el tablero de Jira durante el sprint.
+
+:::keep
 
 <a id="figura-289"></a>
 
@@ -10910,6 +10927,10 @@ La participación se distribuyó de la siguiente manera: **Alisee Torres** lider
 
 *Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
 
+:::
+
+:::keep
+
 <a id="figura-290"></a>
 
 **Figura 290**
@@ -10921,6 +10942,10 @@ La participación se distribuyó de la siguiente manera: **Alisee Torres** lider
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
+
+:::
+
+:::keep
 
 <a id="figura-291"></a>
 
@@ -10934,6 +10959,10 @@ La participación se distribuyó de la siguiente manera: **Alisee Torres** lider
 
 *Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
 
+:::
+
+:::keep
+
 <a id="figura-292"></a>
 
 **Figura 292**
@@ -10945,6 +10974,8 @@ La participación se distribuyó de la siguiente manera: **Alisee Torres** lider
 </p>
 
 *Nota. Captura del panel Contributors del repositorio `backend-saludya`, corte al 28-11-2026.*
+
+:::
 
 ## 4.3. Validation Interviews
 
@@ -11235,7 +11266,7 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Distrito | Punta Hermosa                                                                                                                                                                                                                                                                                                           |
 | Ocupación / rol | Paciente                                                                                                                                                                                                                                                                                                                |
 | Entrevistador(a) | Alisee                                                                                                                                                                                                                                                                                                                  |
-| Enlace del video | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| Enlace del video | [Ver entrevista 3 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQBRh7AVQOSuSbc_bJVFre1-AT-2hqzjyRj0D8LKK3dvfDU?e=5Z9clg) |
 | Inicio de la entrevista | 00:00                                                                                                                                                                                                                                                                                                                   |
 
 <p align="center">
@@ -11246,7 +11277,9 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 
 **Alcance de la sesión:** esta entrevista valida la **aplicación móvil de SaludYa** para la AV2; no corresponde a la validación de la Landing Page. La misma participante colaboró en la entrevista 2, dedicada a la Landing Page.
 
-**Resumen.** En la sesión de validación de la aplicación móvil, **Michelle**, paciente de 20 años residente de Punta Hermosa, evaluó la aplicación **SaludYa** destacando que la visualización fue adecuada sin elementos cortados ni demoras de carga. Asimismo, indicó que el proceso de registro fue fluido, la información para agendar consultas estuvo accesible de inmediato sin clics innecesarios y la interfaz mantuvo una navegación e iconografía consistente donde todos los botones respondieron correctamente La única falla técnica detectada fue en la función del código QR, la cual no operó de manera adecuada al no permitirle completar la interacción, evidenciando que requiere un mayor desarrollo 
+**Resumen.** En la sesión de validación de la aplicación móvil, **Michelle**, paciente de 20 años residente de Punta Hermosa, señaló que no observó cortes de pantalla y que registro y consulta de citas le resultaron claros. Reportó que la interacción de llegada por QR **no pudo completarse**. La entrevista no identifica el dispositivo, la versión instalada, el código usado ni el mensaje de error; por eso no se atribuye la falla a un componente concreto.
+
+**Incidencia QR — trazabilidad y verificación.** La sesión AV2 muestra el fallo de interacción, pero no permite reconstruir una secuencia técnica exacta. Para **reproducir el recorrido vigente** se requiere: (1) iniciar sesión en Kotlin como paciente con reserva vigente y mostrar su QR; (2) iniciar sesión en Flutter como personal de admisión; (3) abrir el lector y escanear el QR, o ingresar el código manual; (4) contrastar respuesta, ticket y entrada en cola dentro y fuera de la ventana horaria. Estos son **pasos propuestos de verificación**, no pasos constatados de la sesión AV2. En Sprint 3 se integró el lector Flutter (`545fd65`, `48fe27a`) y el QR de la reserva en Kotlin (`6e5f5cd`); las pruebas automatizadas cubrieron escaneo, alternativa manual y errores (`df123a3`). Con datos sintéticos, EC2 respondió 201 a un QR y a un código válidos (4.2.3.7), pero también aceptó una llegada anticipada y produjo 500 para una cita cancelada. **No consta una segunda prueba de Michelle con la versión corregida**: la incidencia de AV2 no puede marcarse como resuelta por la entrevista de Selina ni por las pruebas simuladas.
 **Características del arquetipo:** adulta joven (20 años), paciente, usuaria frecuente de móvil, valora la confianza y las recomendaciones de otras personas, prefiere el español y prioriza la rapidez y la simplicidad.
 
 #### Entrevista 4 — Segmento: Personal administrativo (TB2)
@@ -11258,14 +11291,14 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 | Distrito | Surquillo |
 | Ocupación / rol | Personal administrativo del establecimiento de salud |
 | Entrevistador(a) | Torres Juárez, Alisee Muriel |
-| Enlace del video | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| Enlace del video | [Ver entrevista 4 en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202624323_upc_edu_pe/IQD9tZoQi51eRJl8QfanrGiYAWfy3Sv_GUB_TJW06gz3G5M?e=X6bV6n) |
 | Inicio de la entrevista | 00:00 |
 
 <p align="center">
   <img src="assets/EntrevistasValida/validation-tb2-personal.png" alt="Cuadro de video de la entrevista 4 (personal administrativo, TB2)" width="70%"/>
 </p>
 
-*Figura 229. Cuadro de video de la entrevista 4 — personal administrativo (TB2).*
+*Cuadro de video de la entrevista 4 — personal administrativo (TB2).*
 
 **Alcance de la sesión:** esta entrevista valida la **aplicación Flutter** de SaludYa con personal de admisión para el TB2. Se revisaron los recorridos de inicio, agenda, registro de llegada y cola de atención.
 
@@ -11273,7 +11306,7 @@ Para cada segmento se realizaron entrevistas de validación, registradas en vide
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-En esta sección se presentan las evaluaciones de la experiencia de usuario de **SaludYa** aplicando el formato de **Evaluación de User Experience según Heurísticas** (heurísticas de usabilidad, arquitectura de información y diseño inclusivo). Las evaluaciones fueron realizadas por el equipo **RouteGuard** el **02-12-2026** sobre la aplicación Android `1.1.0` (`f5ee3fd`) y la compilación Flutter `v0.1.1` (`2414eb8`), y se organizan en dos bloques: (1) la aplicación Android para pacientes y (2) la aplicación Flutter para el personal de admisión y la administración del establecimiento. A continuación se registran los hallazgos, su severidad y las recomendaciones para cada problema identificado.
+En esta sección se presenta la evaluación heurística de **SaludYa** (usabilidad, arquitectura de información y diseño inclusivo) atribuida al equipo **RouteGuard**. La documentación identifica el **02-12-2026**, Android `1.1.0` (`f5ee3fd`) y Flutter `v0.1.1` (`2414eb8`), pero **combina capturas del prototipo de Figma con referencias a compilaciones ejecutables**. Los hallazgos sobre textos, jerarquía visual, etiquetas e iconos se pueden evaluar sobre un prototipo; un hallazgo sobre registro de llegada, indicadores o exportación **no acredita** que el servicio se haya ejecutado. Las pruebas de funcionamiento se sustentan únicamente en las suites y respuestas observadas de 4.2.3.5–4.2.3.7, con las incidencias allí indicadas. Las leyendas originales «en ejecución» de las capturas heredadas identifican el material de evaluación, pero no sustituyen la comprobación técnica de cada pantalla.
 
 ### Evaluación 1 — Aplicación Android (paciente)
 
@@ -12434,7 +12467,7 @@ A partir del análisis del contexto, las entrevistas, la validación con usuario
 
 - **Hypothesis 1 — disponibilidad y reserva.** Los participantes de validación comprendieron la propuesta de consultar horarios y reservar desde la aplicación, y completaron el recorrido de reserva con apoyo del equipo. El criterio de éxito se cumple a nivel de comprensión y usabilidad; la medición de adopción y de reducción del tiempo de búsqueda queda como resultado esperado para una siguiente evaluación.
 
-- **Hypothesis 2 — check-in por QR y cola.** El Sprint 3 completó el registro de llegada por QR con cámara y el ingreso manual del código de reserva, y lo integró con la cola de atención. La falla de QR reportada en la validación de AV2 se atendió con el lector integrado; el flujo fue validado con personal de admisión. La reducción del tiempo de espera es un beneficio esperado, pero aún no se cuenta con mediciones comparativas antes y después.
+- **Hypothesis 2 — check-in por QR y cola.** El Sprint 3 integró el lector QR y el ingreso manual del código de reserva. El fallo comunicado por la paciente en AV2 no cuenta con pasos originales suficientes para identificar la causa ni con una nueva prueba de esa misma paciente. Existen pruebas automatizadas del lector y respuestas 201 del backend con datos sintéticos, pero también incidencias de aceptación anticipada y error 500 para una cita cancelada documentadas en 4.2.3.7. Por tanto, no se considera cerrada la incidencia de validación ni demostrada una reducción del tiempo de espera.
 
 - **Hypothesis 3 — gestión administrativa.** La sesión de validación con personal de admisión permitió recorrer las pantallas de inicio, agenda, registro de llegada y cola. La aplicación permite gestionar la jornada y visualizar el estado de la atención; la reducción de la carga operativa se sustenta en la observación cualitativa y requiere una medición de tiempos y errores en operación real.
 
@@ -12644,5 +12677,3 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 *Nota. Captura del resumen de la instancia EC2 que aloja el backend de SaludYa.*
 
 **Distribución del APK.** La versión de prueba del Sprint 3 se distribuye mediante Firebase App Distribution. El release, la versión (`versionName` y `versionCode`), el commit y el enlace de distribución se detallan en la sección 4.2.3.8.
-
-
