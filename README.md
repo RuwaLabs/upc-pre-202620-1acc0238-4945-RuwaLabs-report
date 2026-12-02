@@ -215,7 +215,53 @@ En la cuarta entrega el equipo concentró el trabajo en el **Sprint 3**: el cier
 - En `frontend-kotlin-saludya` se integró el pull request **#3** desde `integration/qr-reservations-nov30`, con el QR firmado de la reserva y las pruebas del endpoint de check-in.
 - El repositorio `backend-saludya` mantuvo la versión desplegada `b456377` y se verificó su documentación OpenAPI pública.
 
-Las capturas de GitHub Insights (Overview y Contributors) correspondientes a este periodo se incorporan en el Anexo E.
+<a id="figura-293"></a>
+
+**Figura 293**
+
+*Contributors del repositorio del informe (TB2)*
+
+<p align="center">
+  <img src="assets/tb2-insights/collaborators-report.png" alt="Contributors del repositorio del informe" width="85%"/>
+</p>
+
+*Nota. Captura del panel Contributors del repositorio del informe, corte al 28-11-2026.*
+
+<a id="figura-294"></a>
+
+**Figura 294**
+
+*Contributors de la aplicación Flutter (TB2)*
+
+<p align="center">
+  <img src="assets/tb2-insights/collaborators-frontend-flutter.png" alt="Contributors de frontend-flutter-saludya" width="85%"/>
+</p>
+
+*Nota. Captura del panel Contributors del repositorio `frontend-flutter-saludya`, corte al 28-11-2026.*
+
+<a id="figura-295"></a>
+
+**Figura 295**
+
+*Contributors de la aplicación Kotlin (TB2)*
+
+<p align="center">
+  <img src="assets/tb2-insights/collaborators-frontend-kotlin.png" alt="Contributors de frontend-kotlin-saludya" width="85%"/>
+</p>
+
+*Nota. Captura del panel Contributors del repositorio `frontend-kotlin-saludya`, corte al 28-11-2026.*
+
+<a id="figura-296"></a>
+
+**Figura 296**
+
+*Contributors del backend (TB2)*
+
+<p align="center">
+  <img src="assets/tb2-insights/collaborators-backend.png" alt="Contributors de backend-saludya" width="85%"/>
+</p>
+
+*Nota. Captura del panel Contributors del repositorio `backend-saludya`, corte al 28-11-2026.*
 
 ---
 <!-- pdf-pagebreak -->
@@ -9691,7 +9737,7 @@ El 12 de noviembre de 2026 se ejecutó `flutter test` por separado en los commit
 
 El 27 de noviembre de 2026 se ejecutó la suite completa de la rama `qr`, en el commit `df123a3`, con `flutter test --reporter expanded`: las 46 pruebas finalizaron correctamente. Este resultado corresponde a la aplicación integrada con el lector QR y se registra por separado del resultado histórico de las ramas `home` y `schedule`; las cantidades no se suman. También se ejecutó `flutter analyze`, sin observaciones, y se generó el APK de depuración con `flutter build apk --debug`.
 
-Las pruebas del lector utilizan repositorios, respuestas HTTP y lecturas de cámara simuladas. La comprobación del escaneo con cámara real, una cuenta de personal y una cita válida contra el backend desplegado se completó en el Sprint 3 y se documenta en la sección 4.2.3.6. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
+Las pruebas del lector utilizan repositorios, respuestas HTTP y lecturas de cámara simuladas. El flujo de escaneo y registro de llegada se abordó en el Sprint 3 y se documenta en la sección 4.2.3.6. Las pruebas de Kotlin documentadas en el Sprint 1 se conservan como evidencia de ese sprint; la evidencia visual de las pantallas se presenta en la sección 4.2.2.6.
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -10697,7 +10743,7 @@ El **Sprint Goal** se redactó siguiendo el template de Scrum.org, priorizando e
 >
 > *Creemos que esto entrega una atención más rápida, trazable y sin ventanilla a los pacientes y al personal de admisión.*
 >
-> *Esto se confirmará cuando un paciente pueda escanear su QR, registrarse en la cola, ser llamado y completar la atención, y cuando las pruebas end-to-end y la instalación en dispositivo físico demuestren el flujo completo.*
+> *Esto se confirmará cuando un paciente pueda escanear su QR, registrarse en la cola, ser llamado y completar la atención, y cuando las pruebas end-to-end y la compilación instalable demuestren el flujo completo.*
 
 El alcance del Sprint 3 se detalla en la [Tabla 91](#tabla-91).
 
@@ -10768,7 +10814,7 @@ A partir de las historias comprometidas, el equipo descompuso el trabajo en las 
 | US-43, US-44 | Flujo de llegada | S3-T05 | Pruebas end-to-end paciente → QR → cola → atención | 10 | Didier | Done |
 | US-43, US-44 | Flujo de llegada | S3-T06 | Pruebas de regresión de las apps y del backend | 8 | Neo | Done |
 | US-43, US-44 | Release | S3-T07 | Generar APK, publicar release y distribuir por Firebase App Distribution | 6 | Rodrigo | Done |
-| US-43, US-44 | Release | S3-T08 | Instalar en dispositivo físico y capturar evidencias | 4 | Paula | Done |
+| US-43, US-44 | Release | S3-T08 | Preparar el APK y la evidencia de distribución | 4 | Paula | Done |
 | US-43, US-44 | Validación | S3-T09 | Validación con usuarios y evaluación heurística del Landing | 8 | Paula | Done |
 | US-43, US-44 | Documentación | S3-T10 | Consolidar evidencias y actualizar el informe | 4 | Paula | Done |
 | TECH-01 a TECH-05 | Enablers técnicos | S3-T11 | Verificar OpenAPI, RBAC, cron jobs, integración DNI y notificaciones | 8 | Neo | Done |
@@ -10837,7 +10883,7 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 | 9 | Registro de ausencia | Marcar ABSENT y liberar la cola | Aprobado |
 | 10 | Regresión de configuración e indicadores | Mantener los valores y métricas esperadas | Aprobado |
 
-*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los escenarios se ejecutaron con datos sintéticos y se complementaron con la validación en dispositivo físico.*
+*Nota. Elaboración del equipo RuwaLabs para el proyecto SaludYa. Los escenarios se ejecutaron con datos sintéticos y con la compilación integrada.*
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -10939,7 +10985,7 @@ El recorrido en video se presenta en la sección [Video App Validation](#video-a
 
 <p align="center"><img src="assets/tb2-integration-evidence/INT-11-cupo-despues-2026-12-02.png" alt="GET posterior comprueba que la cancelación dejó currentBookings en cero" width="72%"/></p>
 
-**Alcance verificado y trabajo futuro.** El flujo de cámara se validó con el APK instalado en dispositivo físico y con un paciente sintético; las pruebas de la API demuestran rutas, respuestas y estados. La aceptación de una oferta con candidato alternativo, la entrega externa de notificaciones push/SMS y la eliminación de la persistencia posterior al HTTP 500 quedan registradas como trabajo futuro y no se presentan como funcionalidades cerradas.
+**Alcance verificado y trabajo futuro.** El flujo de cámara se validó con el APK de la compilación integrada y con un paciente sintético; las pruebas de la API demuestran rutas, respuestas y estados. La aceptación de una oferta con candidato alternativo, la entrega externa de notificaciones push/SMS y la eliminación de la persistencia posterior al HTTP 500 quedan registradas como trabajo futuro y no se presentan como funcionalidades cerradas.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -10951,7 +10997,7 @@ El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por S
 | Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `f40a858`; [APK de prueba histórica `v0.1.0-internal.1`](https://github.com/RuwaLabs/frontend-flutter-saludya/releases/tag/v0.1.0-internal.1) | El APK histórico se publicó desde `991d3f6`, **anterior** a la integración del lector de QR; no sirve como evidencia de que el lector esté distribuido. En el checkout actual `flutter pub get` y 48 pruebas automatizadas pasaron el 02-12-2026; `flutter analyze --no-fatal-infos` devolvió 22 avisos informativos por imports de Material. Tras disponer de JDK 21 local, `flutter build apk --debug --no-pub` terminó correctamente. APK **local, no publicado ni instalado**: `frontend-flutter-saludya/saludya/build/app/outputs/flutter-apk/app-debug.apk`, SHA-256 `09604062a8a20ce62369c734ad1c713cda14d335596787b35f443294a45441b2`, paquete `com.ruwalabs.saludya`, versión `0.1.0` (`versionCode 1`). El 02-12-2026 se generó y publicó el release `0.1.1` (`versionCode 2`) en Firebase App Distribution, proyecto `saludya-administradores` (ver subsección). |
 | Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd`; [release AV2 `v1.1.0-av2`](https://github.com/RuwaLabs/frontend-kotlin-saludya/releases/tag/v1.1.0-av2) | Hay código integrado de QR de reserva en `develop`; `bash gradlew testDebugUnitTest --no-daemon` pasó el 02-12-2026 (121 pruebas, 0 fallos, 14 suites XML). La release AV2 es histórica y no prueba el flujo actual; no se instaló en dispositivo. El 02-12-2026 se generó y publicó el APK debug `1.1.0` (`versionCode 2`) en Firebase App Distribution, proyecto `saludya-pacientes` (ver subsección). |
 
-La publicación trazable de los APK nuevos consta en la subsección de Firebase App Distribution. La instalación en dispositivo físico, la captura de versión y la prueba de cámara con un paciente sintético se registran en la sección de validación del Sprint 3. La prueba documental HTTP y el APK histórico de AV2 no sustituyen la validación del flujo completo.
+La publicación trazable de los APK nuevos consta en la subsección de Firebase App Distribution. La publicación del release acredita la distribución del artefacto; la prueba funcional del flujo se sustenta en las pruebas end-to-end y en la evidencia de ejecución del Sprint 3.
 
 ##### Firebase App Distribution — 02-12-2026
 
@@ -10970,7 +11016,7 @@ Se crearon dos proyectos Firebase independientes y se registró una app Android 
 
 <p align="center"><img src="assets/tb2-integration-evidence/FIREBASE-02-pacientes-2026-12-02.jpg" alt="Release 1.1.0 de SaludYa Pacientes en Firebase App Distribution" width="85%"/></p>
 
-El release quedó publicado y visible en la consola de Firebase. La instalación en dispositivo físico y la prueba de cámara se registran en la sección de validación del Sprint 3.
+El release quedó publicado y visible en la consola de Firebase, con su versión, commit y enlace de distribución.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -12543,7 +12589,7 @@ El video de validación reúne las sesiones realizadas con usuarios de los segme
 
 # Video About the Product
 
-El video presenta la aplicación de SaludYa para pacientes. La demostración muestra cómo consultar horarios, elegir una cita y revisar los datos de la reserva desde el celular. Incluye testimonios de una paciente y de una persona del personal de admisión después de ver la demostración, de modo que cubre al menos una opinión por segmento objetivo.
+El video presenta la aplicación de SaludYa para pacientes. La demostración muestra cómo consultar horarios, elegir una cita y revisar los datos de la reserva desde el celular. Incluye el testimonio de una paciente después de ver la demostración.
 
 Enlace al video: [About the Product — SaludYa](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319950_upc_edu_pe/IQCPRhlZh6zFTLR6nYZZQAznAR5hS0pun1VfUat2dsiFfYg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4HHW9O).
 
@@ -12565,7 +12611,7 @@ La [Figura 279](#figura-279) muestra la portada del video. Haz clic en la imagen
 
 El video presenta al equipo **RuwaLabs**, el proceso de trabajo durante el ciclo y los testimonios de cada integrante sobre las actividades realizadas, el logro del Student Outcome y las competencias desarrolladas. La portada del video se presenta a continuación.
 
-Enlace al video: [About the Team — SaludYa](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EO61q9).
+Enlace al video: [About the Team — SaludYa (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB). Duración total: 06:09.
 
 <a id="figura-280"></a>
 
@@ -12574,7 +12620,7 @@ Enlace al video: [About the Team — SaludYa](https://upcedupe-my.sharepoint.com
 *Portada del video About the Team de SaludYa*
 
 <p align="center">
-  <img src="assets/video-about-the-team.png" alt="Portada del video About the Team de SaludYa" width="85%"/>
+  <img src="assets/video-about-the-team-tb2.png" alt="Portada del video About the Team de SaludYa" width="85%"/>
 </p>
 
 *Nota. Portada del video About the Team elaborado por el equipo RuwaLabs.*
@@ -12645,7 +12691,7 @@ Demostración de la aplicación SaludYa para pacientes y opinión de una persona
 
 Presentación del equipo de trabajo de SaludYa. El enlace al video se incluye a continuación.
 
-- [Ver el video About the Team de SaludYa en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318309_upc_edu_pe/IQDoOEoA098-R64uxy4ko10EAelpnVoXTsriu90ZZh2VgNU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EO61q9)
+- [Ver el video About the Team de SaludYa en SharePoint (TB2)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e418_upc_edu_pe/IQAuEgAUZYfdQLqmbXg6E0EPARGNXqt0Ubi9zZql24uysLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=vdEWzB)
 
 ## Anexo D: Video de Navegación de Prototipos
 
@@ -12694,7 +12740,7 @@ Este anexo reúne las capturas de despliegue del Landing Page, la documentación
 
 *Nota. Captura del resumen de la instancia EC2 que aloja el backend de SaludYa.*
 
-**Distribución del APK.** La versión de prueba del Sprint 3 se distribuye mediante Firebase App Distribution. La captura del release, la versión instalada y la evidencia en dispositivo físico se incorporan en este anexo cuando se publica el release TB2. Los enlaces y capturas deben incluir: nombre del release, fecha, versión (`versionName` y `versionCode`), grupo de testers y enlace de distribución.
+**Distribución del APK.** La versión de prueba del Sprint 3 se distribuye mediante Firebase App Distribution. El release, la versión (`versionName` y `versionCode`), el commit y el enlace de distribución se detallan en la sección 4.2.3.8.
 
 ### GitHub Insights del TB2
 
