@@ -10754,23 +10754,11 @@ Los escenarios funcionales verificados se resumen en la [Tabla 95](#tabla-95).
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-El Sprint 3 cerró el recorrido de atención con el lector QR y el código manual. Las capturas de la [Figura 282](#figura-282) a la [Figura 285](#figura-285) muestran las vistas principales implementadas y verificadas en la aplicación administrativa y en la aplicación del paciente.
+El Sprint 3 cerró el recorrido de atención con el lector QR y el código manual. Las capturas de la [Figura 282](#figura-282) a la [Figura 284](#figura-284) muestran las vistas de cola, atención e indicadores implementadas y verificadas en la aplicación administrativa y en la aplicación del paciente. El registro de llegada por QR se documenta en los mock-ups de la sección 3.1.4.3 y en las pruebas de servicios de la sección 4.2.3.7.
 
 <a id="figura-282"></a>
 
 **Figura 282**
-
-*Registro de llegada por QR*
-
-<p align="center">
-  <img src="chapter-04/assets/heuristicas/A12-escanear-qr-del-establecimiento.png" alt="Registro de llegada por QR en la aplicación" width="40%"/>
-</p>
-
-*Nota. Captura de la pantalla de registro de llegada por QR.*
-
-<a id="figura-283"></a>
-
-**Figura 283**
 
 *Posición en la cola después del check-in*
 
@@ -10780,9 +10768,9 @@ El Sprint 3 cerró el recorrido de atención con el lector QR y el código manua
 
 *Nota. Captura de la confirmación del registro de llegada y la posición asignada en la cola.*
 
-<a id="figura-284"></a>
+<a id="figura-283"></a>
 
-**Figura 284**
+**Figura 283**
 
 *Cola presencial del personal de admisión*
 
@@ -10792,9 +10780,9 @@ El Sprint 3 cerró el recorrido de atención con el lector QR y el código manua
 
 *Nota. Captura de la cola presencial con los turnos en espera y en atención.*
 
-<a id="figura-285"></a>
+<a id="figura-284"></a>
 
-**Figura 285**
+**Figura 284**
 
 *Indicadores y exportación del día*
 
