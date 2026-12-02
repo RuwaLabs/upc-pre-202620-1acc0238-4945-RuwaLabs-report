@@ -1,0 +1,434 @@
+{
+  "date_utc": "2026-12-02T03:07:27.722516+00:00",
+  "environment": "EC2 localhost / API desplegada",
+  "fixture": "cinco cuentas, especialidad, doctor, tres bloques y cuatro reservas sintéticas",
+  "observations": [
+    {
+      "case": "INT-12-read",
+      "method": "GET",
+      "path": "/config",
+      "http": 200,
+      "response": {
+        "id": 1,
+        "maxCapacityPerSlot": 1,
+        "intervalDurationMinutes": 30,
+        "bookingOrderScope": "PER_SPECIALTY",
+        "checkInToleranceMinutes": 15,
+        "postCallToleranceMinutes": 5,
+        "reassignmentResponseTimeoutMin": 10,
+        "bookingCutoffTime": "20:00",
+        "cancellationDeadlineHours": 24,
+        "attendanceQueueVisible": true,
+        "updatedAt": "2026-12-02T03:06:15.946256"
+      }
+    },
+    {
+      "case": "INT-14-staff-config",
+      "method": "PUT",
+      "path": "/config",
+      "http": 200,
+      "response": {
+        "id": 1,
+        "maxCapacityPerSlot": 1,
+        "intervalDurationMinutes": 30,
+        "bookingOrderScope": "PER_SPECIALTY",
+        "checkInToleranceMinutes": 15,
+        "postCallToleranceMinutes": 5,
+        "reassignmentResponseTimeoutMin": 10,
+        "bookingCutoffTime": "20:00",
+        "cancellationDeadlineHours": 24,
+        "attendanceQueueVisible": true,
+        "updatedAt": "2026-12-02T03:07:27.325452954"
+      }
+    },
+    {
+      "case": "INT-14-patient-config-denied",
+      "method": "PUT",
+      "path": "/config",
+      "http": 403,
+      "response": {
+        "code": "IAM_ACCESS_DENIED",
+        "message": "You do not have permission to access this resource"
+      }
+    },
+    {
+      "case": "INT-12-idempotent-update",
+      "method": "PUT",
+      "path": "/config",
+      "http": 200,
+      "response": {
+        "id": 1,
+        "maxCapacityPerSlot": 1,
+        "intervalDurationMinutes": 30,
+        "bookingOrderScope": "PER_SPECIALTY",
+        "checkInToleranceMinutes": 15,
+        "postCallToleranceMinutes": 5,
+        "reassignmentResponseTimeoutMin": 10,
+        "bookingCutoffTime": "20:00",
+        "cancellationDeadlineHours": 24,
+        "attendanceQueueVisible": true,
+        "updatedAt": "2026-12-02T03:07:27.338770589"
+      }
+    },
+    {
+      "case": "INT-12-read-after",
+      "method": "GET",
+      "path": "/config",
+      "http": 200,
+      "response": {
+        "id": 1,
+        "maxCapacityPerSlot": 1,
+        "intervalDurationMinutes": 30,
+        "bookingOrderScope": "PER_SPECIALTY",
+        "checkInToleranceMinutes": 15,
+        "postCallToleranceMinutes": 5,
+        "reassignmentResponseTimeoutMin": 10,
+        "bookingCutoffTime": "20:00",
+        "cancellationDeadlineHours": 24,
+        "attendanceQueueVisible": true,
+        "updatedAt": "2026-12-02T03:07:27.338771"
+      }
+    },
+    {
+      "case": "INT-03-invalid-code",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 404,
+      "response": {
+        "code": "APPOINTMENT_NOT_FOUND",
+        "message": "The requested resource was not found"
+      }
+    },
+    {
+      "case": "INT-04-future-reservation",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 201,
+      "response": {
+        "checkInId": 7,
+        "appointmentId": 17,
+        "queueEntryId": 7,
+        "position": 1,
+        "totalInQueue": 1,
+        "status": "VALID"
+      }
+    },
+    {
+      "case": "INT-05-outside-tolerance",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 422,
+      "response": {
+        "code": "BUSINESS_RULE_VIOLATION",
+        "message": "The operation violates a business rule",
+        "details": "Check-in is outside the tolerance window"
+      }
+    },
+    {
+      "case": "INT-02-manual",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 201,
+      "response": {
+        "checkInId": 8,
+        "appointmentId": 15,
+        "queueEntryId": 8,
+        "position": 1,
+        "totalInQueue": 1,
+        "status": "VALID"
+      }
+    },
+    {
+      "case": "INT-06-duplicate",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 409,
+      "response": {
+        "code": "CHECKIN_CONFLICT",
+        "message": "The request conflicts with the current state of the resource",
+        "details": "Appointment has already checked in"
+      }
+    },
+    {
+      "case": "INT-01-signed-qr",
+      "method": "POST",
+      "path": "/check-ins/qr",
+      "http": 201,
+      "response": {
+        "checkInId": 9,
+        "appointmentId": 16,
+        "queueEntryId": 9,
+        "position": 2,
+        "totalInQueue": 2,
+        "status": "VALID"
+      }
+    },
+    {
+      "case": "INT-01-invalid-qr",
+      "method": "POST",
+      "path": "/check-ins/qr",
+      "http": 400,
+      "response": {
+        "code": "VALIDATION_ERROR",
+        "message": "The request contains invalid data",
+        "details": "Invalid or expired QR token"
+      }
+    },
+    {
+      "case": "INT-07-entries",
+      "method": "GET",
+      "path": "/attendance-queues/7/entries",
+      "http": 200,
+      "response": [
+        {
+          "id": 8,
+          "attendanceQueueId": 7,
+          "checkInId": 8,
+          "position": 1,
+          "status": "WAITING",
+          "calledAt": null,
+          "attendedAt": null
+        },
+        {
+          "id": 9,
+          "attendanceQueueId": 7,
+          "checkInId": 9,
+          "position": 2,
+          "status": "WAITING",
+          "calledAt": null,
+          "attendedAt": null
+        }
+      ]
+    },
+    {
+      "case": "INT-08-call-next",
+      "method": "POST",
+      "path": "/attendance-queues/7/call-next",
+      "http": 200,
+      "response": {
+        "id": 8,
+        "attendanceQueueId": 7,
+        "checkInId": 8,
+        "position": 1,
+        "status": "CALLED",
+        "calledAt": "2026-12-02T03:07:27.485598648Z",
+        "attendedAt": null
+      }
+    },
+    {
+      "case": "INT-10-absent",
+      "method": "POST",
+      "path": "/queue-entries/8/absent",
+      "http": 204,
+      "response": {}
+    },
+    {
+      "case": "INT-07-after-absent",
+      "method": "GET",
+      "path": "/attendance-queues/7/entries",
+      "http": 200,
+      "response": [
+        {
+          "id": 8,
+          "attendanceQueueId": 7,
+          "checkInId": 8,
+          "position": 1,
+          "status": "ABSENT",
+          "calledAt": "2026-12-02T03:07:27.485599Z",
+          "attendedAt": null
+        },
+        {
+          "id": 9,
+          "attendanceQueueId": 7,
+          "checkInId": 9,
+          "position": 2,
+          "status": "WAITING",
+          "calledAt": null,
+          "attendedAt": null
+        }
+      ]
+    },
+    {
+      "case": "INT-09-after",
+      "method": "GET",
+      "path": "/queue-entries/9",
+      "http": 200,
+      "response": {
+        "id": 9,
+        "attendanceQueueId": 7,
+        "checkInId": 9,
+        "position": 2,
+        "status": "ATTENDED",
+        "calledAt": "2026-12-02T03:07:27.524880Z",
+        "attendedAt": "2026-12-02T03:07:27.552297Z"
+      }
+    },
+    {
+      "case": "INT-13-offers",
+      "method": "GET",
+      "path": "/reassignment-offers/pending",
+      "http": 200,
+      "response": [
+        {
+          "id": 116,
+          "appointmentId": 17,
+          "originalAppointmentId": 15,
+          "freedTimeSlotId": 29,
+          "candidateTimeSlotId": 30,
+          "status": "PENDING",
+          "offeredAt": "2026-12-02T03:07:27.509703Z",
+          "respondedAt": null,
+          "expiresAt": "2026-12-02T03:17:27.509641Z"
+        }
+      ]
+    },
+    {
+      "case": "INT-13-reject",
+      "method": "POST",
+      "path": "/reassignment-offers/116/reject",
+      "http": 200,
+      "response": {
+        "id": 116,
+        "appointmentId": 17,
+        "originalAppointmentId": 15,
+        "freedTimeSlotId": 29,
+        "candidateTimeSlotId": 30,
+        "status": "REJECTED",
+        "offeredAt": "2026-12-02T03:07:27.509703Z",
+        "respondedAt": "2026-12-02T03:07:27.594060968Z",
+        "expiresAt": "2026-12-02T03:17:27.509641Z"
+      }
+    },
+    {
+      "case": "INT-13-after-reject",
+      "method": "GET",
+      "path": "/reassignment-offers/pending",
+      "http": 200,
+      "response": [
+        {
+          "id": 117,
+          "appointmentId": 17,
+          "originalAppointmentId": 15,
+          "freedTimeSlotId": 29,
+          "candidateTimeSlotId": 30,
+          "status": "PENDING",
+          "offeredAt": "2026-12-02T03:07:27.601760Z",
+          "respondedAt": null,
+          "expiresAt": "2026-12-02T03:17:27.601671Z"
+        }
+      ]
+    },
+    {
+      "case": "INT-11-before",
+      "method": "GET",
+      "path": "/time-slots/31",
+      "http": 200,
+      "response": {
+        "id": 31,
+        "doctorId": 7,
+        "date": "2026-12-04",
+        "startHour": "16:00:00",
+        "endHour": "16:30:00",
+        "room": "tb2-proof-205820b4",
+        "maxCapacity": 5,
+        "currentBookings": 1,
+        "status": "AVAILABLE"
+      }
+    },
+    {
+      "case": "INT-11-cancel",
+      "method": "DELETE",
+      "path": "/appointments/18",
+      "http": 200,
+      "response": {
+        "id": 18,
+        "timeSlotId": 31,
+        "patientId": 9,
+        "bookingOrder": 1,
+        "bookingCode": "[REDACTED]",
+        "status": "CANCELLED",
+        "createdAt": "2026-12-02T03:07:25.425849Z",
+        "updatedAt": "2026-12-02T03:07:27.642258735Z"
+      }
+    },
+    {
+      "case": "INT-11-after",
+      "method": "GET",
+      "path": "/time-slots/31",
+      "http": 200,
+      "response": {
+        "id": 31,
+        "doctorId": 7,
+        "date": "2026-12-04",
+        "startHour": "16:00:00",
+        "endHour": "16:30:00",
+        "room": "tb2-proof-205820b4",
+        "maxCapacity": 5,
+        "currentBookings": 0,
+        "status": "AVAILABLE"
+      }
+    },
+    {
+      "case": "INT-04-cancelled-check-in",
+      "method": "POST",
+      "path": "/check-ins/code",
+      "http": 500,
+      "response": {
+        "code": "UNEXPECTED_ERROR",
+        "message": "An unexpected error occurred",
+        "details": "Appointment 18 cannot change state from CANCELLED because it is not active"
+      }
+    },
+    {
+      "case": "INT-15-dashboard",
+      "method": "GET",
+      "path": "/config/dashboard?date=2026-12-01",
+      "http": 200,
+      "response": {
+        "configurationId": 1,
+        "maxCapacityPerSlot": 1,
+        "bookingOrderScope": "PER_SPECIALTY",
+        "checkInToleranceMinutes": 15,
+        "postCallToleranceMinutes": 5,
+        "reassignmentResponseTimeoutMin": 10,
+        "bookingCutoffTime": "20:00",
+        "cancellationDeadlineHours": 24,
+        "attendanceQueueVisible": true,
+        "metrics": [
+          {
+            "name": "[REDACTED]",
+            "value": 2
+          },
+          {
+            "name": "[REDACTED]",
+            "value": 0
+          },
+          {
+            "name": "[REDACTED]",
+            "value": 0
+          },
+          {
+            "name": "[REDACTED]",
+            "value": 1
+          },
+          {
+            "name": "[REDACTED]",
+            "value": 1
+          }
+        ],
+        "externalDataAvailable": true
+      }
+    },
+    {
+      "case": "INT-15-report",
+      "method": "GET",
+      "path": "/config/reports?from=2026-12-01&to=2026-12-01&format=JSON",
+      "http": 200,
+      "response": {
+        "format": "JSON",
+        "generatedAt": "2026-12-02T03:07:27.720175460",
+        "content": "{\n  \"id\": 1,\n  \"maxCapacityPerSlot\": 1,\n  \"bookingOrderScope\": \"PER_SPECIALTY\",\n  \"checkInToleranceMinutes\": 15,\n  \"postCallToleranceMinutes\": 5,\n  \"reassignmentResponseTimeoutMin\": 10,\n  \"bookingCutoffTime\": \"20:00\",\n  \"cancellationDeadlineHours\": 24,\n  \"attendanceQueueVisible\": true,\n  \"updatedAt\": \"2026-12-02T03:07:27.338771\"\n}\n"
+      }
+    }
+  ]
+}

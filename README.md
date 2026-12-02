@@ -3,25 +3,33 @@
 </div>
 
 <p align="center" style="text-align:center"><strong>Universidad Peruana de Ciencias Aplicadas</strong></p>
+
 <p align="center" style="text-align:center"><strong>Carrera de Ingeniería de Software</strong></p>
 
 <br>
 
 <p align="center" style="text-align:center"><strong>1ACC0238</strong></p>
+
 <p align="center" style="text-align:center"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
+
 <p align="center" style="text-align:center">NRC</p>
+
 <p align="center" style="text-align:center"><strong>4945</strong></p>
 
 <h2 align="center" style="text-align:center">Informe del Trabajo Final</h2>
 
 <p align="center" style="text-align:center">Docente</p>
+
 <p align="center" style="text-align:center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
 
 <br>
 
 <p align="center" style="text-align:center">Equipo</p>
+
 <p align="center" style="text-align:center"><strong>RuwaLabs</strong></p>
+
 <p align="center" style="text-align:center">Proyecto</p>
+
 <p align="center" style="text-align:center"><strong>SaludYa</strong></p>
 
 <br>
@@ -333,6 +341,9 @@ Como evidencia complementaria de la actividad del equipo durante el periodo del 
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    - [4.2.3. Sprint 3 (TB2)](#423-sprint-3-tb2)
+      - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -6937,6 +6948,8 @@ El resumen permite revisar los datos antes de confirmar la cita. La reserva conf
 
 Para registrar su llegada, el paciente selecciona una reserva y escanea el QR ubicado en el establecimiento, conforme a US-12. La aplicación valida la cita y la ventana de tolerancia antes de confirmar la presencia. Este recorrido no solicita presentar un QR personal generado al reservar, como se observa en la [Figura 118](#figura-118).
 
+**Alcance del diseño original (no validación de la app vigente):** el flujo anterior representa el prototipo de paciente escaneando un QR del local. En la implementación integrada revisada el 02-12-2026, el personal de admisión usa Flutter para escanear el QR de la **reserva del paciente** o ingresar su código manualmente; Kotlin expone la reserva/QR del paciente y el backend valida el código o token y registra la llegada. La consulta del ticket (US-12) no equivale a autorización para escanear un QR del establecimiento. Esta modalidad de prototipo no se acredita como funcionalidad ejecutada.
+
 Después del check-in se habilitan el ticket digital y la posición en la cola, ordenada por llegada presencial. Para los menores se identifica al beneficiario y a su representante. Se muestran el llamado a consultorio, la atención finalizada, la ausencia y los errores de QR o de horario. La variante que ocultaba la posición de la cola queda fuera de este entregable.
 
 <!-- pdf-pagebreak -->
@@ -7399,6 +7412,8 @@ El rechazo, el vencimiento o un cupo ya tomado conservan la cita original. Cada 
 **Happy Path**
 
 Al llegar al establecimiento, el titular selecciona su reserva o la del menor y escanea el QR del establecimiento. Si la cita y la ventana horaria son válidas, se confirma la presencia, se ingresa a la cola y se habilita el ticket, como se observa en la [Figura 142](#figura-142).
+
+*Nota de alcance:* este diagrama es un recorrido de diseño anterior a la integración de Flutter. En el flujo implementado al 02-12-2026, Kotlin muestra el QR de la **reserva**, el personal de admisión lo escanea con Flutter y el backend valida la llegada; no se ha probado que el paciente escanee un QR del local.
 
 
 <a id="figura-142"></a>
@@ -7992,7 +8007,7 @@ A continuación se presentan los aspectos principales de la reunión de planific
 
 El **Sprint Goal** se redactó siguiendo el enfoque propuesto por Scrum.org, priorizando el resultado (Outcome), el impacto (Impact) y la validación (Event):
 
-> **Sprint 1 Goal:** *Nuestro **focus** está en habilitar el registro y la reserva de citas médicas del paciente desde la aplicación móvil y en presentar la propuesta de valor de SaludYa en el Landing Page.*
+> **Objetivo del Sprint 1:** *Habilitar el registro y la reserva de citas médicas del paciente desde la aplicación móvil y presentar la propuesta de valor de SaludYa en el Landing Page.*
 >
 > *Creemos que esto **delivers** un acceso rápido, sin colas e informado a los pacientes de establecimientos públicos de salud.*
 >
@@ -8525,7 +8540,7 @@ La pantalla presenta la confirmación y los datos de la cita seleccionada, como 
 
 ###### Registro de llegada
 
-La interfaz indica al paciente que debe escanear el QR del establecimiento para registrar su llegada y confirmar su presencia, como se observa en la [Figura 171](#figura-171).
+La interfaz histórica de Figma representa al paciente escaneando el QR del establecimiento para registrar su llegada, como se observa en la [Figura 171](#figura-171). Esta ilustración no documenta el comportamiento de las aplicaciones integradas: en el código vigente, Kotlin presenta el QR de la reserva y Flutter permite al personal escanearlo o ingresar el código manualmente.
 
 <!-- pdf-pagebreak -->
 
@@ -9363,7 +9378,7 @@ A continuación se presentan los aspectos principales de la reunión de planific
 
 El **Sprint Goal** se formula desde el resultado para los usuarios, su impacto y una condición de comprobación, siguiendo el enfoque del Statement:
 
-> **Sprint 2 Goal:** *Nuestro **focus** está en permitir que el personal de admisión y el Super Admin gestionen la jornada de atención desde la aplicación móvil de SaludYa, con acceso según rol, calendario operativo, registro de llegada, cola presencial, reglas e indicadores.*
+> **Objetivo del Sprint 2:** *Permitir que el personal de admisión y el Super Admin gestionen la jornada de atención desde la aplicación móvil de SaludYa, con acceso según rol, calendario operativo, registro de llegada, cola presencial, reglas e indicadores.*
 >
 > *Creemos que esto **delivers** una operación más ordenada y visible para el establecimiento y una atención presencial más ágil para los pacientes.*
 >
@@ -10573,6 +10588,69 @@ Durante el Sprint 2, el trabajo de la aplicación administrativa se concentró e
 *Nota. Captura del panel Insights de GitHub del repositorio `frontend-flutter-saludya` para el periodo del 12 de octubre al 12 de noviembre de 2026.*
 
 Durante el mismo periodo, el repositorio `frontend-kotlin-saludya` registró **2 autores**, **1 commit en `main`** y **7 commits en todas las ramas**, además de la publicación de la release **v1.1.0-av2**; la captura de ese analítico se incluye en la sección Project Report Collaboration Insights, correspondiente a la tercera entrega.
+
+### 4.2.3. Sprint 3 (TB2)
+
+Las secciones 4.2.3.1–4.2.3.6 y 4.2.3.9 corresponden a otros integrantes. Sus evidencias de planificación, backlog, pruebas de usuario y colaboración deben incorporarse por sus responsables, con fecha y versión propias; aquí se documentan exclusivamente los servicios y el despliegue comprobables para TB2.
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+**Corte de verificación: 02-12-2026 (UTC).** Se inspeccionaron el backend `develop` (`b4563771de8733b5c32d0dbcd69a08592b522487`), Flutter administrativo `develop` (`f40a858a554d40f5cb72ff942dd58523b939c494`) y Kotlin paciente `develop` (`f5ee3fdde06243f106b4e6ce435e5ba3eaa4bbfe`). El checkout de la EC2 indicó el mismo SHA del backend y el servicio `saludya` estaba activo; el SHA del JAR en ejecución no se identifica solo a partir del checkout. El documento OpenAPI público devolvió HTTP 200: versión OpenAPI 3.1.0, **58 rutas y 67 operaciones** en esta consulta. Estos recuentos corresponden al servidor observado y pueden variar en posteriores despliegues.
+
+- [Swagger UI desplegado](http://3.129.217.49:8080/swagger-ui/index.html) y [contrato JSON observado](http://3.129.217.49:8080/v3/api-docs).
+- [Matriz de solicitudes y resultados observados, con límites de la prueba](assets/tb2-integration-evidence/integration-results.md), [salida JSON sanitizada del cliente HTTP](assets/tb2-integration-evidence/tb2-http-observations-2026-12-02.json) y [procedimiento de capturas](assets/tb2-integration-evidence/capture_http_evidence.py). Los ejemplos de secciones anteriores no sustituyen respuestas observadas. Las visualizaciones PNG del cliente HTTP se generaron desde respuestas reales sanitizadas, **no** desde Swagger Try it out ni desde mocks.
+
+| Contexto | Contrato relevante para TB2 | Quién lo consume y qué permite afirmar |
+|:--|:--|:--|
+| Identidad | `POST /api/v1/user-accounts/login`, `/login/verify`, `GET /me`, `POST /staff` | Inicio de sesión de dos pasos, sesión JWT y alta restringida a Super Admin. El `POST` vacío devolvió 400; en la segunda ejecución cinco cuentas **sintéticas** completaron login/verify (200) sin mostrar códigos ni JWT. No se probó la creación de personal por API. |
+| Reservas | `GET /api/v1/appointments`, `DELETE /api/v1/appointments/{id}`, `GET /api/v1/check-ins/appointment/{appointmentId}/qr-token` | Kotlin presenta reserva/QR; el token firmado se genera por backend con acceso de paciente. Una cancelación sintética con más de 24 horas de margen devolvió 200 y liberó un cupo (1 → 0); no se observó oferta nueva por esa cancelación. |
+| Llegada por QR o código | `POST /api/v1/check-ins/qr` (`qrToken`) y `/code` (`bookingCode`) | Flutter dirige token firmado a `/qr` y código de reserva a `/code`. En EC2 con datos sintéticos, ambos devolvieron **201 Created**. También se detectó un fallo: una cita del día siguiente obtuvo 201 anticipadamente y una cancelada provocó **500**, no rechazo controlado. |
+| Cola y atención | `GET /api/v1/attendance-queues?timeSlotId=…&date=…`, `GET /{id}/entries`, `GET /{id}/entries/administrative`, `POST /{id}/call-next`, `POST /api/v1/queue-entries/{id}/start`, `/finish`, `/absent` | Una consulta anónima a la cola devolvió 401. Con personal sintético, GET posteriores confirmaron las transiciones WAITING → CALLED → IN_ATTENTION → ATTENDED, y otra entrada pasó a ABSENT. |
+| Reasignación | `GET /api/v1/reassignment-offers/pending`, `POST /{id}/accept`, `/reject` | La ausencia generó oferta PENDING para otra cita sintética; rechazarla devolvió 200 REJECTED pero apareció otra oferta PENDING al **mismo candidato**. Se reprodujo sin check-in previo del candidato en una segunda corrida aislada a las 03:19 UTC. La progresión no queda validada. No se comprobó notificación externa ni aceptación. |
+| Reglas e indicadores | `GET/PUT /api/v1/config`, `GET /api/v1/config/dashboard`, `GET /api/v1/config/reports` | GET/PUT con valores idénticos devolvieron 200 para Super Admin y personal de admisión; PUT paciente, 403. GET posterior confirmó los mismos valores; PUT sí modificó `updatedAt`. Dashboard y reporte JSON devolvieron 200; descarga de archivo no verificada. |
+
+**Evidencia de documentación pública observada (no prueba de negocio):**
+
+<p align="center"><img src="assets/tb2-integration-evidence/DOC-01-openapi-2026-12-02.png" alt="Swagger UI real de SaludYa, capturado sin sesión el 2 de diciembre de 2026" width="85%"/></p>
+
+**Evidencia de control de acceso observado:** `GET /api/v1/attendance-queues?timeSlotId=1&date=2026-12-02` sin token devolvió HTTP 401 y `IAM_UNAUTHENTICATED`; la captura del cuerpo HTTP no acredita el código de estado por sí sola, que consta en la [matriz de ejecución](assets/tb2-integration-evidence/integration-results.md).
+
+<p align="center"><img src="assets/tb2-integration-evidence/INT-07-sin-sesion-2026-12-02.png" alt="Respuesta IAM_UNAUTHENTICATED del backend real al abrir una cola sin sesión" width="85%"/></p>
+
+**Prueba autenticada autorizada — 02-12-2026, 03:07 UTC:** antes de escribir se respaldó la base en la EC2; se crearon exclusivamente cinco usuarios y cinco reservas sintéticas bajo una especialidad aislada. Los casos, cuerpos sanitizados, estados y GET posteriores figuran en la [matriz detallada](assets/tb2-integration-evidence/integration-results.md). Tras la ejecución se retiraron solo los datos del fixture; se comprobaron cero cuentas, bloques, especialidades y ofertas de prueba, el servicio siguió activo y las reglas conservaron sus valores. La fecha local de negocio (Lima) era 01-12-2026.
+
+| Escenario relevante | Resultado real del backend | Interpretación |
+|:--|:--|:--|
+| QR firmado y código manual | 201 y 201; cola con posiciones 1 y 2 | Pasa la API, **no** la lectura física de cámara. |
+| Código inexistente, QR inválido, código duplicado y fuera de tolerancia al final | 404, 400, 409 y 422 | Rechazos observados con datos sintéticos. |
+| Cita de mañana intentada hoy | **201**, aunque debía rechazarse | **Fallo de negocio:** no se valida el inicio de ventana de check-in. |
+| Cita cancelada intentada por código | **500**, aunque debía rechazarse sin error interno | **Fallo de manejo de estado:** investigar rollback y efectos secundarios. |
+| Ausencia y reasignación | ABSENT + oferta PENDING; rechazo 200 REJECTED seguido de **otra oferta PENDING al mismo candidato**, reproducido también sin check-in previo del candidato | Se demuestra la oferta tras ausencia, pero la progresión de candidatos **falló**; [segunda corrida sanitizada](assets/tb2-integration-evidence/tb2-reassignment-independent-2026-12-02.json). |
+| Cancelación a más de 24 h | 200 CANCELLED; capacidad 1 → 0; sin oferta adicional por cancelación | Liberación de cupo distinta de reasignación por ausencia. |
+
+**Capturas reales sanitizadas del cliente HTTP:**
+
+<p align="center"><img src="assets/tb2-integration-evidence/INT-01-qr-real-2026-12-02.png" alt="Petición de check-in con token QR sintético y respuesta HTTP 201 observada" width="72%"/></p>
+
+<p align="center"><img src="assets/tb2-integration-evidence/INT-04-anticipado-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita futura aceptado indebidamente con HTTP 201" width="72%"/></p>
+
+<p align="center"><img src="assets/tb2-integration-evidence/INT-04-cancelada-fallo-2026-12-02.png" alt="Incidencia real: check-in de cita cancelada provoca HTTP 500" width="72%"/></p>
+
+<p align="center"><img src="assets/tb2-integration-evidence/INT-11-cupo-despues-2026-12-02.png" alt="GET posterior comprueba que la cancelación dejó currentBookings en cero" width="72%"/></p>
+
+**Pendiente:** probar la cámara Flutter con dispositivo y paciente sintético, la aceptación de oferta con candidato alternativo, entrega externa de notificaciones y ausencia de persistencia tras el HTTP 500. El conjunto de API demuestra rutas, respuestas y estados, no una entrevista ni un recorrido móvil humano.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+El 02-12-2026 la EC2 `3.129.217.49` respondió HTTP 200 en `/v3/api-docs`; por SSH el servicio `saludya` se observó `active/running` y el checkout del backend estaba en `b456377`. Esto acredita **disponibilidad del servicio**, no que cada flujo de negocio funcione. Se observó `NRestarts=2` desde el arranque del servicio, por lo que no se afirma estabilidad histórica ni cero reinicios. La base URL de demostración usa HTTP (`:8080`); los tokens y credenciales no se publican en capturas.
+
+| Producto | Artefacto y versión comprobable | Estado acreditado y limitación |
+|:--|:--|:--|
+| Backend Spring Boot | [Repositorio backend `develop`](https://github.com/RuwaLabs/backend-saludya/tree/develop); commit inspeccionado `b456377`; [Swagger desplegado](http://3.129.217.49:8080/swagger-ui/index.html) | API pública disponible (200) y peticiones autenticadas reales documentadas en 4.2.3.7. Se observaron fallos funcionales; falta trazabilidad automática desde SHA de fuente hasta SHA del JAR. |
+| Administración Flutter | [Repositorio Flutter `develop`](https://github.com/RuwaLabs/frontend-flutter-saludya/tree/develop), `f40a858`; [APK de prueba histórica `v0.1.0-internal.1`](https://github.com/RuwaLabs/frontend-flutter-saludya/releases/tag/v0.1.0-internal.1) | El APK histórico se publicó desde `991d3f6`, **anterior** a la integración del lector de QR; no sirve como evidencia de que el lector esté distribuido. En el checkout actual `flutter pub get` y 48 pruebas automatizadas pasaron el 02-12-2026; `flutter analyze --no-fatal-infos` devolvió 22 avisos informativos por imports de Material. Tras disponer de JDK 21 local, `flutter build apk --debug --no-pub` terminó correctamente. APK **local, no publicado ni instalado**: `frontend-flutter-saludya/saludya/build/app/outputs/flutter-apk/app-debug.apk`, SHA-256 `09604062a8a20ce62369c734ad1c713cda14d335596787b35f443294a45441b2`, paquete `com.ruwalabs.saludya`, versión `0.1.0` (`versionCode 1`). |
+| Pacientes Kotlin | [Repositorio Kotlin `develop`](https://github.com/RuwaLabs/frontend-kotlin-saludya/tree/develop), `f5ee3fd`; [release AV2 `v1.1.0-av2`](https://github.com/RuwaLabs/frontend-kotlin-saludya/releases/tag/v1.1.0-av2) | Hay código integrado de QR de reserva en `develop`; `bash gradlew testDebugUnitTest --no-daemon` pasó el 02-12-2026 (121 pruebas, 0 fallos, 14 suites XML). La release AV2 es histórica y no prueba el flujo actual; no se instaló en dispositivo. |
+
+Para acreditar un release TB2 hacen falta publicación trazable del APK nuevo, instalación en dispositivo, captura de versión, prueba de QR real con un paciente sintético y comprobación de la cola resultante. La prueba documental HTTP y el APK anterior no sustituyen la validación del flujo completo.
 
 ## 4.3. Validation Interviews
 

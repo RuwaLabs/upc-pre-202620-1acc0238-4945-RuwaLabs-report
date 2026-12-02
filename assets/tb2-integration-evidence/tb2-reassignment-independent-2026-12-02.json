@@ -1,0 +1,103 @@
+{
+  "date_utc": "2026-12-02T03:19:05.776491+00:00",
+  "precondition": "Candidato sintético sin check-in previo; ausencia por entrada CALLED",
+  "observations": [
+    {
+      "case": "INT-10-absent",
+      "method": "POST",
+      "path": "/queue-entries/11/absent",
+      "http": 204,
+      "response": {}
+    },
+    {
+      "case": "INT-13-offers",
+      "method": "GET",
+      "path": "/reassignment-offers/pending",
+      "http": 200,
+      "response": [
+        {
+          "id": 118,
+          "appointmentId": 22,
+          "originalAppointmentId": 20,
+          "freedTimeSlotId": 33,
+          "candidateTimeSlotId": 34,
+          "status": "PENDING",
+          "offeredAt": "2026-12-02T03:19:05.614503Z",
+          "respondedAt": null,
+          "expiresAt": "2026-12-02T03:29:05.614424Z"
+        }
+      ]
+    },
+    {
+      "case": "INT-13-reject",
+      "method": "POST",
+      "path": "/reassignment-offers/118/reject",
+      "http": 200,
+      "response": {
+        "id": 118,
+        "appointmentId": 22,
+        "originalAppointmentId": 20,
+        "freedTimeSlotId": 33,
+        "candidateTimeSlotId": 34,
+        "status": "REJECTED",
+        "offeredAt": "2026-12-02T03:19:05.614503Z",
+        "respondedAt": "2026-12-02T03:19:05.689152214Z",
+        "expiresAt": "2026-12-02T03:29:05.614424Z"
+      }
+    },
+    {
+      "case": "INT-13-after-reject",
+      "method": "GET",
+      "path": "/reassignment-offers/pending",
+      "http": 200,
+      "response": [
+        {
+          "id": 119,
+          "appointmentId": 22,
+          "originalAppointmentId": 20,
+          "freedTimeSlotId": 33,
+          "candidateTimeSlotId": 34,
+          "status": "PENDING",
+          "offeredAt": "2026-12-02T03:19:05.692422Z",
+          "respondedAt": null,
+          "expiresAt": "2026-12-02T03:29:05.692370Z"
+        }
+      ]
+    },
+    {
+      "case": "INT-11-cancel",
+      "method": "DELETE",
+      "path": "/appointments/23",
+      "http": 200,
+      "response": {
+        "id": 23,
+        "timeSlotId": 35,
+        "patientId": 12,
+        "bookingOrder": 1,
+        "bookingCode": "[REDACTED]",
+        "status": "CANCELLED",
+        "createdAt": "2026-12-02T03:19:03.529147Z",
+        "updatedAt": "2026-12-02T03:19:05.718282330Z"
+      }
+    },
+    {
+      "case": "INT-13-after-cancel",
+      "method": "GET",
+      "path": "/reassignment-offers/pending",
+      "http": 200,
+      "response": [
+        {
+          "id": 119,
+          "appointmentId": 22,
+          "originalAppointmentId": 20,
+          "freedTimeSlotId": 33,
+          "candidateTimeSlotId": 34,
+          "status": "PENDING",
+          "offeredAt": "2026-12-02T03:19:05.692422Z",
+          "respondedAt": null,
+          "expiresAt": "2026-12-02T03:29:05.692370Z"
+        }
+      ]
+    }
+  ]
+}
